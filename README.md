@@ -8,6 +8,7 @@ Each folder is one analysis. Inside it, files are numbered in run order:
 * `*.ipynb` – the Python analyses as Jupyter notebooks. Each notebook contains the final analysis scripts verbatim, split into cells. The first code cell
   of every step sets the working directory, `sys.argv` and environment variables exactly as the step was run.
 * `lib/` – helper scripts called by the `.sh` files, and original scripts kept for reference.
+* `fig_utils.py` – small helper imported by the figure steps; it removes titles and explanatory notes before a figure is saved.
 * `README.md` in each folder – the run order and what each file does.
 
 ## Folders
