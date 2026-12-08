@@ -12,10 +12,9 @@ figures, the point-mutation null model and the GC-bias test.
 | 5 | `05_linkage_detectability_tracts.ipynb` | Read linkage, detectability and putative tracts (merged 140 males) |
 | 6 | `06_fig3_suppfig14_15.ipynb` | Fig. 3c-d and Supplementary Figs 14-15 |
 | 7 | `07_null_model_suppfig16.ipynb` | Point-mutation null model and Supplementary Fig. 16 |
-| 8 | `08_gc_bias.ipynb` | GC-biased conversion test on the converted sites |
 
 ## Outputs (executed notebooks)
-Notebooks were executed with their outputs embedded (open them on GitHub to see printed summaries and figures inline): [`03_analysable_windows.ipynb`](03_analysable_windows.ipynb), [`04_ASVs_suppfig13.ipynb`](04_ASVs_suppfig13.ipynb), [`05_linkage_detectability_tracts.ipynb`](05_linkage_detectability_tracts.ipynb), [`06_fig3_suppfig14_15.ipynb`](06_fig3_suppfig14_15.ipynb), [`07_null_model_suppfig16.ipynb`](07_null_model_suppfig16.ipynb), [`08_gc_bias.ipynb`](08_gc_bias.ipynb).
+Notebooks were executed with their outputs embedded (open them on GitHub to see printed summaries and figures inline): [`03_analysable_windows.ipynb`](03_analysable_windows.ipynb), [`04_ASVs_suppfig13.ipynb`](04_ASVs_suppfig13.ipynb), [`05_linkage_detectability_tracts.ipynb`](05_linkage_detectability_tracts.ipynb), [`06_fig3_suppfig14_15.ipynb`](06_fig3_suppfig14_15.ipynb), [`07_null_model_suppfig16.ipynb`](07_null_model_suppfig16.ipynb).
 
 ### Figures
 
