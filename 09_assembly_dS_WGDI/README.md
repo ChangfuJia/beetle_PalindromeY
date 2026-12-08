@@ -19,14 +19,6 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 
 ![Y_besthit_ks](figures/Y_besthit_ks.png)
 
-**ds_boxplot_1to1**
-
-![ds_boxplot_1to1](figures/ds_boxplot_1to1.png)
-
-**ks_distributions**
-
-![ks_distributions](figures/ks_distributions.png)
-
 ### Tables
 
 - [`blocks_A.tsv`](tables/blocks_A.tsv)

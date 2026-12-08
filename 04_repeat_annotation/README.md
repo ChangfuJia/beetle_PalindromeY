@@ -30,9 +30,9 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 
 ![TCAST_satellite_chrom_and_nearest](figures/TCAST_satellite_chrom_and_nearest.png)
 
-**Y_cassette_examples**
+**Y_cassette_examples_notracks**
 
-![Y_cassette_examples](figures/Y_cassette_examples.png)
+![Y_cassette_examples_notracks](figures/Y_cassette_examples_notracks.png)
 
 **Y_spacer_satellite_structure_v2**
 
@@ -45,14 +45,6 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 **cassette_bp_proportion**
 
 ![cassette_bp_proportion](figures/cassette_bp_proportion.png)
-
-**cassette_class_comparison**
-
-![cassette_class_comparison](figures/cassette_class_comparison.png)
-
-**tcast_density_islands**
-
-![tcast_density_islands](figures/tcast_density_islands.png)
 
 ### Tables
 

@@ -23,10 +23,6 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 
 ![gc_allele_bars_det80](figures/gc_allele_bars_det80.png)
 
-**gc_bias**
-
-![gc_bias](figures/gc_bias.png)
-
 **gc_overview_det80**
 
 ![gc_overview_det80](figures/gc_overview_det80.png)
@@ -38,14 +34,6 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 **maf_border_to_arm**
 
 ![maf_border_to_arm](figures/maf_border_to_arm.png)
-
-**mutation_null**
-
-![mutation_null](figures/mutation_null.png)
-
-**mutation_null_conservative**
-
-![mutation_null_conservative](figures/mutation_null_conservative.png)
 
 **mutation_null_conservative_1x**
 

@@ -17,9 +17,3 @@ Helper / original files (`lib/`): `annotate_y_graph_simple.sh`, `extract_gfa_sub
 
 ## Outputs (executed notebooks)
 Notebooks were executed with their outputs embedded (open them on GitHub to see printed summaries and figures inline): [`05_unitig_Y_support_and_depth.ipynb`](05_unitig_Y_support_and_depth.ipynb), [`07_sex_specific_kmers.ipynb`](07_sex_specific_kmers.ipynb).
-
-### Figures
-
-**sex_specific_kmers_freq_FC**
-
-![sex_specific_kmers_freq_FC](figures/sex_specific_kmers_freq_FC.png)

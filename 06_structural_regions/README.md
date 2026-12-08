@@ -39,10 +39,6 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 
 ![Y_zone_violin_identity_test](figures/Y_zone_violin_identity_test.png)
 
-**Y_zone_violin_merged**
-
-![Y_zone_violin_merged](figures/Y_zone_violin_merged.png)
-
 **border_spacer_compare_bothstrands**
 
 ![border_spacer_compare_bothstrands](figures/border_spacer_compare_bothstrands.png)

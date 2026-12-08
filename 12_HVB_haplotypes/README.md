@@ -28,29 +28,9 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 
 ![Y_blocks_panel_a_v2](figures/Y_blocks_panel_a_v2.png)
 
-**Y_blocks_panel_a_v2_legend**
-
-![Y_blocks_panel_a_v2_legend](figures/Y_blocks_panel_a_v2_legend.png)
-
-**block_identity_overview_arrow**
-
-![block_identity_overview_arrow](figures/block_identity_overview_arrow.png)
-
-**hyperblocks_T15_saFilt**
-
-![hyperblocks_T15_saFilt](figures/hyperblocks_T15_saFilt.png)
-
-**split_utg_arcs**
-
-![split_utg_arcs](figures/split_utg_arcs.png)
-
 **split_utg_synteny**
 
 ![split_utg_synteny](figures/split_utg_synteny.png)
-
-**unitig_identity_1kb_zoom**
-
-![unitig_identity_1kb_zoom](figures/unitig_identity_1kb_zoom.png)
 
 **unitig_identity_1kb_zoom_v2**
 
@@ -58,10 +38,7 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 
 ### Tables
 
-- [`baseline_identity_windows.tsv`](tables/baseline_identity_windows.tsv)
-- [`baseline_unitigs_zoom.tsv`](tables/baseline_unitigs_zoom.tsv)
 - [`baseline_unitigs_zoom_v2.tsv`](tables/baseline_unitigs_zoom_v2.tsv)
-- [`block_identity_points.tsv`](tables/block_identity_points.tsv)
 - [`block_size_distribution_saFilt.tsv`](tables/block_size_distribution_saFilt.tsv)
 - [`blocks_T10_saFilt.tsv`](tables/blocks_T10_saFilt.tsv)
 - [`blocks_T15_saFilt.tsv`](tables/blocks_T15_saFilt.tsv)
@@ -81,7 +58,6 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 - [`split_candidates_filtered.tsv`](tables/split_candidates_filtered.tsv)
 - [`split_utg_TE_clean.tsv`](tables/split_utg_TE_clean.tsv)
 - [`split_utg_annot_summary.tsv`](tables/split_utg_annot_summary.tsv)
-- [`split_utg_arcs.tsv`](tables/split_utg_arcs.tsv)
 - [`split_utg_breakpoints.tsv`](tables/split_utg_breakpoints.tsv)
 - [`split_utg_junctions.tsv`](tables/split_utg_junctions.tsv)
 - [`split_utg_representatives.tsv`](tables/split_utg_representatives.tsv)
