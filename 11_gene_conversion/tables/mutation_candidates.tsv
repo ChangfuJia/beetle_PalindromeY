@@ -1,0 +1,1655 @@
+pos_new	pos_complete	zone	arm	own_base	alt	at_marker	alt_reads	arm_reads	within_arm_freq	pools_with_alt	max_pool_fraction	recurrent_low_level	depth_ratio	clipped_share	eligible_over_expected	extra_copy	low_depth	indel_alt	indel_other	indel_artefact	status
+2029796	3684796	border	arm 1	G	A	False	3	355	0.0085	2	0.154	False	0.48	1.0	0.36	True	True			False	extra copy
+2038931	3693931	border	arm 1	T	A	False	6	334	0.018	2	0.053	False	0.46	0.5	0.35	False	True			False	low depth
+2038937	3693937	border	arm 1	T	A	False	24	334	0.0719	6	0.182	False	0.46	0.58	0.35	True	True			False	extra copy
+2041004	3696004	border	arm 1	T	A	False	21	384	0.0547	2	0.556	False	0.47	0.67	0.38	True	True			False	extra copy
+2041201	3696201	border	arm 1	T	A	False	5	384	0.013	4	0.034	True	0.47	0.6	0.38	True	True			False	extra copy
+2043064	3698064	border	arm 1	T	A	False	3	338	0.0089	1	0.06	False	0.43	0.67	0.36	True	True			False	extra copy
+2043462	3698462	border	arm 1	C	A	False	3	336	0.0089	3	0.02	False	0.43	1.0	0.36	True	True			False	extra copy
+2045180	3700180	border	arm 1	G	A	False	31	305	0.1016	6	0.136	True	0.41	0.84	0.34	True	True			False	extra copy
+2045206	3700206	border	arm 1	G	A	False	32	287	0.1115	6	0.143	True	0.41	0.84	0.34	True	True			False	extra copy
+2045276	3700276	border	arm 1	C	A	False	5	284	0.0176	4	0.036	True	0.4	0.8	0.34	True	True			False	extra copy
+2045605	3700605	border	arm 1	G	A	False	3	307	0.0098	3	0.023	False	0.41	0.67	0.34	True	True			False	extra copy
+2045615	3700615	border	arm 1	T	A	False	10	307	0.0326	4	0.091	True	0.41	1.0	0.34	True	True			False	extra copy
+2045685	3700685	border	arm 1	G	A	False	23	306	0.0752	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045754	3700754	border	arm 1	G	A	False	22	305	0.0721	6	0.125	True	0.41	0.18	0.34	False	True			False	recurrent low-level
+2045757	3700757	border	arm 1	G	A	False	23	306	0.0752	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045778	3700778	border	arm 1	T	A	False	22	306	0.0719	6	0.125	True	0.41	0.18	0.34	False	True			False	recurrent low-level
+2045871	3700871	border	arm 1	T	A	False	23	306	0.0752	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045945	3700945	border	arm 1	G	A	False	23	306	0.0752	6	0.125	True	0.42	0.17	0.34	False	True			False	recurrent low-level
+2049885	3704885	border	arm 1	T	A	False	4	499	0.008	3	0.024	False	0.53	1.0	0.47	True	True			False	extra copy
+2052940	3707940	border	arm 1	T	A	False	7	484	0.0145	4	0.042	True	0.56	0.71	0.46	True	True			False	extra copy
+2053237	3708237	border	arm 1	T	A	False	43	122	0.3525	7	0.481	False	0.56	0.56	0.46	True	True			False	extra copy
+2053521	3708521	border	arm 1	G	A	False	12	520	0.0231	5	0.037	True	0.56	0.5	0.46	False	True			False	recurrent low-level
+2053531	3708531	border	arm 1	T	A	False	68	520	0.1308	7	0.228	False	0.56	0.53	0.46	True	True			False	extra copy
+2053575	3708575	border	arm 1	T	A	False	3	520	0.0058	3	0.011	False	0.56	0.67	0.46	True	True			False	extra copy
+2053875	3708875	border	arm 1	G	A	False	3	514	0.0058	3	0.027	False	0.56	0.67	0.46	True	True			False	extra copy
+2056291	3711291	border	arm 1	G	A	False	4	542	0.0074	4	0.02	True	0.57	1.0	0.49	True	True			False	extra copy
+2058639	3713639	border	arm 1	T	A	False	3	499	0.006	2	0.022	False	0.57	0.33	0.46	False	True			False	low depth
+2058647	3713647	border	arm 1	T	A	False	9	498	0.0181	4	0.048	True	0.57	0.22	0.46	False	True			False	recurrent low-level
+2058692	3713692	border	arm 1	G	A	False	33	199	0.1658	7	0.257	False	0.57	0.3	0.46	False	True			False	low depth
+2059860	3714860	border	arm 1	T	A	False	3	528	0.0057	2	0.018	False	0.57	0.33	0.47	False	True			False	low depth
+2060559	3715559	border	arm 1	T	A	False	4	34	0.1176	4	0.2	False	0.56	0.0	0.47	False	True			False	low depth
+2060570	3715570	border	arm 1	C	A	False	3	526	0.0057	3	0.029	False	0.56	0.33	0.47	False	True			False	low depth
+2060656	3715656	border	arm 1	C	A	True	7	519	0.0135	3	0.03	False	0.56	0.14	0.47	False	True			False	low depth
+2060756	3715756	border	arm 1	G	A	False	3	528	0.0057	2	0.024	False	0.55	0.0	0.47	False	True			False	low depth
+2062854	3717854	border	arm 1	T	A	False	3	470	0.0064	2	0.027	False	0.55	0.0	0.44	False	True			False	low depth
+2062905	3717905	border	arm 1	C	A	False	7	470	0.0149	3	0.053	False	0.54	0.29	0.44	False	True			False	low depth
+2063791	3718791	border	arm 1	T	A	False	4	513	0.0078	3	0.019	False	0.54	0.0	0.47	False	True			False	low depth
+2063794	3718794	border	arm 1	G	A	False	7	508	0.0138	4	0.028	True	0.54	0.0	0.47	False	True			False	recurrent low-level
+2074143	3729143	border	arm 1	T	A	False	3	390	0.0077	3	0.036	False	0.51	0.0	0.41	False	True			False	low depth
+2074147	3729147	border	arm 1	T	A	False	37	384	0.0964	7	0.13	True	0.51	0.0	0.41	False	True			False	recurrent low-level
+2074149	3729149	border	arm 1	T	A	False	13	440	0.0295	6	0.066	True	0.51	0.0	0.41	False	True			False	recurrent low-level
+2074165	3729165	border	arm 1	T	A	False	24	84	0.2857	7	0.5	False	0.51	0.0	0.41	False	True			False	low depth
+2074218	3729218	border	arm 1	T	A	False	5	447	0.0112	4	0.034	True	0.51	0.0	0.41	False	True			False	recurrent low-level
+2075116	3730116	border	arm 1	T	A	False	16	449	0.0356	6	0.067	True	0.49	0.0	0.41	False	True			False	recurrent low-level
+2075389	3730389	border	arm 1	T	A	False	3	17	0.1765	2	0.333	False	0.49	0.0	0.41	False	True			False	low depth
+2075464	3730464	border	arm 1	T	A	False	19	447	0.0425	5	0.08	True	0.49	0.0	0.41	False	True			False	recurrent low-level
+2075470	3730470	border	arm 1	T	A	False	11	450	0.0244	5	0.067	True	0.49	0.0	0.41	False	True			False	recurrent low-level
+2075923	3730923	border	arm 1	T	A	False	4	431	0.0093	3	0.024	False	0.48	0.0	0.41	False	True			False	low depth
+2112754	3767754	border	arm 1	C	A	False	3	499	0.006	2	0.026	False	0.57	0.0	0.5	False	False	1/3	34/496	False	PASS
+2116945	3771945	border	arm 1	G	A	False	43	476	0.0903	7	0.118	True	0.55	0.19	0.48	False	True			False	recurrent low-level
+2117244	3772244	border	arm 1	T	A	False	16	473	0.0338	5	0.056	True	0.55	0.12	0.48	False	True			False	recurrent low-level
+2117283	3772283	border	arm 1	T	A	False	4	477	0.0084	3	0.026	False	0.55	0.25	0.48	False	True			False	low depth
+2117648	3772648	border	arm 1	T	A	False	17	478	0.0356	6	0.065	True	0.55	0.18	0.48	False	True			False	recurrent low-level
+2117693	3772693	border	arm 1	G	A	False	10	478	0.0209	5	0.042	True	0.55	0.0	0.48	False	True			False	recurrent low-level
+2121124	3776124	border	arm 1	T	A	False	5	405	0.0123	3	0.048	False	0.51	0.2	0.39	False	True			False	low depth
+2128317	3783317	border	arm 1	C	A	False	3	399	0.0075	2	0.038	False	0.45	0.33	0.41	False	True			False	low depth
+2129292	3784292	border	arm 1	C	A	False	3	406	0.0074	2	0.029	False	0.48	0.33	0.4	False	True			False	low depth
+2135044	3790044	border	arm 1	G	A	False	12	297	0.0404	5	0.154	False	0.45	0.08	0.33	False	True			False	low depth
+2135883	3790883	border	arm 1	T	A	False	9	289	0.0311	5	0.091	True	0.45	0.11	0.37	False	True			False	recurrent low-level
+2135889	3790889	border	arm 1	T	A	False	5	291	0.0172	3	0.044	False	0.45	0.0	0.37	False	True			False	low depth
+2136214	3791214	border	arm 1	T	A	False	29	316	0.0918	4	0.521	False	0.45	0.0	0.37	False	True			False	low depth
+2136217	3791217	border	arm 1	T	A	False	8	318	0.0252	6	0.059	True	0.45	0.0	0.37	False	True			False	recurrent low-level
+2142689	3797689	border	arm 1	T	A	False	9	290	0.031	5	0.048	True	0.47	0.0	0.36	False	True			False	recurrent low-level
+2142695	3797695	border	arm 1	T	A	False	4	290	0.0138	3	0.032	False	0.47	0.0	0.36	False	True			False	low depth
+2143820	3798820	border	arm 1	G	A	False	5	327	0.0153	4	0.053	True	0.47	0.0	0.38	False	True			False	recurrent low-level
+2144341	3799341	border	arm 1	C	A	False	15	301	0.0498	7	0.078	True	0.48	0.0	0.36	False	True			False	recurrent low-level
+2144382	3799382	border	arm 1	G	A	False	29	304	0.0954	7	0.137	True	0.47	0.0	0.36	False	True			False	recurrent low-level
+2144392	3799392	border	arm 1	T	A	False	8	304	0.0263	4	0.078	True	0.47	0.0	0.36	False	True			False	recurrent low-level
+2150288	3805288	border	arm 1	T	A	False	3	295	0.0102	3	0.023	False	0.51	0.0	0.39	False	True			False	low depth
+2154681	3809681	border	arm 1	T	A	False	16	124	0.129	6	0.19	False	0.54	0.25	0.46	False	True			False	low depth
+2156897	3811897	border	arm 1	T	A	False	7	378	0.0185	4	0.056	True	0.56	0.43	0.39	False	True			False	recurrent low-level
+2157411	3812411	border	arm 1	T	A	False	3	390	0.0077	2	0.034	False	0.56	0.33	0.42	False	True			False	low depth
+2157429	3812429	border	arm 1	G	A	False	8	390	0.0205	4	0.047	True	0.56	0.12	0.42	False	True			False	recurrent low-level
+2157481	3812481	border	arm 1	C	A	False	4	391	0.0102	4	0.056	True	0.56	0.25	0.42	False	True			False	recurrent low-level
+2157981	3812981	border	arm 1	G	A	False	5	419	0.0119	4	0.023	True	0.55	0.4	0.44	False	True			False	recurrent low-level
+2158005	3813005	border	arm 1	T	A	False	7	418	0.0167	6	0.027	True	0.55	0.0	0.44	False	True			False	recurrent low-level
+2158310	3813310	border	arm 1	T	A	False	19	419	0.0453	7	0.106	True	0.56	0.26	0.44	False	True			False	recurrent low-level
+2158311	3813311	border	arm 1	T	A	False	4	419	0.0095	3	0.023	False	0.56	0.0	0.44	False	True			False	low depth
+2158337	3813337	border	arm 1	G	A	False	3	419	0.0072	3	0.022	False	0.56	0.0	0.44	False	True			False	low depth
+2162595	3817595	border	arm 1	C	A	False	9	544	0.0165	5	0.039	True	0.61	0.33	0.56	False	False			False	recurrent low-level
+2162671	3817671	border	arm 1	C	A	False	3	540	0.0056	2	0.026	False	0.61	1.0	0.55	True	False			False	extra copy
+2166466	3821466	border	arm 1	T	A	False	4	537	0.0074	4	0.022	True	0.61	0.75	0.54	True	False			False	extra copy
+2167518	3822518	border	arm 1	C	A	False	6	536	0.0112	3	0.058	False	0.62	1.0	0.54	True	False			False	extra copy
+2179653	3834653	border	arm 1	T	A	True	5	358	0.014	4	0.033	True	0.54	1.0	0.44	True	True			False	extra copy
+2180695	3835695	border	arm 1	T	A	False	21	472	0.0445	7	0.082	True	0.56	0.9	0.51	True	False			False	extra copy
+2180807	3835807	border	arm 1	T	A	False	80	471	0.1699	7	0.247	False	0.55	1.0	0.51	True	False			False	extra copy
+2180809	3835809	border	arm 1	G	A	False	80	469	0.1706	7	0.25	False	0.55	1.0	0.51	True	False			False	extra copy
+2180914	3835914	border	arm 1	G	A	False	81	461	0.1757	7	0.267	False	0.55	1.0	0.5	True	False			False	extra copy
+2180930	3835930	border	arm 1	T	A	False	81	461	0.1757	7	0.267	False	0.55	1.0	0.5	True	False			False	extra copy
+2180942	3835942	border	arm 1	G	A	False	80	460	0.1739	7	0.267	False	0.55	1.0	0.5	True	False			False	extra copy
+2180958	3835958	border	arm 1	C	A	False	81	461	0.1757	7	0.253	False	0.55	1.0	0.5	True	False			False	extra copy
+2180963	3835963	border	arm 1	G	A	False	81	461	0.1757	7	0.267	False	0.55	1.0	0.5	True	False			False	extra copy
+2181107	3836107	border	arm 1	T	A	False	81	456	0.1776	7	0.267	False	0.55	1.0	0.5	True	False			False	extra copy
+2181167	3836167	border	arm 1	T	A	False	81	457	0.1772	7	0.267	False	0.55	1.0	0.5	True	False			False	extra copy
+2181219	3836219	border	arm 1	T	A	False	81	457	0.1772	7	0.267	False	0.55	1.0	0.5	True	False			False	extra copy
+2181288	3836288	border	arm 1	G	A	False	81	457	0.1772	7	0.267	False	0.55	1.0	0.5	True	False			False	extra copy
+2182408	3837408	border	arm 1	T	A	False	86	424	0.2028	7	0.375	False	0.54	0.98	0.49	True	True			False	extra copy
+2182497	3837497	border	arm 1	T	A	False	76	422	0.1801	7	0.375	False	0.54	1.0	0.49	True	True			False	extra copy
+2182531	3837531	border	arm 1	T	A	False	4	428	0.0093	3	0.028	False	0.54	0.75	0.49	True	True			False	extra copy
+2182548	3837548	border	arm 1	C	A	False	3	428	0.007	3	0.014	False	0.54	1.0	0.49	True	True			False	extra copy
+2182655	3837655	border	arm 1	C	A	False	3	428	0.007	2	0.028	False	0.54	1.0	0.49	True	True			False	extra copy
+2182731	3837731	border	arm 1	C	A	False	6	428	0.014	3	0.037	False	0.54	1.0	0.49	True	True			False	extra copy
+2182772	3837772	border	arm 1	G	A	False	82	428	0.1916	7	0.375	False	0.53	1.0	0.49	True	True			False	extra copy
+2182851	3837851	border	arm 1	T	A	False	82	428	0.1916	7	0.375	False	0.53	1.0	0.47	True	True			False	extra copy
+2182868	3837868	border	arm 1	G	A	False	7	428	0.0164	5	0.027	True	0.53	1.0	0.47	True	True			False	extra copy
+2182878	3837878	border	arm 1	T	A	False	12	428	0.028	6	0.048	True	0.53	1.0	0.47	True	True			False	extra copy
+2182900	3837900	border	arm 1	T	A	False	5	426	0.0117	3	0.037	False	0.53	0.8	0.47	True	True			False	extra copy
+2182905	3837905	border	arm 1	G	A	False	82	428	0.1916	7	0.375	False	0.53	1.0	0.47	True	True			False	extra copy
+2183009	3838009	border	arm 1	T	A	False	82	428	0.1916	7	0.375	False	0.53	1.0	0.47	True	True			False	extra copy
+2183059	3838059	border	arm 1	T	A	False	80	416	0.1923	7	0.364	False	0.53	1.0	0.44	True	True			False	extra copy
+2183130	3838130	border	arm 1	T	A	False	5	418	0.012	3	0.043	False	0.53	1.0	0.44	True	True			False	extra copy
+2183162	3838162	border	arm 1	T	A	False	3	418	0.0072	2	0.029	False	0.53	1.0	0.44	True	True			False	extra copy
+2183215	3838215	border	arm 1	C	A	False	80	416	0.1923	7	0.391	False	0.53	1.0	0.44	True	True			False	extra copy
+2183284	3838284	border	arm 1	C	A	False	35	79	0.443	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183292	3838292	border	arm 1	T	A	False	33	81	0.4074	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183294	3838294	border	arm 1	T	A	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183301	3838301	border	arm 1	T	A	False	37	82	0.4512	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183303	3838303	border	arm 1	T	A	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183307	3838307	border	arm 1	T	A	False	37	82	0.4512	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183312	3838312	border	arm 1	T	A	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183315	3838315	border	arm 1	T	A	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183322	3838322	border	arm 1	C	A	False	38	81	0.4691	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183325	3838325	border	arm 1	C	A	False	3	47	0.0638	3	0.143	False	0.53	1.0	0.44	True	True			False	extra copy
+2183335	3838335	border	arm 1	G	A	False	37	82	0.4512	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183341	3838341	border	arm 1	T	A	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183345	3838345	border	arm 1	T	A	False	40	82	0.4878	7	0.667	False	0.53	1.0	0.44	True	True			False	extra copy
+2183349	3838349	border	arm 1	G	A	False	37	82	0.4512	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183350	3838350	border	arm 1	C	A	False	40	82	0.4878	7	0.667	False	0.53	1.0	0.44	True	True			False	extra copy
+2183367	3838367	border	arm 1	C	A	False	35	81	0.4321	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183368	3838368	border	arm 1	T	A	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183386	3838386	border	arm 1	G	A	False	3	47	0.0638	2	0.167	False	0.53	1.0	0.44	True	True			False	extra copy
+2183389	3838389	border	arm 1	T	A	False	3	49	0.0612	3	0.143	False	0.53	1.0	0.44	True	True			False	extra copy
+2183395	3838395	border	arm 1	T	A	False	36	82	0.439	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183397	3838397	border	arm 1	T	A	False	4	82	0.0488	3	0.154	False	0.53	1.0	0.44	True	True			False	extra copy
+2183398	3838398	border	arm 1	C	A	False	4	81	0.0494	3	0.154	False	0.53	1.0	0.44	True	True			False	extra copy
+2183405	3838405	border	arm 1	G	A	False	39	82	0.4756	7	0.667	False	0.53	1.0	0.44	True	True			False	extra copy
+2183409	3838409	border	arm 1	T	A	False	4	81	0.0494	3	0.154	False	0.53	1.0	0.44	True	True			False	extra copy
+2183413	3838413	border	arm 1	G	A	False	36	82	0.439	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183418	3838418	border	arm 1	G	A	False	35	82	0.4268	7	0.6	False	0.53	1.0	0.44	True	True			False	extra copy
+2183425	3838425	border	arm 1	G	A	False	36	80	0.45	7	0.6	False	0.53	1.0	0.44	True	True			False	extra copy
+2183431	3838431	border	arm 1	G	A	False	3	82	0.0366	2	0.154	False	0.53	1.0	0.44	True	True			False	extra copy
+2183432	3838432	border	arm 1	C	A	False	36	82	0.439	7	0.6	False	0.53	1.0	0.44	True	True			False	extra copy
+2183433	3838433	border	arm 1	T	A	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183441	3838441	border	arm 1	C	A	False	35	82	0.4268	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183451	3838451	border	arm 1	G	A	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183457	3838457	border	arm 1	T	A	False	37	82	0.4512	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183458	3838458	border	arm 1	T	A	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183461	3838461	border	arm 1	T	A	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183463	3838463	border	arm 1	C	A	False	11	56	0.1964	7	0.333	False	0.53	1.0	0.44	True	True			False	extra copy
+2183464	3838464	border	arm 1	T	A	False	33	78	0.4231	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183465	3838465	border	arm 1	T	A	False	39	82	0.4756	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183467	3838467	border	arm 1	G	A	False	37	82	0.4512	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183473	3838473	border	arm 1	C	A	False	33	418	0.0789	7	0.139	True	0.53	1.0	0.44	True	True			False	extra copy
+2183474	3838474	border	arm 1	T	A	False	3	418	0.0072	3	0.043	False	0.53	1.0	0.44	True	True			False	extra copy
+2183477	3838477	border	arm 1	G	A	False	36	416	0.0865	7	0.139	True	0.53	1.0	0.44	True	True			False	extra copy
+2183478	3838478	border	arm 1	C	A	False	36	418	0.0861	7	0.139	True	0.53	1.0	0.44	True	True			False	extra copy
+2183479	3838479	border	arm 1	C	A	False	78	418	0.1866	7	0.348	False	0.53	1.0	0.44	True	True			False	extra copy
+2183480	3838480	border	arm 1	T	A	False	42	418	0.1005	7	0.261	False	0.53	1.0	0.44	True	True			False	extra copy
+2183484	3838484	border	arm 1	T	A	False	43	418	0.1029	7	0.261	False	0.53	1.0	0.44	True	True			False	extra copy
+2183492	3838492	border	arm 1	G	A	False	19	418	0.0455	6	0.083	True	0.53	1.0	0.44	True	True			False	extra copy
+2183497	3838497	border	arm 1	T	A	False	17	418	0.0407	6	0.083	True	0.53	1.0	0.44	True	True			False	extra copy
+2183498	3838498	border	arm 1	C	A	False	61	418	0.1459	7	0.304	False	0.53	1.0	0.44	True	True			False	extra copy
+2183513	3838513	border	arm 1	T	A	False	69	415	0.1663	7	0.348	False	0.53	1.0	0.44	True	True			False	extra copy
+2183524	3838524	border	arm 1	T	A	False	76	404	0.1881	7	0.348	False	0.53	1.0	0.44	True	True			False	extra copy
+2183531	3838531	border	arm 1	T	A	False	3	407	0.0074	3	0.043	False	0.53	0.67	0.44	True	True			False	extra copy
+2183537	3838537	border	arm 1	T	A	False	5	407	0.0123	3	0.034	False	0.53	1.0	0.44	True	True			False	extra copy
+2183540	3838540	border	arm 1	T	A	False	62	409	0.1516	7	0.304	False	0.53	1.0	0.44	True	True			False	extra copy
+2183542	3838542	border	arm 1	T	A	False	14	408	0.0343	6	0.085	True	0.53	1.0	0.44	True	True			False	extra copy
+2183543	3838543	border	arm 1	T	A	False	14	410	0.0341	6	0.085	True	0.53	1.0	0.44	True	True			False	extra copy
+2183549	3838549	border	arm 1	T	A	False	4	351	0.0114	3	0.029	False	0.53	0.75	0.44	True	True			False	extra copy
+2183567	3838567	border	arm 1	T	A	False	75	417	0.1799	7	0.391	False	0.53	0.99	0.44	True	True			False	extra copy
+2183573	3838573	border	arm 1	T	A	False	16	418	0.0383	6	0.071	True	0.53	0.88	0.44	True	True			False	extra copy
+2183581	3838581	border	arm 1	T	A	False	6	103	0.0583	5	0.118	True	0.53	1.0	0.44	True	True			False	extra copy
+2183582	3838582	border	arm 1	T	A	False	6	103	0.0583	5	0.118	True	0.53	1.0	0.44	True	True			False	extra copy
+2183609	3838609	border	arm 1	T	A	False	9	88	0.1023	5	0.267	False	0.53	0.89	0.44	True	True			False	extra copy
+2183621	3838621	border	arm 1	T	A	False	8	86	0.093	4	0.267	False	0.53	0.88	0.44	True	True			False	extra copy
+2183623	3838623	border	arm 1	T	A	False	8	86	0.093	5	0.154	False	0.53	0.88	0.44	True	True			False	extra copy
+2183624	3838624	border	arm 1	T	A	False	9	86	0.1047	5	0.167	False	0.53	0.89	0.44	True	True			False	extra copy
+2184078	3839078	border	arm 1	T	A	False	6	405	0.0148	4	0.03	True	0.55	1.0	0.45	True	True			False	extra copy
+2186583	3841583	border	arm 1	G	A	False	6	463	0.013	3	0.033	False	0.55	1.0	0.46	True	True			False	extra copy
+2189127	3844127	border	arm 1	T	A	False	4	414	0.0097	4	0.031	True	0.55	1.0	0.42	True	True			False	extra copy
+2191765	3846765	border	arm 1	T	A	False	3	404	0.0074	3	0.014	False	0.56	0.33	0.42	False	True			False	low depth
+2195346	3850346	border	arm 1	T	A	False	3	453	0.0066	2	0.032	False	0.53	0.0	0.46	False	True			False	low depth
+2197252	3852252	border	arm 1	T	A	False	3	442	0.0068	2	0.026	False	0.53	0.0	0.44	False	True			False	low depth
+2197346	3852346	border	arm 1	T	A	False	3	388	0.0077	3	0.019	False	0.53	0.33	0.44	False	True			False	low depth
+2197388	3852388	border	arm 1	T	A	False	3	439	0.0068	2	0.027	False	0.53	0.33	0.44	False	True			False	low depth
+2201257	3856257	border	arm 1	T	A	False	4	408	0.0098	3	0.029	False	0.53	0.0	0.45	False	True			False	low depth
+2203163	3858163	border	arm 1	T	A	False	27	454	0.0595	2	0.533	False	0.57	0.11	0.47	False	True			False	low depth
+2203166	3858166	border	arm 1	T	A	False	26	454	0.0573	2	0.533	False	0.57	0.08	0.47	False	True			False	low depth
+2203186	3858186	border	arm 1	G	A	False	27	454	0.0595	2	0.533	False	0.57	0.11	0.47	False	True			False	low depth
+2203225	3858225	border	arm 1	T	A	False	25	453	0.0552	2	0.533	False	0.57	0.12	0.47	False	True			False	low depth
+2203228	3858228	border	arm 1	T	A	False	26	453	0.0574	2	0.533	False	0.57	0.08	0.47	False	True			False	low depth
+2203229	3858229	border	arm 1	T	A	False	27	453	0.0596	2	0.533	False	0.57	0.11	0.47	False	True			False	low depth
+2205074	3860074	border	arm 1	T	A	False	3	413	0.0073	3	0.017	False	0.6	0.0	0.44	False	True			False	low depth
+2213586	3868586	border	arm 1	G	A	False	41	489	0.0838	7	0.114	True	0.63	0.05	0.52	False	False			False	recurrent low-level
+2213597	3868597	border	arm 1	T	A	False	8	489	0.0164	5	0.029	True	0.63	0.0	0.52	False	False			False	recurrent low-level
+2215464	3870464	border	arm 1	C	A	False	3	29	0.1034	3	0.333	False	0.68	0.0	0.54	False	False	0/3	0/26	False	PASS
+2215465	3870465	border	arm 1	C	A	False	10	484	0.0207	5	0.037	True	0.68	0.0	0.54	False	False			False	recurrent low-level
+2217565	3872565	low	arm 1	T	A	False	4	497	0.008	3	0.02	False	0.73	0.0	0.54	False	False	0/4	20/493	False	PASS
+2218111	3873111	low	arm 1	T	A	False	3	481	0.0062	2	0.021	False	0.73	0.0	0.54	False	False	3/3	10/478	True	indel artefact
+2225975	3880975	low	arm 1	T	A	True	8	606	0.0132	5	0.027	True	0.85	0.0	0.63	False	False			False	recurrent low-level
+2226164	3881164	low	arm 1	T	A	False	4	672	0.006	2	0.025	False	0.86	0.0	0.67	False	False	3/4	100/668	True	indel artefact
+2226410	3881410	low	arm 1	C	A	False	3	672	0.0045	2	0.016	False	0.86	0.0	0.67	False	False	0/3	60/669	False	PASS
+2228857	3883857	low	arm 1	G	A	False	3	717	0.0042	3	0.009	False	0.91	0.0	0.7	False	False	1/3	5/714	False	PASS
+2229572	3884572	low	arm 1	C	A	False	3	706	0.0042	3	0.009	False	0.91	0.0	0.69	False	False	0/3	15/703	False	PASS
+2229754	3884754	low	arm 1	G	A	False	9	707	0.0127	1	0.2	False	0.92	0.0	0.69	False	False	0/9	7/698	False	PASS
+2230192	3885192	low	arm 1	G	A	False	5	694	0.0072	4	0.034	True	0.93	0.0	0.69	False	False			False	recurrent low-level
+2235204	3890204	low	arm 1	T	A	False	3	898	0.0033	3	0.019	False	0.97	0.0	0.84	False	False	1/3	10/895	False	PASS
+2236837	3891837	low	arm 1	C	A	False	3	901	0.0033	2	0.014	False	0.98	0.0	0.85	False	False	0/3	4/898	False	PASS
+2237945	3892945	low	arm 1	T	A	False	6	858	0.007	5	0.014	True	0.98	0.0	0.81	False	False			False	recurrent low-level
+2238735	3893735	low	arm 1	C	A	True	5	851	0.0059	4	0.012	True	0.96	0.0	0.81	False	False			False	recurrent low-level
+2238999	3893999	low	arm 1	T	A	False	4	903	0.0044	4	0.008	True	0.96	0.0	0.85	False	False			False	recurrent low-level
+2248094	3903094	low	arm 1	T	A	False	3	803	0.0037	3	0.013	False	0.96	0.0	0.76	False	False	0/3	50/800	False	PASS
+2252174	3907174	low	arm 1	T	A	False	3	936	0.0032	3	0.008	False	1.0	0.0	0.86	False	False	0/3	62/933	False	PASS
+2252176	3907176	low	arm 1	T	A	False	4	913	0.0044	4	0.013	True	1.0	0.0	0.86	False	False			False	recurrent low-level
+2252532	3907532	low	arm 1	T	A	False	3	919	0.0033	3	0.008	False	1.01	0.0	0.86	False	False	0/3	10/916	False	PASS
+2253749	3908749	low	arm 1	T	A	False	3	905	0.0033	2	0.017	False	1.02	0.0	0.86	False	False	3/3	1/902	True	indel artefact
+2254826	3909826	low	arm 1	T	A	False	6	883	0.0068	3	0.033	False	1.01	0.0	0.84	False	False	0/6	111/877	False	PASS
+2257802	3912802	low	arm 1	T	A	False	3	832	0.0036	3	0.014	False	1.02	0.0	0.8	False	False	0/3	14/829	False	PASS
+2260922	3915922	low	arm 1	T	A	False	3	791	0.0038	3	0.009	False	1.04	0.0	0.79	False	False	0/3	33/788	False	PASS
+2265003	3920003	low	arm 1	C	A	False	3	898	0.0033	3	0.014	False	1.05	0.0	0.88	False	False	0/3	6/895	False	PASS
+2265310	3920310	low	arm 1	T	A	False	5	913	0.0055	4	0.014	True	1.05	0.0	0.91	False	False			False	recurrent low-level
+2268604	3923604	low	arm 1	T	A	False	5	921	0.0054	3	0.013	False	1.04	0.0	0.91	False	False	1/5	12/916	False	PASS
+2269111	3924111	low	arm 1	C	A	False	6	915	0.0066	5	0.014	True	1.05	0.0	0.89	False	False			False	recurrent low-level
+2269408	3924408	low	arm 1	T	A	False	3	915	0.0033	3	0.014	False	1.04	0.0	0.91	False	False	0/3	22/912	False	PASS
+2270869	3925869	low	arm 1	C	A	False	3	912	0.0033	2	0.011	False	1.04	0.0	0.89	False	False	1/3	27/909	False	PASS
+2271201	3926201	low	arm 1	C	A	False	15	885	0.0169	6	0.041	True	1.03	0.0	0.85	False	False			False	recurrent low-level
+2272333	3927333	low	arm 1	T	A	False	10	856	0.0117	6	0.023	True	1.04	0.0	0.83	False	False			False	recurrent low-level
+2273196	3928196	low	arm 1	C	A	True	3	832	0.0036	3	0.011	False	1.06	0.0	0.8	False	False	2/3	17/829	True	indel artefact
+2273656	3928656	low	arm 1	T	A	False	8	887	0.009	5	0.024	True	1.05	0.0	0.87	False	False			False	recurrent low-level
+2273658	3928658	low	arm 1	T	A	False	4	865	0.0046	2	0.025	False	1.05	0.0	0.87	False	False	0/4	12/861	False	PASS
+2273949	3928949	low	arm 1	T	A	False	10	842	0.0119	5	0.026	True	1.05	0.0	0.87	False	False			False	recurrent low-level
+2274058	3929058	low	arm 1	T	A	False	4	885	0.0045	4	0.008	True	1.05	0.0	0.87	False	False			False	recurrent low-level
+2274061	3929061	low	arm 1	T	A	False	4	834	0.0048	3	0.027	False	1.05	0.0	0.87	False	False	2/4	31/830	True	indel artefact
+2277177	3932177	low	arm 1	C	A	True	8	897	0.0089	4	0.024	True	1.05	0.0	0.87	False	False			False	recurrent low-level
+2277210	3932210	low	arm 1	T	A	False	3	921	0.0033	2	0.011	False	1.05	0.0	0.9	False	False	0/3	3/918	False	PASS
+2277885	3932885	low	arm 1	T	A	False	10	954	0.0105	5	0.023	True	1.05	0.1	0.92	False	False			False	recurrent low-level
+2281475	3936475	low	arm 1	T	A	True	5	634	0.0079	3	0.026	False	1.06	0.0	0.6	False	False	5/5	3/629	True	indel artefact
+2286658	3941658	low	arm 1	T	A	False	3	1028	0.0029	2	0.01	False	1.07	0.0	0.95	False	False	0/3	15/1025	False	PASS
+2293541	3948541	low	arm 1	C	A	False	3	985	0.003	3	0.02	False	1.12	0.0	0.91	False	False	0/3	4/982	False	PASS
+2294020	3949020	low	arm 1	C	A	False	4	985	0.0041	4	0.02	True	1.12	0.25	0.91	False	False			False	recurrent low-level
+2294051	3949051	low	arm 1	T	A	False	3	939	0.0032	3	0.008	False	1.12	0.0	0.91	False	False	0/3	46/936	False	PASS
+2294357	3949357	low	arm 1	T	A	False	3	983	0.0031	3	0.011	False	1.11	0.0	0.91	False	False	0/3	7/980	False	PASS
+2295813	3950813	low	arm 1	C	A	False	4	876	0.0046	3	0.01	False	1.1	0.0	0.82	False	False	0/4	19/872	False	PASS
+2298081	3953081	low	arm 1	G	A	False	6	817	0.0073	5	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298085	3953085	low	arm 1	T	A	False	26	818	0.0318	5	0.057	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298086	3953086	low	arm 1	G	A	False	26	815	0.0319	5	0.057	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298093	3953093	low	arm 1	C	A	False	3	40	0.075	3	0.5	False	1.02	0.0	0.79	False	False	0/3	30/37	False	PASS
+2298095	3953095	low	arm 1	G	A	False	3	40	0.075	3	0.5	False	1.02	0.0	0.79	False	False	0/3	30/37	False	PASS
+2298100	3953100	low	arm 1	T	A	False	4	824	0.0049	2	0.014	False	1.02	0.0	0.79	False	False	0/4	30/820	False	PASS
+2298107	3953107	low	arm 1	C	A	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	0/3	11/822	False	PASS
+2298111	3953111	low	arm 1	C	A	False	6	825	0.0073	5	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298114	3953114	low	arm 1	T	A	False	11	825	0.0133	6	0.028	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298117	3953117	low	arm 1	C	A	False	3	817	0.0037	3	0.009	False	1.02	0.0	0.79	False	False	1/3	4/814	False	PASS
+2298123	3953123	low	arm 1	T	A	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	3/3	4/822	True	indel artefact
+2298145	3953145	low	arm 1	C	A	False	5	825	0.0061	4	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298151	3953151	low	arm 1	C	A	False	3	10	0.3	3	1.0	False	1.02	0.0	0.79	False	False	0/3	1/7	False	PASS
+2298164	3953164	low	arm 1	G	A	False	6	801	0.0075	4	0.021	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298170	3953170	low	arm 1	G	A	False	4	825	0.0048	4	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298177	3953177	low	arm 1	T	A	False	3	825	0.0036	2	0.014	False	1.02	0.0	0.79	False	False	3/3	28/822	True	indel artefact
+2298178	3953178	low	arm 1	T	A	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	2/3	28/822	True	indel artefact
+2298179	3953179	low	arm 1	G	A	False	7	825	0.0085	5	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298267	3953267	low	arm 1	G	A	False	11	824	0.0133	5	0.044	True	1.08	0.0	0.79	False	False			False	recurrent low-level
+2300690	3955690	low	arm 1	T	A	False	5	1056	0.0047	3	0.012	False	1.09	0.0	0.97	False	False	5/5	58/1051	True	indel artefact
+2305084	3960084	low	arm 1	T	A	False	50	947	0.0528	2	0.627	False	1.09	0.02	0.86	False	False	0/50	22/897	False	PASS
+2306861	3961861	low	arm 1	T	A	False	4	1016	0.0039	3	0.011	False	1.09	0.25	0.89	False	False	4/4	6/1012	True	indel artefact
+2307183	3962183	low	arm 1	T	A	False	3	1016	0.003	2	0.012	False	1.1	0.0	0.89	False	False	0/3	6/1013	False	PASS
+2308487	3963487	low	arm 1	T	A	False	15	947	0.0158	6	0.052	True	1.09	0.13	0.9	False	False			False	recurrent low-level
+2308736	3963736	low	arm 1	T	A	False	3	1026	0.0029	3	0.012	False	1.09	0.0	0.9	False	False	1/3	4/1023	False	PASS
+2309763	3964763	low	arm 1	T	A	False	3	878	0.0034	3	0.013	False	1.08	0.0	0.79	False	False	0/3	34/875	False	PASS
+2316693	3971693	low	arm 1	C	A	False	7	838	0.0084	4	0.015	True	1.08	0.0	0.76	False	False			False	recurrent low-level
+2320071	3975071	low	arm 1	T	A	False	3	865	0.0035	3	0.013	False	1.03	0.0	0.8	False	False	0/3	18/862	False	PASS
+2320280	3975280	low	arm 1	T	A	False	4	813	0.0049	4	0.009	True	1.03	0.25	0.8	False	False			False	recurrent low-level
+2321588	3976588	low	arm 1	T	A	False	4	968	0.0041	2	0.022	False	1.03	0.0	0.9	False	False	0/4	3/964	False	PASS
+2353488	4008488	low	arm 1	C	A	False	20	829	0.0241	1	0.141	False	1.05	0.15	0.84	False	False	0/20	2/809	False	PASS
+2353489	4008489	low	arm 1	C	A	False	21	833	0.0252	1	0.148	False	1.05	0.19	0.84	False	False	1/21	8/812	False	PASS
+2355822	4010822	low	arm 1	T	A	False	3	819	0.0037	3	0.015	False	1.05	0.0	0.82	False	False	0/3	6/816	False	PASS
+2357854	4012854	low	arm 1	T	A	False	3	865	0.0035	2	0.029	False	1.05	0.0	0.86	False	False	1/3	8/862	False	PASS
+2358079	4013079	low	arm 1	T	A	False	51	838	0.0609	7	0.096	True	1.05	0.14	0.83	False	False			False	recurrent low-level
+2360493	4015493	low	arm 1	C	A	False	3	956	0.0031	2	0.011	False	1.07	0.0	0.93	False	False	0/3	10/953	False	PASS
+2361099	4016099	low	arm 1	T	A	False	3	981	0.0031	1	0.019	False	1.07	0.33	0.94	False	False	0/3	4/978	False	PASS
+2361227	4016227	low	arm 1	T	A	False	3	975	0.0031	2	0.024	False	1.08	0.0	0.94	False	False	0/3	15/972	False	PASS
+2365942	4020942	low	arm 1	C	A	False	4	685	0.0058	3	0.017	False	1.11	0.0	0.71	False	False	2/4	37/681	True	indel artefact
+2366984	4021984	low	arm 1	T	A	False	3	1033	0.0029	2	0.011	False	1.1	0.33	0.96	False	False	2/3	49/1030	True	indel artefact
+2367631	4022631	low	arm 1	T	A	False	3	969	0.0031	2	0.011	False	1.1	0.0	0.91	False	False	2/3	11/966	True	indel artefact
+2368053	4023053	low	arm 1	C	A	False	3	951	0.0032	2	0.012	False	1.11	0.33	0.9	False	False	3/3	8/948	True	indel artefact
+2368077	4023077	low	arm 1	T	A	False	3	946	0.0032	2	0.012	False	1.11	0.0	0.9	False	False	3/3	25/943	True	indel artefact
+2370667	4025667	low	arm 1	T	A	False	22	1043	0.0211	7	0.029	True	1.1	0.0	0.97	False	False			False	recurrent low-level
+2373697	4028697	low	arm 1	G	A	True	3	854	0.0035	2	0.017	False	1.11	0.0	0.8	False	False	3/3	0/851	True	indel artefact
+2375513	4030513	low	arm 1	G	A	False	3	1025	0.0029	3	0.006	False	1.1	0.33	0.93	False	False	0/3	21/1022	False	PASS
+2376228	4031228	low	arm 1	G	A	False	3	987	0.003	2	0.013	False	1.11	0.0	0.88	False	False	1/3	81/984	False	PASS
+2377836	4032836	low	arm 1	T	A	False	6	970	0.0062	5	0.023	True	1.1	0.0	0.88	False	False			False	recurrent low-level
+2379402	4034402	low	arm 1	C	A	False	11	962	0.0114	6	0.019	True	1.12	0.09	0.88	False	False			False	recurrent low-level
+2379824	4034824	low	arm 1	T	A	False	4	960	0.0042	4	0.007	True	1.13	0.0	0.88	False	False			False	recurrent low-level
+2380186	4035186	low	arm 1	T	A	False	3	960	0.0031	3	0.006	False	1.13	0.0	0.88	False	False	0/3	10/957	False	PASS
+2385758	4040758	low	arm 1	T	A	False	83	901	0.0921	7	0.131	True	1.12	0.01	0.84	False	False			False	recurrent low-level
+2389132	4044132	low	arm 1	T	A	False	3	797	0.0038	3	0.009	False	1.13	0.0	0.75	False	False	0/3	11/794	False	PASS
+2389450	4044450	low	arm 1	C	A	False	3	817	0.0037	2	0.016	False	1.13	0.0	0.75	False	False	1/3	37/814	False	PASS
+2391691	4046691	low	arm 1	T	A	False	3	1035	0.0029	3	0.009	False	1.13	0.0	0.95	False	False	2/3	12/1032	True	indel artefact
+2392485	4047485	low	arm 1	T	A	False	3	1034	0.0029	2	0.013	False	1.13	0.0	0.94	False	False	0/3	16/1031	False	PASS
+2393001	4048001	low	arm 1	T	A	False	4	967	0.0041	3	0.02	False	1.13	0.0	0.88	False	False	0/4	6/963	False	PASS
+2394050	4049050	low	arm 1	C	A	False	3	988	0.003	2	0.011	False	1.13	0.0	0.9	False	False	0/3	12/985	False	PASS
+2394893	4049893	low	arm 1	T	A	False	3	948	0.0032	2	0.011	False	1.13	0.0	0.87	False	False	0/3	8/945	False	PASS
+2395536	4050536	low	arm 1	T	A	False	3	1016	0.003	2	0.013	False	1.13	0.0	0.92	False	False	1/3	15/1013	False	PASS
+2397040	4052040	low	arm 1	C	A	False	3	1122	0.0027	2	0.011	False	1.14	0.33	1.01	False	False	2/3	14/1119	True	indel artefact
+2397292	4052292	low	arm 1	T	A	False	3	1111	0.0027	2	0.01	False	1.13	0.0	1.03	False	False	1/3	33/1108	False	PASS
+2397611	4052611	low	arm 1	T	A	False	3	1149	0.0026	3	0.006	False	1.13	0.0	1.03	False	False	1/3	26/1146	False	PASS
+2397637	4052637	low	arm 1	T	A	False	3	1157	0.0026	2	0.012	False	1.13	0.0	1.03	False	False	0/3	15/1154	False	PASS
+2397724	4052724	low	arm 1	T	A	False	5	1156	0.0043	4	0.009	True	1.13	0.0	1.03	False	False			False	recurrent low-level
+2398195	4053195	low	arm 1	T	A	False	4	1068	0.0037	3	0.011	False	1.12	0.0	0.94	False	False	1/4	25/1064	False	PASS
+2398892	4053892	low	arm 1	T	A	False	3	983	0.0031	2	0.014	False	1.12	0.0	0.87	False	False	0/3	16/980	False	PASS
+2400898	4055898	low	arm 1	C	A	False	3	1059	0.0028	2	0.012	False	1.13	0.0	0.95	False	False	0/3	5/1056	False	PASS
+2407507	4062507	low	arm 1	T	A	False	3	936	0.0032	3	0.007	False	1.11	0.0	0.87	False	False	3/3	36/933	True	indel artefact
+2407652	4062652	low	arm 1	T	A	False	3	974	0.0031	3	0.012	False	1.11	0.0	0.87	False	False	1/3	21/971	False	PASS
+2410941	4065941	low	arm 1	C	A	False	4	904	0.0044	3	0.015	False	1.09	0.0	0.82	False	False	3/4	7/900	True	indel artefact
+2413297	4068297	low	arm 1	C	A	False	4	1050	0.0038	3	0.014	False	1.04	0.0	0.96	False	False	4/4	0/1046	True	indel artefact
+2413300	4068300	low	arm 1	G	A	False	4	1046	0.0038	3	0.011	False	1.07	0.0	0.96	False	False	0/4	4/1042	False	PASS
+2416566	4071566	low	arm 1	T	A	False	3	871	0.0034	2	0.015	False	1.06	0.0	0.78	False	False	1/3	125/868	False	PASS
+2416568	4071568	low	arm 1	T	A	False	4	798	0.005	4	0.014	True	1.06	0.0	0.78	False	False			False	recurrent low-level
+2417606	4072606	low	arm 1	G	A	False	5	1104	0.0045	5	0.007	True	1.07	0.0	0.99	False	False			False	recurrent low-level
+2417772	4072772	low	arm 1	T	A	False	3	1048	0.0029	3	0.006	False	1.07	0.0	1.03	False	False	1/3	29/1045	False	PASS
+2419071	4074071	low	arm 1	C	A	False	3	1027	0.0029	3	0.006	False	1.07	0.0	0.91	False	False	0/3	27/1024	False	PASS
+2419344	4074344	low	arm 1	T	A	False	3	1018	0.0029	3	0.006	False	1.07	0.0	0.91	False	False	0/3	7/1015	False	PASS
+2420195	4075195	low	arm 1	C	A	False	3	973	0.0031	2	0.012	False	1.08	0.0	0.87	False	False	1/3	18/970	False	PASS
+2423939	4078939	low	arm 1	T	A	False	3	1068	0.0028	2	0.011	False	1.07	0.0	0.96	False	False	0/3	9/1065	False	PASS
+2429549	4084549	low	arm 1	C	A	False	3	958	0.0031	2	0.02	False	1.09	0.0	0.9	False	False	0/3	6/955	False	PASS
+2434811	4089811	low	arm 1	T	A	False	3	703	0.0043	3	0.009	False	1.06	0.0	0.66	False	False	0/3	47/700	False	PASS
+2435618	4090618	low	arm 1	T	A	False	3	703	0.0043	3	0.009	False	1.08	0.0	0.66	False	False	1/3	30/700	False	PASS
+2436451	4091451	low	arm 1	C	A	False	12	62	0.1935	5	0.375	False	1.07	0.0	0.93	False	False	1/12	0/50	False	PASS
+2436652	4091652	low	arm 1	T	A	False	6	969	0.0062	4	0.012	True	1.07	0.0	0.92	False	False			False	recurrent low-level
+2436981	4091981	low	arm 1	T	A	False	3	966	0.0031	3	0.025	False	1.06	0.0	0.92	False	False	1/3	46/963	False	PASS
+2442832	4097832	low	arm 1	T	A	False	4	1037	0.0039	3	0.01	False	1.05	0.0	0.99	False	False	3/4	10/1033	True	indel artefact
+2453407	4108407	low	arm 1	G	A	False	4	882	0.0045	4	0.009	True	1.05	0.0	0.86	False	False			False	recurrent low-level
+2455052	4110052	low	arm 1	C	A	False	3	972	0.0031	3	0.007	False	1.07	0.0	0.95	False	False	1/3	9/969	False	PASS
+2455160	4110160	low	arm 1	C	A	False	4	966	0.0041	2	0.014	False	1.07	0.0	0.95	False	False	0/4	87/962	False	PASS
+2455229	4110229	low	arm 1	T	A	False	3	969	0.0031	3	0.007	False	1.07	0.0	0.95	False	False	0/3	140/966	False	PASS
+2456542	4111542	low	arm 1	C	A	False	10	912	0.011	5	0.023	True	1.06	0.0	0.89	False	False			False	recurrent low-level
+2458817	4113817	low	arm 1	C	A	False	3	910	0.0033	2	0.012	False	1.05	0.0	0.9	False	False	3/3	8/907	True	indel artefact
+2465629	4120629	low	arm 1	T	A	False	4	797	0.005	4	0.02	True	1.02	0.0	0.82	False	False			False	recurrent low-level
+2467410	4122410	low	arm 1	T	A	False	3	826	0.0036	3	0.025	False	1.04	0.0	0.86	False	False	1/3	38/823	False	PASS
+2467419	4122419	low	arm 1	G	A	False	6	871	0.0069	5	0.014	True	1.04	0.0	0.86	False	False			False	recurrent low-level
+2471796	4126796	low	arm 1	T	A	False	3	865	0.0035	2	0.012	False	1.03	0.0	0.82	False	False	0/3	6/862	False	PASS
+2471814	4126814	low	arm 1	T	A	False	7	791	0.0088	4	0.024	True	1.04	0.0	0.82	False	False			False	recurrent low-level
+2471822	4126822	low	arm 1	T	A	False	3	861	0.0035	3	0.009	False	1.04	0.0	0.82	False	False	0/3	34/858	False	PASS
+2474286	4129286	low	arm 1	T	A	False	3	865	0.0035	3	0.017	False	1.03	0.0	0.82	False	False	1/3	3/862	False	PASS
+2478130	4133130	low	arm 1	T	A	False	24	897	0.0268	2	0.349	False	1.04	0.0	0.85	False	False	0/24	8/873	False	PASS
+2478134	4133134	low	arm 1	T	A	False	24	898	0.0267	2	0.349	False	1.04	0.0	0.85	False	False	23/24	49/874	True	indel artefact
+2478136	4133136	low	arm 1	C	A	False	24	898	0.0267	2	0.349	False	1.04	0.0	0.85	False	False	24/24	46/874	True	indel artefact
+2480076	4135076	low	arm 1	C	A	False	3	910	0.0033	3	0.015	False	1.02	0.0	0.87	False	False	0/3	11/907	False	PASS
+2493664	4148664	low	arm 1	T	A	False	3	851	0.0035	3	0.014	False	0.98	0.0	0.84	False	False	1/3	13/848	False	PASS
+2493668	4148668	low	arm 1	T	A	False	5	878	0.0057	4	0.013	True	0.98	0.0	0.84	False	False			False	recurrent low-level
+2497173	4152173	low	arm 1	T	A	False	3	937	0.0032	3	0.009	False	1.01	0.0	0.92	False	False	1/3	21/934	False	PASS
+2509712	4164712	low	arm 1	T	A	False	3	638	0.0047	3	0.011	False	1.05	0.0	0.61	False	False	0/3	10/635	False	PASS
+2512024	4167024	low	arm 1	G	A	False	5	920	0.0054	4	0.013	True	1.04	0.0	0.88	False	False			False	recurrent low-level
+2512072	4167072	low	arm 1	G	A	False	3	915	0.0033	3	0.007	False	1.05	0.0	0.88	False	False	0/3	26/912	False	PASS
+2513579	4168579	low	arm 1	T	A	False	3	883	0.0034	2	0.017	False	1.08	0.0	0.87	False	False	0/3	33/880	False	PASS
+2039219	3694219	border	arm 1	T	C	False	10	334	0.0299	5	0.083	True	0.46	0.4	0.35	False	True			False	recurrent low-level
+2039222	3694222	border	arm 1	T	C	False	3	334	0.009	2	0.036	False	0.46	0.33	0.35	False	True			False	low depth
+2039249	3694249	border	arm 1	T	C	False	17	334	0.0509	5	0.078	True	0.46	0.53	0.35	True	True			False	extra copy
+2039487	3694487	border	arm 1	T	C	False	3	312	0.0096	2	0.037	False	0.46	1.0	0.35	True	True			False	extra copy
+2039502	3694502	border	arm 1	T	C	False	3	328	0.0091	1	0.056	False	0.46	0.67	0.35	True	True			False	extra copy
+2043461	3698461	border	arm 1	A	C	False	3	336	0.0089	3	0.02	False	0.43	1.0	0.36	True	True			False	extra copy
+2043463	3698463	border	arm 1	A	C	False	3	326	0.0092	3	0.029	False	0.43	0.67	0.36	True	True			False	extra copy
+2045120	3700120	border	arm 1	A	C	False	3	33	0.0909	3	0.25	False	0.42	1.0	0.34	True	True			False	extra copy
+2045422	3700422	border	arm 1	T	C	False	5	283	0.0177	4	0.041	True	0.4	0.8	0.34	True	True			False	extra copy
+2045617	3700617	border	arm 1	A	C	False	23	307	0.0749	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045743	3700743	border	arm 1	A	C	False	23	306	0.0752	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045747	3700747	border	arm 1	T	C	False	23	306	0.0752	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045768	3700768	border	arm 1	A	C	False	23	306	0.0752	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2050726	3705726	border	arm 1	T	C	False	3	501	0.006	2	0.018	False	0.56	0.67	0.46	True	True			False	extra copy
+2051112	3706112	border	arm 1	T	C	False	8	493	0.0162	6	0.045	True	0.55	0.62	0.45	True	True			False	extra copy
+2052898	3707898	border	arm 1	T	C	False	4	91	0.044	3	0.118	False	0.56	0.25	0.46	False	True			False	low depth
+2054118	3709118	border	arm 1	T	C	False	16	36	0.4444	6	0.8	False	0.56	0.56	0.46	True	True			False	extra copy
+2060569	3715569	border	arm 1	T	C	False	4	526	0.0076	3	0.029	False	0.56	0.25	0.47	False	True			False	low depth
+2060657	3715657	border	arm 1	A	C	False	7	528	0.0133	4	0.028	True	0.56	0.29	0.47	False	True			False	recurrent low-level
+2062463	3717463	border	arm 1	T	C	False	8	462	0.0173	5	0.039	True	0.56	0.12	0.44	False	True			False	recurrent low-level
+2062927	3717927	border	arm 1	A	C	False	4	467	0.0086	3	0.021	False	0.55	0.5	0.44	False	True			False	low depth
+2063162	3718162	border	arm 1	T	C	False	5	20	0.25	3	1.0	False	0.55	0.2	0.44	False	True			False	low depth
+2074163	3729163	border	arm 1	A	C	False	4	85	0.0471	4	0.111	True	0.51	0.0	0.41	False	True			False	recurrent low-level
+2074166	3729166	border	arm 1	T	C	False	25	447	0.0559	6	0.112	True	0.51	0.0	0.41	False	True			False	recurrent low-level
+2074172	3729172	border	arm 1	T	C	False	28	447	0.0626	6	0.103	True	0.51	0.0	0.41	False	True			False	recurrent low-level
+2074759	3729759	border	arm 1	T	C	False	5	443	0.0113	4	0.029	True	0.51	0.0	0.41	False	True			False	recurrent low-level
+2074914	3729914	border	arm 1	T	C	False	4	449	0.0089	4	0.026	True	0.5	0.0	0.41	False	True			False	recurrent low-level
+2076370	3731370	border	arm 1	T	C	False	5	45	0.1111	3	0.5	False	0.48	0.0	0.41	False	True			False	low depth
+2107328	3762328	border	arm 1	T	C	True	4	517	0.0077	3	0.029	False	0.62	0.0	0.47	False	True			False	low depth
+2108743	3763743	border	arm 1	A	C	False	4	545	0.0073	4	0.025	True	0.62	0.0	0.52	False	False			False	recurrent low-level
+2111278	3766278	border	arm 1	A	C	False	3	469	0.0064	2	0.024	False	0.58	0.0	0.47	False	True			False	low depth
+2116652	3771652	border	arm 1	T	C	False	19	482	0.0394	6	0.062	True	0.56	0.26	0.48	False	True			False	recurrent low-level
+2135717	3790717	border	arm 1	T	C	True	4	321	0.0125	3	0.056	False	0.45	0.0	0.36	False	True			False	low depth
+2136213	3791213	border	arm 1	A	C	False	29	317	0.0915	4	0.521	False	0.45	0.0	0.37	False	True			False	low depth
+2136216	3791216	border	arm 1	A	C	False	7	318	0.022	6	0.059	True	0.45	0.0	0.37	False	True			False	recurrent low-level
+2136484	3791484	border	arm 1	A	C	False	6	23	0.2609	4	1.0	False	0.46	0.17	0.37	False	True			False	low depth
+2142354	3797354	border	arm 1	T	C	False	3	290	0.0103	2	0.039	False	0.46	0.0	0.36	False	True			False	low depth
+2142360	3797360	border	arm 1	A	C	False	3	290	0.0103	3	0.026	False	0.46	0.0	0.36	False	True			False	low depth
+2143770	3798770	border	arm 1	T	C	False	31	327	0.0948	2	0.638	False	0.47	0.03	0.38	False	True			False	low depth
+2144323	3799323	border	arm 1	T	C	False	3	303	0.0099	2	0.033	False	0.47	0.0	0.36	False	True			False	low depth
+2144335	3799335	border	arm 1	T	C	False	6	303	0.0198	4	0.067	True	0.48	0.0	0.36	False	True			False	recurrent low-level
+2160671	3815671	border	arm 1	A	C	False	5	461	0.0108	4	0.022	True	0.59	0.2	0.48	False	True			False	recurrent low-level
+2167517	3822517	border	arm 1	A	C	False	3	536	0.0056	2	0.029	False	0.62	1.0	0.54	True	False			False	extra copy
+2167519	3822519	border	arm 1	A	C	False	4	506	0.0079	3	0.026	False	0.62	1.0	0.54	True	False			False	extra copy
+2180694	3835694	border	arm 1	T	C	False	3	453	0.0066	3	0.015	False	0.56	1.0	0.51	True	False			False	extra copy
+2180696	3835696	border	arm 1	A	C	False	21	472	0.0445	7	0.082	True	0.56	0.9	0.51	True	False			False	extra copy
+2180699	3835699	border	arm 1	G	C	False	20	472	0.0424	7	0.082	True	0.55	0.9	0.51	True	False			False	extra copy
+2180846	3835846	border	arm 1	T	C	False	81	471	0.172	7	0.26	False	0.55	1.0	0.51	True	False			False	extra copy
+2180855	3835855	border	arm 1	A	C	False	77	471	0.1635	7	0.26	False	0.55	1.0	0.51	True	False			False	extra copy
+2180857	3835857	border	arm 1	A	C	False	4	464	0.0086	2	0.027	False	0.55	1.0	0.51	True	False			False	extra copy
+2180950	3835950	border	arm 1	A	C	False	3	459	0.0065	3	0.05	False	0.55	1.0	0.5	True	False			False	extra copy
+2181090	3836090	border	arm 1	A	C	False	4	81	0.0494	3	0.1	False	0.55	1.0	0.5	True	False			False	extra copy
+2181504	3836504	border	arm 1	T	C	False	81	447	0.1812	7	0.274	False	0.54	1.0	0.5	True	False			False	extra copy
+2182335	3837335	border	arm 1	A	C	False	3	424	0.0071	1	0.043	False	0.54	1.0	0.49	True	True			False	extra copy
+2182494	3837494	border	arm 1	T	C	False	82	428	0.1916	7	0.375	False	0.54	1.0	0.49	True	True			False	extra copy
+2182519	3837519	border	arm 1	T	C	False	82	428	0.1916	7	0.375	False	0.54	1.0	0.49	True	True			False	extra copy
+2182567	3837567	border	arm 1	T	C	False	82	428	0.1916	7	0.375	False	0.54	1.0	0.49	True	True			False	extra copy
+2182659	3837659	border	arm 1	A	C	False	3	428	0.007	2	0.028	False	0.54	1.0	0.49	True	True			False	extra copy
+2182685	3837685	border	arm 1	T	C	False	5	428	0.0117	4	0.042	True	0.54	1.0	0.49	True	True			False	extra copy
+2182806	3837806	border	arm 1	G	C	False	82	428	0.1916	7	0.375	False	0.53	1.0	0.47	True	True			False	extra copy
+2183299	3838299	border	arm 1	T	C	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183333	3838333	border	arm 1	A	C	False	36	81	0.4444	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183342	3838342	border	arm 1	T	C	False	40	82	0.4878	7	0.667	False	0.53	1.0	0.44	True	True			False	extra copy
+2183343	3838343	border	arm 1	T	C	False	40	82	0.4878	7	0.667	False	0.53	1.0	0.44	True	True			False	extra copy
+2183369	3838369	border	arm 1	T	C	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183378	3838378	border	arm 1	T	C	False	34	81	0.4198	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183379	3838379	border	arm 1	T	C	False	34	81	0.4198	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183382	3838382	border	arm 1	A	C	False	34	82	0.4146	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183385	3838385	border	arm 1	A	C	False	3	49	0.0612	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183389	3838389	border	arm 1	T	C	False	3	49	0.0612	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183391	3838391	border	arm 1	T	C	False	3	49	0.0612	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183403	3838403	border	arm 1	A	C	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183411	3838411	border	arm 1	T	C	False	36	82	0.439	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183412	3838412	border	arm 1	T	C	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183420	3838420	border	arm 1	A	C	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183449	3838449	border	arm 1	A	C	False	40	82	0.4878	7	0.8	False	0.53	1.0	0.44	True	True			False	extra copy
+2183451	3838451	border	arm 1	G	C	False	3	82	0.0366	3	0.1	False	0.53	1.0	0.44	True	True			False	extra copy
+2183453	3838453	border	arm 1	T	C	False	40	82	0.4878	7	0.667	False	0.53	1.0	0.44	True	True			False	extra copy
+2183460	3838460	border	arm 1	T	C	False	5	82	0.061	4	0.154	False	0.53	1.0	0.44	True	True			False	extra copy
+2183466	3838466	border	arm 1	A	C	False	40	82	0.4878	7	0.667	False	0.53	1.0	0.44	True	True			False	extra copy
+2183491	3838491	border	arm 1	G	C	False	17	418	0.0407	6	0.083	True	0.53	1.0	0.44	True	True			False	extra copy
+2183493	3838493	border	arm 1	A	C	False	17	418	0.0407	6	0.083	True	0.53	1.0	0.44	True	True			False	extra copy
+2183504	3838504	border	arm 1	T	C	False	60	416	0.1442	7	0.304	False	0.53	1.0	0.44	True	True			False	extra copy
+2183506	3838506	border	arm 1	A	C	False	60	416	0.1442	7	0.304	False	0.53	1.0	0.44	True	True			False	extra copy
+2183510	3838510	border	arm 1	T	C	False	17	357	0.0476	6	0.103	True	0.53	1.0	0.44	True	True			False	extra copy
+2183512	3838512	border	arm 1	T	C	False	70	415	0.1687	7	0.348	False	0.53	1.0	0.44	True	True			False	extra copy
+2183518	3838518	border	arm 1	T	C	False	61	409	0.1491	7	0.304	False	0.53	1.0	0.44	True	True			False	extra copy
+2183528	3838528	border	arm 1	T	C	False	61	408	0.1495	7	0.304	False	0.53	1.0	0.44	True	True			False	extra copy
+2183533	3838533	border	arm 1	T	C	False	3	408	0.0074	3	0.043	False	0.53	0.67	0.44	True	True			False	extra copy
+2183539	3838539	border	arm 1	T	C	False	7	409	0.0171	4	0.051	True	0.53	0.86	0.44	True	True			False	extra copy
+2183540	3838540	border	arm 1	T	C	False	14	409	0.0342	6	0.085	True	0.53	1.0	0.44	True	True			False	extra copy
+2183542	3838542	border	arm 1	T	C	False	4	408	0.0098	4	0.043	True	0.53	0.75	0.44	True	True			False	extra copy
+2183544	3838544	border	arm 1	A	C	False	14	410	0.0341	6	0.085	True	0.53	1.0	0.44	True	True			False	extra copy
+2183550	3838550	border	arm 1	A	C	False	14	410	0.0341	6	0.085	True	0.53	1.0	0.44	True	True			False	extra copy
+2183551	3838551	border	arm 1	T	C	False	7	410	0.0171	4	0.051	True	0.53	0.86	0.44	True	True			False	extra copy
+2183558	3838558	border	arm 1	T	C	False	61	418	0.1459	7	0.304	False	0.53	1.0	0.44	True	True			False	extra copy
+2183561	3838561	border	arm 1	T	C	False	4	418	0.0096	3	0.024	False	0.53	1.0	0.44	True	True			False	extra copy
+2183575	3838575	border	arm 1	T	C	False	10	415	0.0241	5	0.05	True	0.53	0.9	0.44	True	True			False	extra copy
+2183584	3838584	border	arm 1	T	C	False	17	99	0.1717	6	0.263	False	0.53	0.94	0.44	True	True			False	extra copy
+2183587	3838587	border	arm 1	T	C	False	11	96	0.1146	5	0.235	False	0.53	0.91	0.44	True	True			False	extra copy
+2183625	3838625	border	arm 1	T	C	False	8	86	0.093	5	0.154	False	0.53	0.88	0.44	True	True			False	extra copy
+2183626	3838626	border	arm 1	T	C	False	8	86	0.093	5	0.154	False	0.53	0.88	0.44	True	True			False	extra copy
+2183739	3838739	border	arm 1	G	C	False	72	395	0.1823	7	0.364	False	0.53	1.0	0.44	True	True			False	extra copy
+2183740	3838740	border	arm 1	A	C	False	72	399	0.1805	7	0.364	False	0.53	1.0	0.44	True	True			False	extra copy
+2197677	3852677	border	arm 1	A	C	False	3	8	0.375	3	1.0	False	0.53	0.0	0.44	False	True			False	low depth
+2198496	3853496	border	arm 1	T	C	False	15	469	0.032	6	0.062	True	0.55	0.2	0.48	False	True			False	recurrent low-level
+2198499	3853499	border	arm 1	T	C	False	7	468	0.015	6	0.04	True	0.55	0.14	0.48	False	True			False	recurrent low-level
+2198505	3853505	border	arm 1	T	C	False	20	468	0.0427	7	0.06	True	0.55	0.2	0.48	False	True			False	recurrent low-level
+2201256	3856256	border	arm 1	T	C	False	5	408	0.0123	4	0.029	True	0.53	0.0	0.45	False	True			False	recurrent low-level
+2202744	3857744	border	arm 1	T	C	False	4	10	0.4	3	0.667	False	0.53	0.0	0.47	False	True			False	low depth
+2203162	3858162	border	arm 1	T	C	False	27	453	0.0596	2	0.533	False	0.57	0.11	0.47	False	True			False	low depth
+2203226	3858226	border	arm 1	A	C	False	24	453	0.053	2	0.533	False	0.57	0.08	0.47	False	True			False	low depth
+2215657	3870657	border	arm 1	A	C	False	3	499	0.006	3	0.013	False	0.68	0.0	0.54	False	False	2/3	10/496	True	indel artefact
+2217877	3872877	low	arm 1	T	C	False	8	511	0.0157	6	0.031	True	0.73	0.0	0.55	False	False			False	recurrent low-level
+2217883	3872883	low	arm 1	T	C	False	76	511	0.1487	7	0.19	False	0.73	0.04	0.55	False	False	0/76	49/435	False	PASS
+2217886	3872886	low	arm 1	T	C	False	6	511	0.0117	3	0.025	False	0.73	0.0	0.55	False	False	0/6	16/505	False	PASS
+2226409	3881409	low	arm 1	T	C	False	3	672	0.0045	2	0.016	False	0.86	0.0	0.67	False	False	0/3	60/669	False	PASS
+2228261	3883261	low	arm 1	T	C	False	3	714	0.0042	3	0.009	False	0.89	0.0	0.7	False	False	0/3	36/711	False	PASS
+2235869	3890869	low	arm 1	T	C	False	3	917	0.0033	3	0.008	False	0.98	0.0	0.87	False	False	1/3	11/914	False	PASS
+2238736	3893736	low	arm 1	A	C	False	6	862	0.007	4	0.014	True	0.96	0.0	0.82	False	False			False	recurrent low-level
+2238952	3893952	low	arm 1	G	C	False	3	915	0.0033	3	0.008	False	0.96	0.0	0.87	False	False	2/3	14/912	True	indel artefact
+2245924	3900924	low	arm 1	T	C	False	3	756	0.004	2	0.016	False	0.94	0.0	0.72	False	False	0/3	18/753	False	PASS
+2250622	3905622	low	arm 1	A	C	False	5	750	0.0067	4	0.02	True	0.99	0.0	0.72	False	False			False	recurrent low-level
+2258368	3913368	low	arm 1	A	C	False	3	832	0.0036	2	0.015	False	1.03	0.0	0.8	False	False	0/3	3/829	False	PASS
+2258837	3913837	low	arm 1	A	C	False	4	18	0.2222	3	0.667	False	1.03	0.0	0.77	False	False	2/4	4/14	False	PASS
+2258850	3913850	low	arm 1	G	C	False	4	782	0.0051	3	0.016	False	1.03	0.0	0.77	False	False	4/4	14/778	True	indel artefact
+2265309	3920309	low	arm 1	T	C	False	3	11	0.2727	2	0.667	False	1.05	0.0	0.91	False	False	0/3	4/8	False	PASS
+2269110	3924110	low	arm 1	A	C	False	6	915	0.0066	4	0.014	True	1.05	0.0	0.89	False	False			False	recurrent low-level
+2269393	3924393	low	arm 1	T	C	False	4	925	0.0043	3	0.014	False	1.04	0.0	0.91	False	False	4/4	6/921	True	indel artefact
+2270005	3925005	low	arm 1	G	C	False	4	901	0.0044	3	0.011	False	1.04	0.0	0.89	False	False	2/4	8/897	True	indel artefact
+2270871	3925871	low	arm 1	T	C	False	3	902	0.0033	2	0.011	False	1.04	0.0	0.89	False	False	0/3	21/899	False	PASS
+2278338	3933338	low	arm 1	T	C	False	3	840	0.0036	2	0.013	False	1.05	0.0	0.88	False	False	2/3	33/837	True	indel artefact
+2278344	3933344	low	arm 1	T	C	False	7	837	0.0084	5	0.013	True	1.05	0.0	0.88	False	False			False	recurrent low-level
+2278369	3933369	low	arm 1	T	C	False	3	909	0.0033	1	0.027	False	1.05	0.0	0.88	False	False	0/3	22/906	False	PASS
+2290091	3945091	low	arm 1	T	C	False	3	913	0.0033	3	0.011	False	1.09	0.33	0.86	False	False	0/3	3/910	False	PASS
+2291353	3946353	low	arm 1	T	C	False	4	936	0.0043	4	0.024	True	1.1	0.0	0.88	False	False			False	recurrent low-level
+2293176	3948176	low	arm 1	T	C	False	3	866	0.0035	1	0.02	False	1.11	0.0	0.81	False	False	0/3	42/863	False	PASS
+2294019	3949019	low	arm 1	T	C	False	4	985	0.0041	4	0.02	True	1.12	0.25	0.91	False	False			False	recurrent low-level
+2294768	3949768	low	arm 1	T	C	False	4	967	0.0041	3	0.009	False	1.11	0.0	0.98	False	False	2/4	38/963	True	indel artefact
+2295045	3950045	low	arm 1	A	C	False	3	1006	0.003	3	0.008	False	1.1	0.0	0.98	False	False	0/3	19/1003	False	PASS
+2298082	3953082	low	arm 1	G	C	False	3	818	0.0037	3	0.019	False	1.02	0.0	0.79	False	False	3/3	8/815	True	indel artefact
+2298119	3953119	low	arm 1	T	C	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	0/3	15/822	False	PASS
+2298122	3953122	low	arm 1	T	C	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	0/3	15/822	False	PASS
+2298125	3953125	low	arm 1	T	C	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	0/3	7/822	False	PASS
+2298128	3953128	low	arm 1	A	C	False	5	825	0.0061	4	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298135	3953135	low	arm 1	T	C	False	3	820	0.0037	3	0.02	False	1.02	0.0	0.79	False	False	3/3	4/817	True	indel artefact
+2298156	3953156	low	arm 1	T	C	False	3	820	0.0037	3	0.019	False	1.02	0.0	0.79	False	False	3/3	1/817	True	indel artefact
+2298164	3953164	low	arm 1	G	C	False	3	801	0.0037	3	0.02	False	1.02	0.0	0.79	False	False	3/3	7/798	True	indel artefact
+2298170	3953170	low	arm 1	G	C	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	3/3	9/822	True	indel artefact
+2298171	3953171	low	arm 1	G	C	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	3/3	9/822	True	indel artefact
+2298175	3953175	low	arm 1	A	C	False	4	825	0.0048	4	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298177	3953177	low	arm 1	T	C	False	5	825	0.0061	4	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298182	3953182	low	arm 1	A	C	False	3	819	0.0037	2	0.016	False	1.02	0.0	0.79	False	False	3/3	21/816	True	indel artefact
+2298188	3953188	low	arm 1	A	C	False	3	818	0.0037	3	0.019	False	1.02	0.0	0.79	False	False	3/3	810/815	False	PASS
+2298196	3953196	low	arm 1	A	C	False	19	821	0.0231	5	0.192	False	1.07	0.0	0.79	False	False	19/19	597/802	False	PASS
+2298198	3953198	low	arm 1	A	C	False	11	820	0.0134	4	0.154	False	1.07	0.0	0.79	False	False	11/11	604/809	False	PASS
+2298200	3953200	low	arm 1	A	C	False	6	820	0.0073	3	0.058	False	1.07	0.0	0.79	False	False	6/6	333/814	True	indel artefact
+2298204	3953204	low	arm 1	A	C	False	6	824	0.0073	2	0.096	False	1.07	0.0	0.79	False	False	6/6	39/818	True	indel artefact
+2298206	3953206	low	arm 1	A	C	False	5	824	0.0061	4	0.038	True	1.07	0.0	0.79	False	False			False	recurrent low-level
+2298972	3953972	low	arm 1	A	C	False	3	838	0.0036	3	0.017	False	1.09	0.0	0.83	False	False	3/3	13/835	True	indel artefact
+2299048	3954048	low	arm 1	T	C	False	4	828	0.0048	4	0.018	True	1.09	0.0	0.83	False	False			False	recurrent low-level
+2316692	3971692	low	arm 1	T	C	False	8	838	0.0095	4	0.022	True	1.08	0.12	0.76	False	False			False	recurrent low-level
+2325625	3980625	low	arm 1	A	C	False	7	850	0.0082	3	0.03	False	1.01	0.29	0.88	False	False	6/7	40/843	True	indel artefact
+2330218	3985218	low	arm 1	T	C	True	5	818	0.0061	2	0.017	False	0.99	0.0	0.81	False	False	5/5	1/813	True	indel artefact
+2331232	3986232	low	arm 1	A	C	False	3	559	0.0054	3	0.031	False	0.99	0.0	0.27	False	True			False	low depth
+2357432	4012432	low	arm 1	T	C	False	3	854	0.0035	3	0.007	False	1.05	0.0	0.86	False	False	2/3	3/851	True	indel artefact
+2360908	4015908	low	arm 1	T	C	False	6	923	0.0065	4	0.019	True	1.07	0.33	0.89	False	False			False	recurrent low-level
+2365667	4020667	low	arm 1	G	C	False	5	760	0.0066	4	0.019	True	1.11	0.0	0.71	False	False			False	recurrent low-level
+2365877	4020877	low	arm 1	T	C	False	3	760	0.0039	3	0.008	False	1.11	0.0	0.71	False	False	0/3	65/757	False	PASS
+2369694	4024694	low	arm 1	A	C	False	16	1024	0.0156	5	0.027	True	1.1	0.0	0.94	False	False			False	recurrent low-level
+2375520	4030520	low	arm 1	T	C	False	8	1025	0.0078	3	0.031	False	1.1	0.0	0.93	False	False	8/8	7/1017	True	indel artefact
+2377089	4032089	low	arm 1	T	C	False	3	985	0.003	2	0.012	False	1.11	0.0	0.88	False	False	0/3	27/982	False	PASS
+2377092	4032092	low	arm 1	T	C	False	4	987	0.0041	4	0.01	True	1.11	0.0	0.88	False	False			False	recurrent low-level
+2379401	4034401	low	arm 1	T	C	False	9	962	0.0094	6	0.019	True	1.12	0.11	0.88	False	False			False	recurrent low-level
+2393922	4048922	low	arm 1	T	C	False	57	992	0.0575	2	0.457	False	1.13	0.02	0.9	False	False	1/57	17/935	False	PASS
+2394049	4049049	low	arm 1	T	C	False	3	988	0.003	2	0.011	False	1.13	0.0	0.9	False	False	0/3	0/985	False	PASS
+2394051	4049051	low	arm 1	A	C	False	4	992	0.004	3	0.019	False	1.13	0.0	0.9	False	False	4/4	12/988	True	indel artefact
+2397731	4052731	low	arm 1	A	C	False	4	1119	0.0036	4	0.006	True	1.13	0.0	1.03	False	False			False	recurrent low-level
+2399269	4054269	low	arm 1	G	C	False	4	978	0.0041	3	0.014	False	1.13	0.0	0.87	False	False	0/4	25/974	False	PASS
+2401764	4056764	low	arm 1	T	C	False	4	890	0.0045	1	0.05	False	1.11	0.0	0.78	False	False	0/4	9/886	False	PASS
+2411053	4066053	low	arm 1	G	C	False	41	904	0.0454	2	0.473	False	1.09	0.0	0.82	False	False	0/41	27/863	False	PASS
+2413289	4068289	low	arm 1	A	C	False	4	1050	0.0038	3	0.014	False	1.04	0.0	0.96	False	False	4/4	10/1046	True	indel artefact
+2413292	4068292	low	arm 1	G	C	False	4	1049	0.0038	3	0.014	False	1.04	0.0	0.96	False	False	4/4	9/1045	True	indel artefact
+2425336	4080336	low	arm 1	T	C	False	11	950	0.0116	6	0.034	True	1.08	0.0	0.96	False	False			False	recurrent low-level
+2429750	4084750	low	arm 1	T	C	False	3	959	0.0031	2	0.012	False	1.09	0.0	0.9	False	False	1/3	18/956	False	PASS
+2437444	4092444	low	arm 1	T	C	False	4	961	0.0042	3	0.011	False	1.06	0.0	0.92	False	False	4/4	38/957	True	indel artefact
+2438441	4093441	low	arm 1	A	C	False	3	897	0.0033	2	0.011	False	1.05	0.0	0.86	False	False	0/3	33/894	False	PASS
+2439729	4094729	low	arm 1	G	C	False	5	888	0.0056	4	0.011	True	1.06	0.0	0.87	False	False			False	recurrent low-level
+2440916	4095916	low	arm 1	T	C	False	6	895	0.0067	5	0.014	True	1.04	0.0	0.92	False	False			False	recurrent low-level
+2454305	4109305	low	arm 1	T	C	False	3	883	0.0034	2	0.012	False	1.07	0.0	0.86	False	False	0/3	13/880	False	PASS
+2455162	4110162	low	arm 1	A	C	False	4	908	0.0044	3	0.012	False	1.07	0.0	0.95	False	False	1/4	28/904	False	PASS
+2456541	4111541	low	arm 1	A	C	False	5	912	0.0055	4	0.015	True	1.06	0.0	0.89	False	False			False	recurrent low-level
+2456543	4111543	low	arm 1	A	C	False	5	910	0.0055	4	0.012	True	1.06	0.0	0.89	False	False			False	recurrent low-level
+2467922	4122922	low	arm 1	A	C	False	3	865	0.0035	3	0.008	False	1.04	0.0	0.85	False	False	2/3	31/862	True	indel artefact
+2473450	4128450	low	arm 1	T	C	True	3	858	0.0035	3	0.006	False	1.04	0.0	0.82	False	False	3/3	5/855	True	indel artefact
+2480760	4135760	low	arm 1	T	C	False	398	817	0.4871	4	1.0	False	1.01	0.0	0.78	False	False	5/398	3/419	False	PASS
+2500031	4155031	low	arm 1	T	C	False	3	930	0.0032	3	0.007	False	1.03	0.0	0.89	False	False	0/3	49/927	False	PASS
+2513728	4168728	low	arm 1	G	C	False	20	909	0.022	1	0.126	False	1.08	0.0	0.87	False	False	0/20	5/889	False	PASS
+2029797	3684797	border	arm 1	A	G	False	3	355	0.0085	2	0.154	False	0.48	1.0	0.36	True	True			False	extra copy
+2040497	3695497	border	arm 1	A	G	False	6	340	0.0176	4	0.056	True	0.48	0.5	0.37	False	True			False	recurrent low-level
+2042319	3697319	border	arm 1	A	G	False	5	369	0.0136	4	0.036	True	0.45	0.4	0.39	False	True			False	recurrent low-level
+2045165	3700165	border	arm 1	T	G	False	33	307	0.1075	6	0.136	True	0.41	0.85	0.34	True	True			False	extra copy
+2045471	3700471	border	arm 1	T	G	False	5	284	0.0176	4	0.032	True	0.41	0.8	0.34	True	True			False	extra copy
+2045604	3700604	border	arm 1	T	G	False	3	307	0.0098	3	0.023	False	0.41	0.67	0.34	True	True			False	extra copy
+2045614	3700614	border	arm 1	A	G	False	10	307	0.0326	4	0.091	True	0.41	1.0	0.34	True	True			False	extra copy
+2045766	3700766	border	arm 1	A	G	False	23	305	0.0754	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045783	3700783	border	arm 1	C	G	False	21	306	0.0686	6	0.125	True	0.41	0.14	0.34	False	True			False	recurrent low-level
+2045904	3700904	border	arm 1	T	G	False	23	306	0.0752	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045920	3700920	border	arm 1	A	G	False	5	306	0.0163	4	0.047	True	0.42	0.8	0.34	True	True			False	extra copy
+2052754	3707754	border	arm 1	A	G	False	3	520	0.0058	3	0.011	False	0.56	0.33	0.46	False	True			False	low depth
+2052948	3707948	border	arm 1	A	G	False	6	491	0.0122	4	0.027	True	0.56	0.67	0.46	True	True			False	extra copy
+2053249	3708249	border	arm 1	A	G	False	25	446	0.0561	6	0.114	True	0.56	0.6	0.46	True	True			False	extra copy
+2053255	3708255	border	arm 1	A	G	False	5	517	0.0097	3	0.025	False	0.56	0.8	0.46	True	True			False	extra copy
+2057950	3712950	border	arm 1	A	G	False	3	479	0.0063	2	0.028	False	0.56	0.0	0.43	False	True			False	low depth
+2058343	3713343	border	arm 1	A	G	False	12	509	0.0236	6	0.043	True	0.56	0.25	0.46	False	True			False	recurrent low-level
+2058683	3713683	border	arm 1	A	G	False	26	199	0.1307	7	0.19	False	0.57	0.19	0.46	False	True			False	low depth
+2058713	3713713	border	arm 1	A	G	False	3	480	0.0063	2	0.029	False	0.57	0.67	0.46	True	True			False	extra copy
+2059522	3714522	border	arm 1	T	G	False	6	34	0.1765	3	0.3	False	0.57	0.33	0.47	False	True			False	low depth
+2060750	3715750	border	arm 1	A	G	False	3	525	0.0057	2	0.024	False	0.55	0.0	0.47	False	True			False	low depth
+2060894	3715894	border	arm 1	T	G	False	3	507	0.0059	3	0.013	False	0.57	0.0	0.47	False	True			False	low depth
+2072176	3727176	border	arm 1	T	G	False	13	553	0.0235	1	0.224	False	0.55	0.0	0.52	False	False	0/13	1/540	False	PASS
+2072184	3727184	border	arm 1	A	G	False	13	553	0.0235	1	0.224	False	0.55	0.0	0.52	False	False	0/13	4/540	False	PASS
+2072189	3727189	border	arm 1	A	G	False	13	553	0.0235	1	0.224	False	0.55	0.0	0.52	False	False	0/13	6/540	False	PASS
+2074785	3729785	border	arm 1	A	G	False	12	446	0.0269	6	0.058	True	0.51	0.08	0.41	False	True			False	recurrent low-level
+2074791	3729791	border	arm 1	A	G	False	3	442	0.0068	3	0.026	False	0.5	0.0	0.41	False	True			False	low depth
+2074794	3729794	border	arm 1	A	G	False	20	444	0.045	6	0.066	True	0.5	0.0	0.41	False	True			False	recurrent low-level
+2074797	3729797	border	arm 1	A	G	False	6	445	0.0135	5	0.036	True	0.5	0.0	0.41	False	True			False	recurrent low-level
+2106171	3761171	border	arm 1	T	G	False	6	567	0.0106	4	0.028	True	0.62	0.17	0.51	False	False			False	recurrent low-level
+2106173	3761173	border	arm 1	T	G	False	6	565	0.0106	4	0.028	True	0.62	0.17	0.51	False	False			False	recurrent low-level
+2112652	3767652	border	arm 1	A	G	False	12	500	0.024	4	0.063	True	0.57	0.08	0.5	False	False			False	recurrent low-level
+2116681	3771681	border	arm 1	A	G	False	3	482	0.0062	3	0.017	False	0.56	0.0	0.48	False	True			False	low depth
+2116910	3771910	border	arm 1	A	G	False	3	482	0.0062	3	0.038	False	0.55	0.0	0.48	False	True			False	low depth
+2116951	3771951	border	arm 1	A	G	False	3	53	0.0566	3	0.143	False	0.55	0.0	0.48	False	True			False	low depth
+2123293	3778293	border	arm 1	A	G	False	3	406	0.0074	3	0.018	False	0.48	0.33	0.39	False	True			False	low depth
+2128238	3783238	border	arm 1	T	G	False	5	394	0.0127	4	0.024	True	0.45	0.0	0.4	False	True			False	recurrent low-level
+2135047	3790047	border	arm 1	A	G	False	9	30	0.3	4	0.75	False	0.45	0.11	0.33	False	True			False	low depth
+2135595	3790595	border	arm 1	A	G	False	6	326	0.0184	4	0.042	True	0.45	0.0	0.37	False	True			False	recurrent low-level
+2142072	3797072	border	arm 1	T	G	False	6	290	0.0207	4	0.062	True	0.45	0.0	0.36	False	True			False	recurrent low-level
+2142210	3797210	border	arm 1	A	G	False	6	290	0.0207	3	0.049	False	0.46	0.0	0.36	False	True			False	low depth
+2142490	3797490	border	arm 1	T	G	False	3	290	0.0103	3	0.021	False	0.47	0.0	0.36	False	True			False	low depth
+2142774	3797774	border	arm 1	A	G	False	4	290	0.0138	4	0.03	True	0.47	0.25	0.36	False	True			False	recurrent low-level
+2144355	3799355	border	arm 1	A	G	False	10	304	0.0329	6	0.1	True	0.48	0.0	0.36	False	True			False	recurrent low-level
+2153741	3808741	border	arm 1	A	G	False	8	434	0.0184	5	0.032	True	0.54	0.0	0.46	False	True			False	recurrent low-level
+2156910	3811910	border	arm 1	T	G	False	4	378	0.0106	2	0.036	False	0.55	0.25	0.39	False	True			False	low depth
+2156912	3811912	border	arm 1	A	G	False	4	378	0.0106	2	0.036	False	0.55	0.25	0.39	False	True			False	low depth
+2157432	3812432	border	arm 1	A	G	False	5	391	0.0128	4	0.032	True	0.56	0.0	0.42	False	True			False	recurrent low-level
+2180701	3835701	border	arm 1	T	G	False	20	471	0.0425	7	0.082	True	0.55	0.9	0.51	True	False			False	extra copy
+2180960	3835960	border	arm 1	A	G	False	80	460	0.1739	7	0.253	False	0.55	1.0	0.5	True	False			False	extra copy
+2180968	3835968	border	arm 1	C	G	False	81	461	0.1757	7	0.267	False	0.55	1.0	0.5	True	False			False	extra copy
+2180969	3835969	border	arm 1	A	G	False	81	461	0.1757	7	0.267	False	0.55	1.0	0.5	True	False			False	extra copy
+2181150	3836150	border	arm 1	A	G	False	81	457	0.1772	7	0.267	False	0.55	1.0	0.5	True	False			False	extra copy
+2181239	3836239	border	arm 1	A	G	False	9	457	0.0197	5	0.053	True	0.55	1.0	0.5	True	False			False	extra copy
+2182385	3837385	border	arm 1	A	G	False	82	424	0.1934	7	0.375	False	0.54	1.0	0.49	True	True			False	extra copy
+2182530	3837530	border	arm 1	T	G	False	4	428	0.0093	3	0.028	False	0.54	0.75	0.49	True	True			False	extra copy
+2182654	3837654	border	arm 1	C	G	False	3	428	0.007	2	0.028	False	0.54	1.0	0.49	True	True			False	extra copy
+2182693	3837693	border	arm 1	T	G	False	82	428	0.1916	7	0.375	False	0.54	1.0	0.49	True	True			False	extra copy
+2182747	3837747	border	arm 1	T	G	False	82	428	0.1916	7	0.375	False	0.54	1.0	0.49	True	True			False	extra copy
+2182867	3837867	border	arm 1	T	G	False	7	428	0.0164	5	0.027	True	0.53	1.0	0.47	True	True			False	extra copy
+2182871	3837871	border	arm 1	A	G	False	81	428	0.1893	7	0.375	False	0.53	1.0	0.47	True	True			False	extra copy
+2182874	3837874	border	arm 1	A	G	False	81	428	0.1893	7	0.375	False	0.53	1.0	0.47	True	True			False	extra copy
+2183070	3838070	border	arm 1	A	G	False	79	415	0.1904	7	0.391	False	0.53	1.0	0.44	True	True			False	extra copy
+2183084	3838084	border	arm 1	T	G	False	82	418	0.1962	7	0.391	False	0.53	1.0	0.44	True	True			False	extra copy
+2183275	3838275	border	arm 1	A	G	False	3	82	0.0366	2	0.154	False	0.53	1.0	0.44	True	True			False	extra copy
+2183286	3838286	border	arm 1	A	G	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183287	3838287	border	arm 1	A	G	False	32	82	0.3902	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183292	3838292	border	arm 1	T	G	False	3	81	0.037	3	0.077	False	0.53	1.0	0.44	True	True			False	extra copy
+2183296	3838296	border	arm 1	C	G	False	33	82	0.4024	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183309	3838309	border	arm 1	T	G	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183313	3838313	border	arm 1	A	G	False	35	82	0.4268	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183319	3838319	border	arm 1	T	G	False	36	79	0.4557	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183331	3838331	border	arm 1	C	G	False	38	81	0.4691	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183339	3838339	border	arm 1	A	G	False	40	82	0.4878	7	0.667	False	0.53	1.0	0.44	True	True			False	extra copy
+2183347	3838347	border	arm 1	T	G	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183360	3838360	border	arm 1	A	G	False	35	82	0.4268	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183398	3838398	border	arm 1	C	G	False	38	81	0.4691	7	0.667	False	0.53	1.0	0.44	True	True			False	extra copy
+2183399	3838399	border	arm 1	A	G	False	36	81	0.4444	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183406	3838406	border	arm 1	A	G	False	37	82	0.4512	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183408	3838408	border	arm 1	C	G	False	36	82	0.439	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183416	3838416	border	arm 1	T	G	False	34	81	0.4198	7	0.5	False	0.53	1.0	0.44	True	True			False	extra copy
+2183435	3838435	border	arm 1	A	G	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183437	3838437	border	arm 1	A	G	False	35	82	0.4268	7	0.6	False	0.53	1.0	0.44	True	True			False	extra copy
+2183444	3838444	border	arm 1	A	G	False	4	82	0.0488	3	0.154	False	0.53	1.0	0.44	True	True			False	extra copy
+2183447	3838447	border	arm 1	A	G	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183448	3838448	border	arm 1	T	G	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183473	3838473	border	arm 1	C	G	False	40	418	0.0957	7	0.261	False	0.53	1.0	0.44	True	True			False	extra copy
+2183496	3838496	border	arm 1	T	G	False	17	418	0.0407	6	0.083	True	0.53	1.0	0.44	True	True			False	extra copy
+2183503	3838503	border	arm 1	C	G	False	17	415	0.041	6	0.085	True	0.53	1.0	0.44	True	True			False	extra copy
+2183549	3838549	border	arm 1	T	G	False	14	351	0.0399	6	0.093	True	0.53	1.0	0.44	True	True			False	extra copy
+2183551	3838551	border	arm 1	T	G	False	3	410	0.0073	3	0.014	False	0.53	1.0	0.44	True	True			False	extra copy
+2183555	3838555	border	arm 1	T	G	False	14	407	0.0344	6	0.083	True	0.53	1.0	0.44	True	True			False	extra copy
+2183569	3838569	border	arm 1	T	G	False	70	417	0.1679	7	0.348	False	0.53	1.0	0.44	True	True			False	extra copy
+2183585	3838585	border	arm 1	T	G	False	6	99	0.0606	5	0.118	True	0.53	1.0	0.44	True	True			False	extra copy
+2183627	3838627	border	arm 1	T	G	False	8	87	0.092	5	0.143	True	0.53	0.88	0.44	True	True			False	extra copy
+2183741	3838741	border	arm 1	A	G	False	72	399	0.1805	7	0.364	False	0.53	1.0	0.44	True	True			False	extra copy
+2187314	3842314	border	arm 1	A	G	False	4	379	0.0106	3	0.031	False	0.55	1.0	0.42	True	True			False	extra copy
+2189736	3844736	border	arm 1	T	G	True	3	414	0.0072	2	0.025	False	0.55	1.0	0.42	True	True			False	extra copy
+2200980	3855980	border	arm 1	A	G	False	5	420	0.0119	4	0.031	True	0.53	0.0	0.44	False	True			False	recurrent low-level
+2201082	3856082	border	arm 1	A	G	False	3	420	0.0071	2	0.023	False	0.53	0.0	0.47	False	True			False	low depth
+2202614	3857614	border	arm 1	T	G	False	3	412	0.0073	2	0.04	False	0.53	0.33	0.45	False	True			False	low depth
+2203910	3858910	border	arm 1	T	G	False	3	419	0.0072	2	0.023	False	0.57	0.0	0.44	False	True			False	low depth
+2213537	3868537	border	arm 1	A	G	False	4	489	0.0082	1	0.043	False	0.63	0.0	0.52	False	False	4/4	0/485	True	indel artefact
+2213585	3868585	border	arm 1	A	G	False	11	488	0.0225	5	0.044	True	0.63	0.0	0.52	False	False			False	recurrent low-level
+2222815	3877815	low	arm 1	T	G	False	7	604	0.0116	3	0.027	False	0.8	0.0	0.64	False	False	7/7	19/597	True	indel artefact
+2223206	3878206	low	arm 1	T	G	False	3	603	0.005	3	0.01	False	0.8	0.0	0.64	False	False	1/3	12/600	False	PASS
+2237466	3892466	low	arm 1	C	G	False	3	859	0.0035	3	0.008	False	0.97	0.0	0.81	False	False	1/3	16/856	False	PASS
+2237943	3892943	low	arm 1	T	G	False	6	858	0.007	5	0.014	True	0.98	0.0	0.81	False	False			False	recurrent low-level
+2238417	3893417	low	arm 1	A	G	False	3	838	0.0036	3	0.015	False	0.96	0.0	0.81	False	False	3/3	26/835	True	indel artefact
+2238951	3893951	low	arm 1	C	G	True	3	834	0.0036	3	0.009	False	0.96	0.0	0.79	False	False	2/3	11/831	True	indel artefact
+2252391	3907391	low	arm 1	T	G	False	4	952	0.0042	4	0.013	True	1.01	0.0	0.91	False	False			False	recurrent low-level
+2262702	3917702	low	arm 1	A	G	False	3	856	0.0035	3	0.008	False	1.05	0.0	0.88	False	False	2/3	11/853	True	indel artefact
+2267267	3922267	low	arm 1	T	G	False	3	904	0.0033	3	0.008	False	1.04	0.0	0.9	False	False	0/3	16/901	False	PASS
+2269684	3924684	low	arm 1	A	G	False	3	887	0.0034	3	0.008	False	1.05	0.0	0.91	False	False	3/3	32/884	True	indel artefact
+2272334	3927334	low	arm 1	A	G	False	11	856	0.0129	6	0.023	True	1.04	0.0	0.83	False	False			False	recurrent low-level
+2277815	3932815	low	arm 1	A	G	False	4	922	0.0043	2	0.012	False	1.05	0.0	0.89	False	False	4/4	7/918	True	indel artefact
+2277896	3932896	low	arm 1	T	G	False	6	953	0.0063	4	0.017	True	1.05	0.0	0.92	False	False			False	recurrent low-level
+2278299	3933299	low	arm 1	T	G	False	5	199	0.0251	4	0.08	True	1.05	0.0	0.88	False	False			False	recurrent low-level
+2286159	3941159	low	arm 1	A	G	False	4	844	0.0047	3	0.016	False	1.07	0.0	0.77	False	False	4/4	9/840	True	indel artefact
+2293657	3948657	low	arm 1	T	G	False	7	948	0.0074	4	0.025	True	1.12	0.0	0.91	False	False			False	recurrent low-level
+2293709	3948709	low	arm 1	T	G	False	3	965	0.0031	3	0.02	False	1.13	0.0	0.91	False	False	2/3	7/962	True	indel artefact
+2298058	3953058	low	arm 1	A	G	False	29	825	0.0352	6	0.062	True	1.04	0.0	0.79	False	False			False	recurrent low-level
+2298061	3953061	low	arm 1	A	G	False	28	825	0.0339	6	0.056	True	1.04	0.0	0.79	False	False			False	recurrent low-level
+2298067	3953067	low	arm 1	T	G	False	28	825	0.0339	6	0.062	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298069	3953069	low	arm 1	C	G	False	30	825	0.0364	6	0.065	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298083	3953083	low	arm 1	T	G	False	26	818	0.0318	6	0.057	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298089	3953089	low	arm 1	A	G	False	7	822	0.0085	5	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298100	3953100	low	arm 1	T	G	False	3	824	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	0/3	30/821	False	PASS
+2298108	3953108	low	arm 1	A	G	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	0/3	10/822	False	PASS
+2298109	3953109	low	arm 1	T	G	False	3	823	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	0/3	9/820	False	PASS
+2298114	3953114	low	arm 1	T	G	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	0/3	15/822	False	PASS
+2298120	3953120	low	arm 1	C	G	False	3	824	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	0/3	14/821	False	PASS
+2298132	3953132	low	arm 1	T	G	False	5	825	0.0061	4	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298152	3953152	low	arm 1	A	G	False	3	10	0.3	3	1.0	False	1.02	0.0	0.79	False	False	0/3	1/7	False	PASS
+2298160	3953160	low	arm 1	C	G	False	3	820	0.0037	3	0.019	False	1.02	0.0	0.79	False	False	3/3	2/817	True	indel artefact
+2298163	3953163	low	arm 1	C	G	False	7	18	0.3889	4	0.6	False	1.02	0.0	0.79	False	False	0/7	10/11	False	PASS
+2298172	3953172	low	arm 1	T	G	False	3	824	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	1/3	10/821	False	PASS
+2298173	3953173	low	arm 1	A	G	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	0/3	10/822	False	PASS
+2298183	3953183	low	arm 1	T	G	False	12	819	0.0147	2	0.089	False	1.02	0.0	0.79	False	False	12/12	14/807	True	indel artefact
+2298195	3953195	low	arm 1	T	G	False	4	820	0.0049	4	0.019	True	1.07	0.0	0.79	False	False			False	recurrent low-level
+2298196	3953196	low	arm 1	A	G	False	4	821	0.0049	4	0.019	True	1.07	0.0	0.79	False	False			False	recurrent low-level
+2300839	3955839	low	arm 1	T	G	False	3	983	0.0031	3	0.007	False	1.09	0.33	0.89	False	False	3/3	9/980	True	indel artefact
+2316673	3971673	low	arm 1	A	G	False	5	73	0.0685	4	1.0	False	1.08	0.0	0.76	False	False	0/5	40/68	False	PASS
+2321586	3976586	low	arm 1	A	G	False	6	968	0.0062	3	0.029	False	1.03	0.0	0.9	False	False	0/6	3/962	False	PASS
+2369013	4024013	low	arm 1	T	G	False	3	1024	0.0029	3	0.014	False	1.11	0.0	0.94	False	False	3/3	10/1021	True	indel artefact
+2370666	4025666	low	arm 1	A	G	False	18	1043	0.0173	7	0.029	True	1.1	0.0	0.97	False	False			False	recurrent low-level
+2373698	4028698	low	arm 1	A	G	False	8	1051	0.0076	7	0.012	True	1.11	0.0	0.97	False	False			False	recurrent low-level
+2376076	4031076	low	arm 1	T	G	False	5	988	0.0051	2	0.016	False	1.11	0.0	0.88	False	False	5/5	5/983	True	indel artefact
+2376227	4031227	low	arm 1	T	G	False	3	988	0.003	3	0.01	False	1.11	0.0	0.88	False	False	0/3	83/985	False	PASS
+2380175	4035175	low	arm 1	T	G	False	3	961	0.0031	2	0.029	False	1.13	0.0	0.88	False	False	0/3	177/958	False	PASS
+2398193	4053193	low	arm 1	T	G	False	4	1068	0.0037	2	0.016	False	1.12	0.0	0.94	False	False	0/4	5/1064	False	PASS
+2398400	4053400	low	arm 1	T	G	False	4	1065	0.0038	4	0.012	True	1.12	0.0	0.94	False	False			False	recurrent low-level
+2398582	4053582	low	arm 1	T	G	False	15	84	0.1786	6	0.286	False	1.12	0.0	0.94	False	False	0/15	3/69	False	PASS
+2398583	4053583	low	arm 1	T	G	False	3	961	0.0031	3	0.013	False	1.12	0.0	0.94	False	False	1/3	0/958	False	PASS
+2413301	4068301	low	arm 1	A	G	False	4	1050	0.0038	3	0.013	False	1.07	0.0	0.96	False	False	0/4	13/1046	False	PASS
+2415968	4070968	low	arm 1	A	G	False	222	872	0.2546	4	0.947	False	1.06	0.0	0.78	False	False	1/222	26/650	False	PASS
+2415969	4070969	low	arm 1	T	G	False	4	865	0.0046	2	0.015	False	1.06	0.0	0.78	False	False	4/4	15/861	True	indel artefact
+2419888	4074888	low	arm 1	A	G	False	6	969	0.0062	5	0.013	True	1.08	0.0	0.87	False	False			False	recurrent low-level
+2434635	4089635	low	arm 1	T	G	False	4	694	0.0058	4	0.009	True	1.06	0.0	0.66	False	False			False	recurrent low-level
+2436448	4091448	low	arm 1	A	G	False	6	979	0.0061	3	0.019	False	1.07	0.0	0.93	False	False	0/6	12/973	False	PASS
+2453406	4108406	low	arm 1	A	G	False	3	882	0.0034	3	0.008	False	1.05	0.0	0.86	False	False	0/3	76/879	False	PASS
+2467421	4122421	low	arm 1	T	G	False	4	835	0.0048	4	0.008	True	1.04	0.0	0.86	False	False			False	recurrent low-level
+2473070	4128070	low	arm 1	A	G	False	3	963	0.0031	2	0.011	False	1.03	0.0	0.91	False	False	3/3	19/960	True	indel artefact
+2479073	4134073	low	arm 1	C	G	False	8	936	0.0085	4	0.017	True	1.03	0.0	0.88	False	False			False	recurrent low-level
+2479647	4134647	low	arm 1	T	G	False	3	912	0.0033	3	0.008	False	1.03	0.0	0.87	False	False	0/3	14/909	False	PASS
+2490658	4145658	low	arm 1	A	G	False	3	873	0.0034	2	0.017	False	1.0	0.0	0.84	False	False	3/3	3/870	True	indel artefact
+2503407	4158407	low	arm 1	T	G	False	4	836	0.0048	2	0.022	False	1.05	0.0	0.8	False	False	3/4	20/832	True	indel artefact
+2510646	4165646	low	arm 1	A	G	False	3	881	0.0034	3	0.013	False	1.04	0.0	0.85	False	False	1/3	12/878	False	PASS
+2510651	4165651	low	arm 1	T	G	False	3	890	0.0034	3	0.007	False	1.04	0.0	0.85	False	False	1/3	170/887	False	PASS
+2512025	4167025	low	arm 1	A	G	False	3	876	0.0034	3	0.007	False	1.05	0.0	0.88	False	False	0/3	34/873	False	PASS
+2512073	4167073	low	arm 1	A	G	False	4	908	0.0044	2	0.016	False	1.05	0.0	0.88	False	False	3/4	16/904	True	indel artefact
+2034613	3689613	border	arm 1	A	T	False	6	281	0.0214	5	0.077	True	0.48	0.83	0.3	True	True			False	extra copy
+2038913	3693913	border	arm 1	C	T	False	3	334	0.009	2	0.027	False	0.46	0.33	0.35	False	True			False	low depth
+2039481	3694481	border	arm 1	C	T	False	5	332	0.0151	3	0.037	False	0.46	0.6	0.35	True	True			False	extra copy
+2040521	3695521	border	arm 1	G	T	False	11	316	0.0348	6	0.098	True	0.48	0.55	0.35	True	True			False	extra copy
+2041199	3696199	border	arm 1	A	T	False	5	372	0.0134	4	0.035	True	0.47	0.6	0.38	True	True			False	extra copy
+2041202	3696202	border	arm 1	A	T	False	12	384	0.0312	7	0.071	True	0.47	0.67	0.38	True	True			False	extra copy
+2045120	3700120	border	arm 1	A	T	False	6	33	0.1818	3	0.4	False	0.42	0.67	0.34	True	True			False	extra copy
+2045176	3700176	border	arm 1	A	T	False	33	307	0.1075	6	0.136	True	0.41	0.85	0.34	True	True			False	extra copy
+2045216	3700216	border	arm 1	C	T	False	35	285	0.1228	6	0.167	False	0.41	0.86	0.34	True	True			False	extra copy
+2045421	3700421	border	arm 1	G	T	False	8	282	0.0284	4	0.05	True	0.4	0.75	0.34	True	True			False	extra copy
+2045609	3700609	border	arm 1	G	T	False	23	304	0.0757	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045650	3700650	border	arm 1	A	T	False	23	306	0.0752	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045675	3700675	border	arm 1	A	T	False	23	306	0.0752	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045700	3700700	border	arm 1	C	T	False	23	306	0.0752	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045725	3700725	border	arm 1	A	T	False	23	306	0.0752	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045769	3700769	border	arm 1	C	T	False	23	306	0.0752	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045777	3700777	border	arm 1	A	T	False	23	306	0.0752	6	0.125	True	0.41	0.17	0.34	False	True			False	recurrent low-level
+2045915	3700915	border	arm 1	A	T	False	23	306	0.0752	6	0.125	True	0.42	0.17	0.34	False	True			False	recurrent low-level
+2045955	3700955	border	arm 1	A	T	False	23	306	0.0752	6	0.125	True	0.42	0.17	0.34	False	True			False	recurrent low-level
+2050797	3705797	border	arm 1	A	T	True	5	472	0.0106	3	0.027	False	0.56	0.8	0.44	True	True			False	extra copy
+2052608	3707608	border	arm 1	A	T	False	3	558	0.0054	2	0.02	False	0.56	0.67	0.5	True	False			False	extra copy
+2053240	3708240	border	arm 1	A	T	False	24	515	0.0466	6	0.109	True	0.56	0.54	0.46	True	True			False	extra copy
+2053246	3708246	border	arm 1	G	T	False	6	518	0.0116	4	0.022	True	0.56	0.67	0.46	True	True			False	extra copy
+2053533	3708533	border	arm 1	A	T	False	67	520	0.1288	7	0.207	False	0.56	0.52	0.46	True	True			False	extra copy
+2053572	3708572	border	arm 1	A	T	False	14	520	0.0269	5	0.043	True	0.56	0.57	0.46	True	True			False	extra copy
+2053828	3708828	border	arm 1	A	T	False	5	519	0.0096	4	0.018	True	0.56	0.8	0.46	True	True			False	extra copy
+2054079	3709079	border	arm 1	C	T	False	5	520	0.0096	1	0.135	False	0.56	0.6	0.46	True	True			False	extra copy
+2058656	3713656	border	arm 1	A	T	False	13	358	0.0363	5	0.052	True	0.57	0.38	0.46	False	True			False	recurrent low-level
+2059622	3714622	border	arm 1	A	T	False	6	523	0.0115	2	0.143	False	0.57	0.33	0.47	False	True			False	low depth
+2062451	3717451	border	arm 1	C	T	False	7	44	0.1591	4	0.364	False	0.56	0.0	0.44	False	True			False	low depth
+2062864	3717864	border	arm 1	C	T	False	3	470	0.0064	2	0.021	False	0.55	0.0	0.44	False	True			False	low depth
+2063438	3718438	border	arm 1	A	T	False	3	468	0.0064	2	0.026	False	0.54	0.0	0.44	False	True			False	low depth
+2063779	3718779	border	arm 1	A	T	False	9	511	0.0176	4	0.046	True	0.54	0.22	0.47	False	True			False	recurrent low-level
+2063792	3718792	border	arm 1	A	T	False	4	513	0.0078	3	0.019	False	0.54	0.0	0.47	False	True			False	low depth
+2063795	3718795	border	arm 1	A	T	False	7	509	0.0138	4	0.028	True	0.54	0.0	0.47	False	True			False	recurrent low-level
+2073226	3728226	border	arm 1	C	T	False	13	457	0.0284	1	0.361	False	0.52	0.0	0.42	False	True			False	low depth
+2074150	3729150	border	arm 1	A	T	False	11	440	0.025	6	0.039	True	0.51	0.0	0.41	False	True			False	recurrent low-level
+2074163	3729163	border	arm 1	A	T	False	23	85	0.2706	7	0.5	False	0.51	0.0	0.41	False	True			False	low depth
+2074164	3729164	border	arm 1	A	T	False	24	84	0.2857	7	0.5	False	0.51	0.0	0.41	False	True			False	low depth
+2074224	3729224	border	arm 1	A	T	False	3	443	0.0068	1	0.044	False	0.51	0.0	0.41	False	True			False	low depth
+2075122	3730122	border	arm 1	A	T	False	23	450	0.0511	6	0.086	True	0.49	0.0	0.41	False	True			False	recurrent low-level
+2076111	3731111	border	arm 1	A	T	False	4	445	0.009	3	0.031	False	0.48	0.0	0.41	False	True			False	low depth
+2100745	3755745	border	arm 1	C	T	False	4	630	0.0063	3	0.019	False	0.63	0.0	0.58	False	False	4/4	5/626	True	indel artefact
+2106172	3761172	border	arm 1	G	T	False	6	566	0.0106	4	0.028	True	0.62	0.17	0.51	False	False			False	recurrent low-level
+2116911	3771911	border	arm 1	G	T	False	3	482	0.0062	3	0.038	False	0.55	0.0	0.48	False	True			False	low depth
+2117298	3772298	border	arm 1	A	T	False	30	477	0.0629	7	0.093	True	0.55	0.17	0.48	False	True			False	recurrent low-level
+2117642	3772642	border	arm 1	A	T	False	3	479	0.0063	3	0.017	False	0.55	0.0	0.48	False	True			False	low depth
+2117706	3772706	border	arm 1	A	T	False	8	479	0.0167	6	0.042	True	0.55	0.12	0.48	False	True			False	recurrent low-level
+2121125	3776125	border	arm 1	A	T	False	4	405	0.0099	4	0.062	True	0.51	0.25	0.39	False	True			False	recurrent low-level
+2123187	3778187	border	arm 1	A	T	False	28	406	0.069	2	0.531	False	0.48	0.11	0.39	False	True			False	low depth
+2123833	3778833	border	arm 1	C	T	False	26	319	0.0815	2	0.575	False	0.48	0.12	0.36	False	True			False	low depth
+2128276	3783276	border	arm 1	A	T	False	3	399	0.0075	2	0.025	False	0.45	0.33	0.41	False	True			False	low depth
+2128318	3783318	border	arm 1	G	T	False	3	399	0.0075	2	0.038	False	0.45	0.33	0.41	False	True			False	low depth
+2129486	3784486	border	arm 1	A	T	False	3	405	0.0074	2	0.024	False	0.48	0.0	0.4	False	True			False	low depth
+2136486	3791486	border	arm 1	A	T	False	5	302	0.0166	3	0.043	False	0.46	0.0	0.37	False	True			False	low depth
+2142402	3797402	border	arm 1	G	T	False	3	289	0.0104	2	0.043	False	0.46	0.0	0.36	False	True			False	low depth
+2142691	3797691	border	arm 1	A	T	False	7	290	0.0241	5	0.048	True	0.47	0.0	0.36	False	True			False	recurrent low-level
+2142697	3797697	border	arm 1	A	T	False	3	290	0.0103	2	0.032	False	0.47	0.0	0.36	False	True			False	low depth
+2143137	3798137	border	arm 1	G	T	False	4	313	0.0128	2	0.045	False	0.48	0.0	0.38	False	True			False	low depth
+2143806	3798806	border	arm 1	A	T	False	3	327	0.0092	2	0.053	False	0.47	0.0	0.38	False	True			False	low depth
+2144107	3799107	border	arm 1	A	T	False	8	304	0.0263	4	0.066	True	0.47	0.0	0.36	False	True			False	recurrent low-level
+2144341	3799341	border	arm 1	C	T	False	13	301	0.0432	7	0.1	True	0.48	0.0	0.36	False	True			False	recurrent low-level
+2144386	3799386	border	arm 1	A	T	False	30	304	0.0987	7	0.157	False	0.47	0.0	0.36	False	True			False	low depth
+2144388	3799388	border	arm 1	A	T	False	6	304	0.0197	4	0.067	True	0.47	0.0	0.36	False	True			False	recurrent low-level
+2145448	3800448	border	arm 1	A	T	False	24	281	0.0854	6	0.189	False	0.48	0.04	0.33	False	True			False	low depth
+2150932	3805932	border	arm 1	C	T	False	3	290	0.0103	3	0.05	False	0.53	0.0	0.37	False	True			False	low depth
+2154342	3809342	border	arm 1	A	T	False	10	347	0.0288	5	0.079	True	0.54	0.3	0.46	False	True			False	recurrent low-level
+2154364	3809364	border	arm 1	C	T	False	5	15	0.3333	5	1.0	False	0.54	0.2	0.46	False	True			False	low depth
+2157481	3812481	border	arm 1	C	T	False	9	391	0.023	5	0.056	True	0.56	0.33	0.42	False	True			False	recurrent low-level
+2157688	3812688	border	arm 1	A	T	False	3	419	0.0072	2	0.027	False	0.55	0.0	0.44	False	True			False	low depth
+2157727	3812727	border	arm 1	A	T	False	14	419	0.0334	5	0.076	True	0.55	0.07	0.44	False	True			False	recurrent low-level
+2158781	3813781	border	arm 1	A	T	False	6	472	0.0127	4	0.029	True	0.57	0.33	0.5	False	False			False	recurrent low-level
+2162491	3817491	border	arm 1	C	T	False	5	549	0.0091	3	0.037	False	0.61	0.8	0.56	True	False			False	extra copy
+2165259	3820259	border	arm 1	A	T	False	3	502	0.006	3	0.015	False	0.61	1.0	0.51	True	False			False	extra copy
+2165430	3820430	border	arm 1	A	T	False	3	502	0.006	2	0.028	False	0.61	1.0	0.52	True	False			False	extra copy
+2166467	3821467	border	arm 1	A	T	False	12	537	0.0223	6	0.044	True	0.61	0.83	0.54	True	False			False	extra copy
+2180724	3835724	border	arm 1	A	T	False	78	472	0.1653	7	0.247	False	0.56	1.0	0.51	True	False			False	extra copy
+2180738	3835738	border	arm 1	A	T	False	78	471	0.1656	7	0.26	False	0.56	1.0	0.51	True	False			False	extra copy
+2180757	3835757	border	arm 1	A	T	False	80	471	0.1699	7	0.26	False	0.56	1.0	0.51	True	False			False	extra copy
+2180940	3835940	border	arm 1	G	T	False	81	461	0.1757	7	0.267	False	0.55	1.0	0.5	True	False			False	extra copy
+2181232	3836232	border	arm 1	A	T	False	27	455	0.0593	6	0.154	False	0.55	0.96	0.5	True	False			False	extra copy
+2181291	3836291	border	arm 1	C	T	False	81	457	0.1772	7	0.267	False	0.55	1.0	0.5	True	False			False	extra copy
+2181331	3836331	border	arm 1	C	T	False	81	457	0.1772	7	0.267	False	0.54	1.0	0.51	True	False			False	extra copy
+2181356	3836356	border	arm 1	A	T	False	3	452	0.0066	2	0.03	False	0.54	1.0	0.5	True	False			False	extra copy
+2181376	3836376	border	arm 1	C	T	False	80	451	0.1774	7	0.267	False	0.54	1.0	0.5	True	False			False	extra copy
+2181438	3836438	border	arm 1	G	T	False	4	449	0.0089	2	0.095	False	0.54	1.0	0.5	True	False			False	extra copy
+2182338	3837338	border	arm 1	C	T	False	80	423	0.1891	7	0.375	False	0.54	1.0	0.49	True	True			False	extra copy
+2182344	3837344	border	arm 1	A	T	False	81	424	0.191	7	0.375	False	0.54	1.0	0.49	True	True			False	extra copy
+2182384	3837384	border	arm 1	C	T	False	82	424	0.1934	7	0.375	False	0.54	1.0	0.49	True	True			False	extra copy
+2182396	3837396	border	arm 1	A	T	False	10	92	0.1087	5	0.2	False	0.54	0.9	0.49	True	True			False	extra copy
+2182534	3837534	border	arm 1	G	T	False	13	428	0.0304	5	0.06	True	0.54	0.77	0.49	True	True			False	extra copy
+2182658	3837658	border	arm 1	G	T	False	3	428	0.007	2	0.028	False	0.54	1.0	0.49	True	True			False	extra copy
+2182733	3837733	border	arm 1	G	T	False	5	428	0.0117	3	0.037	False	0.54	1.0	0.49	True	True			False	extra copy
+2182766	3837766	border	arm 1	G	T	False	7	428	0.0164	4	0.037	True	0.53	1.0	0.49	True	True			False	extra copy
+2182769	3837769	border	arm 1	A	T	False	4	428	0.0093	3	0.024	False	0.53	1.0	0.49	True	True			False	extra copy
+2182816	3837816	border	arm 1	C	T	False	81	428	0.1893	7	0.375	False	0.53	1.0	0.47	True	True			False	extra copy
+2182843	3837843	border	arm 1	A	T	False	80	427	0.1874	7	0.375	False	0.53	1.0	0.47	True	True			False	extra copy
+2182879	3837879	border	arm 1	A	T	False	92	427	0.2155	7	0.417	False	0.53	1.0	0.47	True	True			False	extra copy
+2182881	3837881	border	arm 1	A	T	False	82	428	0.1916	7	0.375	False	0.53	1.0	0.47	True	True			False	extra copy
+2182883	3837883	border	arm 1	A	T	False	82	428	0.1916	7	0.375	False	0.53	1.0	0.47	True	True			False	extra copy
+2182892	3837892	border	arm 1	A	T	False	82	428	0.1916	7	0.375	False	0.53	1.0	0.47	True	True			False	extra copy
+2182898	3837898	border	arm 1	A	T	False	81	427	0.1897	7	0.375	False	0.53	1.0	0.47	True	True			False	extra copy
+2182921	3837921	border	arm 1	A	T	False	81	427	0.1897	7	0.375	False	0.53	1.0	0.47	True	True			False	extra copy
+2183046	3838046	border	arm 1	C	T	False	78	418	0.1866	7	0.304	False	0.53	1.0	0.44	True	True			False	extra copy
+2183122	3838122	border	arm 1	A	T	False	82	418	0.1962	7	0.391	False	0.53	1.0	0.44	True	True			False	extra copy
+2183136	3838136	border	arm 1	A	T	False	3	418	0.0072	3	0.036	False	0.53	0.67	0.44	True	True			False	extra copy
+2183161	3838161	border	arm 1	A	T	False	3	418	0.0072	2	0.029	False	0.53	1.0	0.44	True	True			False	extra copy
+2183163	3838163	border	arm 1	G	T	False	3	418	0.0072	2	0.029	False	0.53	1.0	0.44	True	True			False	extra copy
+2183212	3838212	border	arm 1	C	T	False	82	418	0.1962	7	0.391	False	0.53	1.0	0.44	True	True			False	extra copy
+2183288	3838288	border	arm 1	A	T	False	33	82	0.4024	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183291	3838291	border	arm 1	A	T	False	39	82	0.4756	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183295	3838295	border	arm 1	A	T	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183297	3838297	border	arm 1	A	T	False	34	82	0.4146	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183317	3838317	border	arm 1	A	T	False	35	82	0.4268	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183321	3838321	border	arm 1	C	T	False	36	79	0.4557	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183334	3838334	border	arm 1	G	T	False	40	81	0.4938	7	0.667	False	0.53	1.0	0.44	True	True			False	extra copy
+2183350	3838350	border	arm 1	C	T	False	5	82	0.061	5	0.111	True	0.53	1.0	0.44	True	True			False	extra copy
+2183352	3838352	border	arm 1	A	T	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183361	3838361	border	arm 1	A	T	False	37	82	0.4512	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183364	3838364	border	arm 1	A	T	False	3	81	0.037	3	0.083	False	0.53	1.0	0.44	True	True			False	extra copy
+2183374	3838374	border	arm 1	A	T	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183377	3838377	border	arm 1	G	T	False	39	81	0.4815	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183388	3838388	border	arm 1	G	T	False	4	47	0.0851	3	0.222	False	0.53	1.0	0.44	True	True			False	extra copy
+2183401	3838401	border	arm 1	A	T	False	36	82	0.439	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183402	3838402	border	arm 1	G	T	False	36	82	0.439	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183405	3838405	border	arm 1	G	T	False	6	82	0.0732	5	0.154	False	0.53	1.0	0.44	True	True			False	extra copy
+2183415	3838415	border	arm 1	A	T	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183418	3838418	border	arm 1	G	T	False	4	82	0.0488	3	0.154	False	0.53	1.0	0.44	True	True			False	extra copy
+2183427	3838427	border	arm 1	A	T	False	35	82	0.4268	7	0.6	False	0.53	1.0	0.44	True	True			False	extra copy
+2183434	3838434	border	arm 1	A	T	False	35	82	0.4268	7	0.6	False	0.53	1.0	0.44	True	True			False	extra copy
+2183435	3838435	border	arm 1	A	T	False	36	82	0.439	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183440	3838440	border	arm 1	A	T	False	4	82	0.0488	4	0.111	True	0.53	1.0	0.44	True	True			False	extra copy
+2183441	3838441	border	arm 1	C	T	False	4	82	0.0488	3	0.154	False	0.53	1.0	0.44	True	True			False	extra copy
+2183442	3838442	border	arm 1	A	T	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183443	3838443	border	arm 1	C	T	False	37	82	0.4512	7	0.6	False	0.53	1.0	0.44	True	True			False	extra copy
+2183444	3838444	border	arm 1	A	T	False	34	82	0.4146	7	0.6	False	0.53	1.0	0.44	True	True			False	extra copy
+2183445	3838445	border	arm 1	A	T	False	38	82	0.4634	7	0.6	False	0.53	1.0	0.44	True	True			False	extra copy
+2183446	3838446	border	arm 1	A	T	False	35	82	0.4268	7	0.6	False	0.53	1.0	0.44	True	True			False	extra copy
+2183452	3838452	border	arm 1	C	T	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183455	3838455	border	arm 1	C	T	False	37	79	0.4684	7	0.7	False	0.53	1.0	0.44	True	True			False	extra copy
+2183466	3838466	border	arm 1	A	T	False	3	82	0.0366	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183469	3838469	border	arm 1	A	T	False	3	83	0.0361	3	0.111	False	0.53	1.0	0.44	True	True			False	extra copy
+2183473	3838473	border	arm 1	C	T	False	4	418	0.0096	4	0.043	True	0.53	1.0	0.44	True	True			False	extra copy
+2183477	3838477	border	arm 1	G	T	False	40	416	0.0962	7	0.261	False	0.53	1.0	0.44	True	True			False	extra copy
+2183492	3838492	border	arm 1	G	T	False	61	418	0.1459	7	0.304	False	0.53	1.0	0.44	True	True			False	extra copy
+2183494	3838494	border	arm 1	A	T	False	61	418	0.1459	7	0.304	False	0.53	1.0	0.44	True	True			False	extra copy
+2183495	3838495	border	arm 1	A	T	False	62	418	0.1483	7	0.304	False	0.53	1.0	0.44	True	True			False	extra copy
+2183502	3838502	border	arm 1	A	T	False	17	416	0.0409	6	0.085	True	0.53	1.0	0.44	True	True			False	extra copy
+2183505	3838505	border	arm 1	A	T	False	18	416	0.0433	6	0.085	True	0.53	1.0	0.44	True	True			False	extra copy
+2183514	3838514	border	arm 1	A	T	False	78	416	0.1875	7	0.348	False	0.53	1.0	0.44	True	True			False	extra copy
+2183517	3838517	border	arm 1	A	T	False	78	410	0.1902	7	0.348	False	0.53	1.0	0.44	True	True			False	extra copy
+2183520	3838520	border	arm 1	G	T	False	17	406	0.0419	6	0.086	True	0.53	1.0	0.44	True	True			False	extra copy
+2183532	3838532	border	arm 1	A	T	False	62	408	0.152	7	0.304	False	0.53	1.0	0.44	True	True			False	extra copy
+2183535	3838535	border	arm 1	A	T	False	64	409	0.1565	7	0.348	False	0.53	0.98	0.44	True	True			False	extra copy
+2183541	3838541	border	arm 1	A	T	False	8	409	0.0196	5	0.051	True	0.53	0.88	0.44	True	True			False	extra copy
+2183556	3838556	border	arm 1	G	T	False	59	408	0.1446	7	0.304	False	0.53	1.0	0.44	True	True			False	extra copy
+2183577	3838577	border	arm 1	A	T	False	10	418	0.0239	5	0.049	True	0.53	0.9	0.44	True	True			False	extra copy
+2183796	3838796	border	arm 1	G	T	False	8	418	0.0191	5	0.071	True	0.55	0.75	0.44	True	True			False	extra copy
+2184361	3839361	border	arm 1	C	T	False	5	418	0.012	1	0.217	False	0.55	1.0	0.45	True	True			False	extra copy
+2192006	3847006	border	arm 1	C	T	False	3	474	0.0063	3	0.014	False	0.56	0.67	0.5	True	False			False	extra copy
+2192134	3847134	border	arm 1	A	T	False	38	449	0.0846	1	0.452	False	0.56	0.32	0.45	False	True			False	low depth
+2195172	3850172	border	arm 1	A	T	False	3	439	0.0068	3	0.014	False	0.53	0.0	0.46	False	True			False	low depth
+2201192	3856192	border	arm 1	A	T	True	3	418	0.0072	3	0.026	False	0.53	0.0	0.47	False	True			False	low depth
+2201203	3856203	border	arm 1	G	T	False	4	419	0.0095	3	0.031	False	0.53	0.0	0.47	False	True			False	low depth
+2203237	3858237	border	arm 1	A	T	False	27	453	0.0596	2	0.533	False	0.57	0.11	0.47	False	True			False	low depth
+2203911	3858911	border	arm 1	G	T	False	3	419	0.0072	2	0.023	False	0.57	0.0	0.44	False	True			False	low depth
+2205073	3860073	border	arm 1	A	T	False	3	413	0.0073	3	0.017	False	0.6	0.0	0.44	False	True			False	low depth
+2205075	3860075	border	arm 1	A	T	False	3	412	0.0073	3	0.017	False	0.6	0.0	0.44	False	True			False	low depth
+2205554	3860554	border	arm 1	A	T	False	3	407	0.0074	3	0.014	False	0.61	0.0	0.44	False	True			False	low depth
+2213598	3868598	border	arm 1	A	T	False	5	488	0.0102	4	0.022	True	0.63	0.0	0.52	False	False			False	recurrent low-level
+2215560	3870560	border	arm 1	A	T	False	9	500	0.018	4	0.037	True	0.68	0.0	0.54	False	False			False	recurrent low-level
+2216784	3871784	border	arm 1	A	T	False	6	507	0.0118	3	0.037	False	0.7	0.0	0.54	False	False	0/6	8/501	False	PASS
+2217043	3872043	low	arm 1	A	T	False	3	506	0.0059	3	0.013	False	0.72	0.0	0.54	False	False	0/3	9/503	False	PASS
+2217580	3872580	low	arm 1	A	T	False	63	480	0.1313	7	0.175	False	0.73	0.06	0.54	False	False	8/63	6/417	False	PASS
+2217586	3872586	low	arm 1	A	T	False	24	503	0.0477	7	0.089	True	0.73	0.0	0.54	False	False			False	recurrent low-level
+2217852	3872852	low	arm 1	A	T	False	20	510	0.0392	5	0.069	True	0.73	0.05	0.55	False	False			False	recurrent low-level
+2217858	3872858	low	arm 1	A	T	False	8	511	0.0157	6	0.031	True	0.73	0.0	0.55	False	False			False	recurrent low-level
+2217873	3872873	low	arm 1	A	T	False	3	511	0.0059	2	0.048	False	0.73	0.0	0.55	False	False	2/3	454/508	False	PASS
+2217882	3872882	low	arm 1	A	T	False	3	511	0.0059	3	0.013	False	0.73	0.0	0.55	False	False	1/3	123/508	False	PASS
+2217885	3872885	low	arm 1	A	T	False	7	511	0.0137	5	0.031	True	0.73	0.0	0.55	False	False			False	recurrent low-level
+2217888	3872888	low	arm 1	A	T	False	26	511	0.0509	6	0.092	True	0.73	0.08	0.55	False	False			False	recurrent low-level
+2217891	3872891	low	arm 1	A	T	False	26	509	0.0511	6	0.112	True	0.73	0.08	0.55	False	False			False	recurrent low-level
+2217897	3872897	low	arm 1	A	T	False	75	511	0.1468	7	0.19	False	0.73	0.04	0.55	False	False	0/75	38/436	False	PASS
+2217900	3872900	low	arm 1	A	T	False	5	511	0.0098	3	0.02	False	0.73	0.0	0.55	False	False	0/5	36/506	False	PASS
+2218112	3873112	low	arm 1	A	T	False	3	481	0.0062	2	0.021	False	0.73	0.0	0.54	False	False	3/3	10/478	True	indel artefact
+2226408	3881408	low	arm 1	C	T	False	3	672	0.0045	2	0.016	False	0.86	0.0	0.67	False	False	0/3	62/669	False	PASS
+2228262	3883262	low	arm 1	C	T	False	3	714	0.0042	3	0.009	False	0.89	0.0	0.7	False	False	0/3	4/711	False	PASS
+2231636	3886636	low	arm 1	C	T	False	3	832	0.0036	3	0.008	False	0.94	0.0	0.8	False	False	0/3	8/829	False	PASS
+2237944	3892944	low	arm 1	A	T	False	6	858	0.007	5	0.014	True	0.98	0.0	0.81	False	False			False	recurrent low-level
+2240013	3895013	low	arm 1	A	T	False	5	858	0.0058	3	0.017	False	0.96	0.0	0.84	False	False	4/5	20/853	True	indel artefact
+2241419	3896419	low	arm 1	G	T	False	3	895	0.0034	2	0.012	False	0.96	0.0	0.84	False	False	0/3	5/892	False	PASS
+2245923	3900923	low	arm 1	C	T	False	3	778	0.0039	2	0.015	False	0.94	0.0	0.72	False	False	0/3	40/775	False	PASS
+2250958	3905958	low	arm 1	C	T	False	5	928	0.0054	3	0.023	False	0.99	0.0	0.85	False	False	5/5	18/923	True	indel artefact
+2252175	3907175	low	arm 1	A	T	False	6	935	0.0064	4	0.027	True	1.0	0.0	0.86	False	False			False	recurrent low-level
+2252390	3907390	low	arm 1	G	T	False	4	973	0.0041	4	0.008	True	1.01	0.0	0.91	False	False			False	recurrent low-level
+2252407	3907407	low	arm 1	A	T	False	3	975	0.0031	3	0.008	False	1.01	0.0	0.91	False	False	0/3	31/972	False	PASS
+2252531	3907531	low	arm 1	A	T	False	3	920	0.0033	3	0.008	False	1.01	0.0	0.86	False	False	0/3	11/917	False	PASS
+2254853	3909853	low	arm 1	G	T	False	4	887	0.0045	3	0.017	False	1.01	0.0	0.84	False	False	2/4	66/883	True	indel artefact
+2255656	3910656	low	arm 1	C	T	False	3	966	0.0031	3	0.007	False	1.01	0.0	0.93	False	False	0/3	21/963	False	PASS
+2261190	3916190	low	arm 1	A	T	False	3	783	0.0038	3	0.01	False	1.04	0.0	0.79	False	False	0/3	10/780	False	PASS
+2261876	3916876	low	arm 1	A	T	False	3	990	0.003	2	0.014	False	1.04	0.0	0.96	False	False	3/3	43/987	True	indel artefact
+2269723	3924723	low	arm 1	A	T	False	3	915	0.0033	2	0.015	False	1.05	0.0	0.91	False	False	0/3	52/912	False	PASS
+2270808	3925808	low	arm 1	A	T	False	3	882	0.0034	3	0.008	False	1.04	0.0	0.89	False	False	1/3	17/879	False	PASS
+2272034	3927034	low	arm 1	G	T	False	3	885	0.0034	3	0.015	False	1.04	0.0	0.85	False	False	0/3	8/882	False	PASS
+2273655	3928655	low	arm 1	A	T	False	5	887	0.0056	5	0.013	True	1.05	0.0	0.87	False	False			False	recurrent low-level
+2273657	3928657	low	arm 1	A	T	False	10	887	0.0113	5	0.032	True	1.05	0.0	0.87	False	False			False	recurrent low-level
+2273948	3928948	low	arm 1	A	T	False	6	879	0.0068	3	0.025	False	1.05	0.0	0.87	False	False	1/6	83/873	False	PASS
+2276612	3931612	low	arm 1	A	T	False	3	918	0.0033	2	0.022	False	1.05	0.0	0.89	False	False	0/3	4/915	False	PASS
+2277887	3932887	low	arm 1	A	T	False	18	954	0.0189	7	0.038	True	1.05	0.06	0.92	False	False			False	recurrent low-level
+2277895	3932895	low	arm 1	G	T	False	10	954	0.0105	6	0.022	True	1.05	0.0	0.92	False	False			False	recurrent low-level
+2278017	3933017	low	arm 1	A	T	False	3	927	0.0032	3	0.011	False	1.04	0.0	0.89	False	False	1/3	89/924	False	PASS
+2278368	3933368	low	arm 1	C	T	False	4	910	0.0044	4	0.008	True	1.05	0.0	0.88	False	False			False	recurrent low-level
+2291244	3946244	low	arm 1	G	T	False	3	936	0.0032	2	0.009	False	1.09	0.33	0.88	False	False	1/3	27/933	False	PASS
+2291354	3946354	low	arm 1	C	T	False	3	890	0.0034	3	0.024	False	1.1	0.0	0.88	False	False	0/3	33/887	False	PASS
+2292106	3947106	low	arm 1	A	T	False	3	912	0.0033	3	0.007	False	1.11	0.33	0.88	False	False	1/3	22/909	False	PASS
+2293177	3948177	low	arm 1	C	T	False	3	866	0.0035	1	0.02	False	1.11	0.0	0.81	False	False	0/3	42/863	False	PASS
+2293656	3948656	low	arm 1	G	T	False	5	982	0.0051	3	0.012	False	1.12	0.0	0.91	False	False	1/5	89/977	False	PASS
+2294022	3949022	low	arm 1	A	T	False	4	985	0.0041	4	0.02	True	1.12	0.25	0.91	False	False			False	recurrent low-level
+2294028	3949028	low	arm 1	A	T	False	4	983	0.0041	3	0.02	False	1.12	0.0	0.91	False	False	2/4	47/979	True	indel artefact
+2294767	3949767	low	arm 1	C	T	False	4	1042	0.0038	3	0.017	False	1.11	0.0	0.98	False	False	1/4	146/1038	False	PASS
+2295044	3950044	low	arm 1	C	T	False	3	1043	0.0029	3	0.007	False	1.1	0.0	0.98	False	False	0/3	54/1040	False	PASS
+2295339	3950339	low	arm 1	A	T	False	4	952	0.0042	3	0.013	False	1.11	0.0	0.98	False	False	0/4	50/948	False	PASS
+2295557	3950557	low	arm 1	A	T	False	6	874	0.0069	3	0.015	False	1.11	0.0	0.82	False	False	0/6	2/868	False	PASS
+2298043	3953043	low	arm 1	A	T	False	7	824	0.0085	5	0.057	True	1.05	0.0	0.79	False	False			False	recurrent low-level
+2298060	3953060	low	arm 1	C	T	False	27	825	0.0327	6	0.056	True	1.04	0.0	0.79	False	False			False	recurrent low-level
+2298063	3953063	low	arm 1	C	T	False	28	825	0.0339	6	0.061	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298076	3953076	low	arm 1	A	T	False	4	800	0.005	3	0.015	False	1.02	0.0	0.79	False	False	4/4	9/796	True	indel artefact
+2298082	3953082	low	arm 1	G	T	False	3	818	0.0037	3	0.009	False	1.02	0.0	0.79	False	False	3/3	8/815	True	indel artefact
+2298084	3953084	low	arm 1	G	T	False	5	818	0.0061	4	0.018	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298087	3953087	low	arm 1	C	T	False	32	819	0.0391	7	0.062	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298091	3953091	low	arm 1	A	T	False	8	818	0.0098	5	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298093	3953093	low	arm 1	C	T	False	9	40	0.225	5	0.5	False	1.02	0.0	0.79	False	False	2/9	28/31	False	PASS
+2298094	3953094	low	arm 1	A	T	False	9	40	0.225	5	0.5	False	1.02	0.0	0.79	False	False	3/9	27/31	False	PASS
+2298096	3953096	low	arm 1	A	T	False	12	40	0.3	6	1.0	False	1.02	0.0	0.79	False	False	2/12	28/28	False	PASS
+2298097	3953097	low	arm 1	C	T	False	10	38	0.2632	6	1.0	False	1.02	0.0	0.79	False	False	1/10	27/28	False	PASS
+2298098	3953098	low	arm 1	C	T	False	3	38	0.0789	3	0.5	False	1.02	0.0	0.79	False	False	0/3	28/35	False	PASS
+2298099	3953099	low	arm 1	A	T	False	6	824	0.0073	4	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298105	3953105	low	arm 1	A	T	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	0/3	11/822	False	PASS
+2298127	3953127	low	arm 1	A	T	False	6	825	0.0073	4	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298138	3953138	low	arm 1	C	T	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	0/3	7/822	False	PASS
+2298140	3953140	low	arm 1	G	T	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	3/3	4/822	True	indel artefact
+2298141	3953141	low	arm 1	C	T	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	3/3	4/822	True	indel artefact
+2298143	3953143	low	arm 1	C	T	False	3	824	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	3/3	4/821	True	indel artefact
+2298163	3953163	low	arm 1	C	T	False	5	18	0.2778	3	0.5	False	1.02	0.0	0.79	False	False	5/5	5/13	True	indel artefact
+2298168	3953168	low	arm 1	A	T	False	3	825	0.0036	3	0.019	False	1.02	0.0	0.79	False	False	3/3	3/822	True	indel artefact
+2298173	3953173	low	arm 1	A	T	False	4	825	0.0048	4	0.019	True	1.02	0.0	0.79	False	False			False	recurrent low-level
+2298175	3953175	low	arm 1	A	T	False	3	825	0.0036	3	0.007	False	1.02	0.0	0.79	False	False	2/3	11/822	True	indel artefact
+2298184	3953184	low	arm 1	A	T	False	3	819	0.0037	2	0.016	False	1.02	0.0	0.79	False	False	3/3	480/816	True	indel artefact
+2298188	3953188	low	arm 1	A	T	False	3	818	0.0037	3	0.009	False	1.02	0.0	0.79	False	False	3/3	810/815	False	PASS
+2298190	3953190	low	arm 1	A	T	False	131	493	0.2657	7	0.397	False	1.03	0.0	0.79	False	False	131/131	357/362	False	PASS
+2298194	3953194	low	arm 1	A	T	False	3	820	0.0037	1	0.015	False	1.05	0.0	0.79	False	False	3/3	798/817	False	PASS
+2298196	3953196	low	arm 1	A	T	False	99	821	0.1206	7	0.538	False	1.07	0.0	0.79	False	False	99/99	517/722	False	PASS
+2298198	3953198	low	arm 1	A	T	False	27	820	0.0329	5	0.269	False	1.07	0.0	0.79	False	False	27/27	588/793	False	PASS
+2298200	3953200	low	arm 1	A	T	False	32	820	0.039	5	0.404	False	1.07	0.0	0.79	False	False	32/32	307/788	True	indel artefact
+2298202	3953202	low	arm 1	A	T	False	5	822	0.0061	2	0.058	False	1.07	0.0	0.79	False	False	4/5	41/817	True	indel artefact
+2298204	3953204	low	arm 1	A	T	False	17	824	0.0206	5	0.154	False	1.07	0.0	0.79	False	False	17/17	28/807	True	indel artefact
+2298206	3953206	low	arm 1	A	T	False	7	824	0.0085	3	0.096	False	1.07	0.0	0.79	False	False	7/7	39/817	True	indel artefact
+2298208	3953208	low	arm 1	A	T	False	8	824	0.0097	5	0.038	True	1.07	0.0	0.79	False	False			False	recurrent low-level
+2298210	3953210	low	arm 1	A	T	False	3	825	0.0036	3	0.007	False	1.07	0.0	0.79	False	False	2/3	26/822	True	indel artefact
+2298434	3953434	low	arm 1	A	T	False	3	803	0.0037	3	0.02	False	1.09	0.0	0.79	False	False	2/3	28/800	True	indel artefact
+2298515	3953515	low	arm 1	G	T	False	4	823	0.0049	2	0.016	False	1.09	0.0	0.79	False	False	2/4	158/819	True	indel artefact
+2300448	3955448	low	arm 1	C	T	False	3	1008	0.003	3	0.006	False	1.09	0.33	0.92	False	False	2/3	25/1005	True	indel artefact
+2300838	3955838	low	arm 1	G	T	True	4	974	0.0041	4	0.007	True	1.09	0.0	0.88	False	False			False	recurrent low-level
+2308485	3963485	low	arm 1	A	T	False	4	1016	0.0039	4	0.006	True	1.09	0.0	0.9	False	False			False	recurrent low-level
+2308486	3963486	low	arm 1	A	T	False	3	1032	0.0029	3	0.006	False	1.09	0.0	0.9	False	False	2/3	140/1029	True	indel artefact
+2309762	3964762	low	arm 1	A	T	False	9	916	0.0098	5	0.02	True	1.08	0.0	0.79	False	False			False	recurrent low-level
+2317396	3972396	low	arm 1	G	T	True	3	772	0.0039	3	0.009	False	1.07	0.33	0.71	False	False	3/3	12/769	True	indel artefact
+2320070	3975070	low	arm 1	A	T	False	4	865	0.0046	4	0.013	True	1.03	0.0	0.8	False	False			False	recurrent low-level
+2320287	3975287	low	arm 1	A	T	False	4	865	0.0046	4	0.013	True	1.03	0.0	0.8	False	False			False	recurrent low-level
+2320454	3975454	low	arm 1	G	T	True	13	909	0.0143	4	0.028	True	1.03	0.15	0.84	False	False			False	recurrent low-level
+2321589	3976589	low	arm 1	A	T	False	4	968	0.0041	2	0.022	False	1.03	0.0	0.9	False	False	0/4	3/964	False	PASS
+2330219	3985219	low	arm 1	C	T	False	10	840	0.0119	4	0.047	True	0.99	0.3	0.82	False	False			False	recurrent low-level
+2357355	4012355	low	arm 1	C	T	False	4	857	0.0047	3	0.015	False	1.05	0.75	0.86	True	False			False	extra copy
+2357853	4012853	low	arm 1	A	T	False	3	867	0.0035	2	0.015	False	1.05	0.33	0.86	False	False	0/3	55/864	False	PASS
+2365876	4020876	low	arm 1	C	T	False	5	760	0.0066	4	0.016	True	1.11	0.0	0.71	False	False			False	recurrent low-level
+2365878	4020878	low	arm 1	A	T	False	4	712	0.0056	4	0.009	True	1.11	0.0	0.71	False	False			False	recurrent low-level
+2366233	4021233	low	arm 1	G	T	False	3	1031	0.0029	3	0.006	False	1.11	0.0	0.96	False	False	0/3	12/1028	False	PASS
+2366985	4021985	low	arm 1	A	T	False	4	1013	0.0039	2	0.019	False	1.1	0.0	0.96	False	False	1/4	35/1009	False	PASS
+2367057	4022057	low	arm 1	G	T	False	4	970	0.0041	2	0.013	False	1.1	0.25	0.91	False	False	1/4	18/966	False	PASS
+2368279	4023279	low	arm 1	A	T	False	4	950	0.0042	3	0.011	False	1.1	0.0	0.9	False	False	3/4	30/946	True	indel artefact
+2369692	4024692	low	arm 1	A	T	False	3	1024	0.0029	2	0.01	False	1.1	0.0	0.94	False	False	3/3	23/1021	True	indel artefact
+2369699	4024699	low	arm 1	G	T	False	3	1024	0.0029	2	0.014	False	1.1	0.0	0.94	False	False	2/3	6/1021	True	indel artefact
+2375515	4030515	low	arm 1	A	T	False	7	1025	0.0068	4	0.015	True	1.1	0.14	0.93	False	False			False	recurrent low-level
+2377090	4032090	low	arm 1	C	T	False	3	980	0.0031	3	0.01	False	1.11	0.0	0.88	False	False	0/3	22/977	False	PASS
+2377837	4032837	low	arm 1	A	T	False	8	913	0.0088	5	0.015	True	1.1	0.0	0.88	False	False			False	recurrent low-level
+2378152	4033152	low	arm 1	G	T	False	3	1028	0.0029	2	0.012	False	1.1	0.0	0.93	False	False	2/3	45/1025	True	indel artefact
+2380176	4035176	low	arm 1	G	T	False	5	961	0.0052	4	0.014	True	1.13	0.0	0.88	False	False			False	recurrent low-level
+2381762	4036762	low	arm 1	A	T	False	3	984	0.003	2	0.012	False	1.12	0.0	0.89	False	False	1/3	38/981	False	PASS
+2385795	4040795	low	arm 1	A	T	False	3	846	0.0035	2	0.017	False	1.13	0.0	0.84	False	False	3/3	34/843	True	indel artefact
+2389131	4044131	low	arm 1	A	T	False	3	817	0.0037	3	0.008	False	1.13	0.0	0.75	False	False	1/3	29/814	False	PASS
+2390727	4045727	low	arm 1	G	T	False	3	1107	0.0027	3	0.009	False	1.13	0.0	1.01	False	False	0/3	39/1104	False	PASS
+2393298	4048298	low	arm 1	G	T	False	8	992	0.0081	4	0.02	True	1.13	0.0	0.9	False	False			False	recurrent low-level
+2393307	4048307	low	arm 1	A	T	False	3	992	0.003	3	0.01	False	1.13	0.0	0.9	False	False	0/3	28/989	False	PASS
+2396234	4051234	low	arm 1	A	T	False	3	950	0.0032	3	0.012	False	1.13	0.0	0.93	False	False	0/3	27/947	False	PASS
+2396245	4051245	low	arm 1	A	T	False	3	1036	0.0029	2	0.013	False	1.13	0.0	0.93	False	False	0/3	63/1033	False	PASS
+2396997	4051997	low	arm 1	A	T	False	3	1112	0.0027	2	0.012	False	1.14	0.0	1.01	False	False	0/3	42/1109	False	PASS
+2397364	4052364	low	arm 1	A	T	False	3	1139	0.0026	2	0.009	False	1.13	0.0	1.03	False	False	1/3	27/1136	False	PASS
+2397725	4052725	low	arm 1	A	T	False	4	1146	0.0035	3	0.009	False	1.13	0.0	1.03	False	False	0/4	22/1142	False	PASS
+2398194	4053194	low	arm 1	G	T	False	4	1067	0.0037	2	0.016	False	1.12	0.0	0.94	False	False	0/4	25/1063	False	PASS
+2398581	4053581	low	arm 1	G	T	False	8	1058	0.0076	4	0.025	True	1.12	0.0	0.94	False	False			False	recurrent low-level
+2401340	4056340	low	arm 1	C	T	False	61	1093	0.0558	2	0.5	False	1.12	0.0	0.95	False	False	1/61	8/1032	False	PASS
+2402101	4057101	low	arm 1	A	T	False	3	869	0.0035	3	0.007	False	1.1	0.0	0.78	False	False	0/3	13/866	False	PASS
+2404927	4059927	low	arm 1	C	T	False	3	786	0.0038	2	0.016	False	1.1	0.0	0.69	False	False	3/3	17/783	True	indel artefact
+2408190	4063190	low	arm 1	G	T	False	3	1130	0.0027	3	0.006	False	1.12	0.0	1.01	False	False	0/3	32/1127	False	PASS
+2412544	4067544	low	arm 1	G	T	False	3	1019	0.0029	3	0.012	False	1.08	0.0	0.92	False	False	0/3	16/1016	False	PASS
+2413290	4068290	low	arm 1	A	T	False	4	1049	0.0038	3	0.014	False	1.04	0.0	0.96	False	False	4/4	9/1045	True	indel artefact
+2413296	4068296	low	arm 1	G	T	False	4	1050	0.0038	3	0.014	False	1.04	0.0	0.96	False	False	4/4	2/1046	True	indel artefact
+2415968	4070968	low	arm 1	A	T	False	7	872	0.008	2	0.038	False	1.06	0.0	0.78	False	False	7/7	20/865	True	indel artefact
+2416567	4071567	low	arm 1	A	T	False	4	871	0.0046	2	0.023	False	1.06	0.0	0.78	False	False	2/4	124/867	True	indel artefact
+2418356	4073356	low	arm 1	A	T	False	3	1014	0.003	3	0.006	False	1.07	0.0	0.95	False	False	0/3	43/1011	False	PASS
+2418365	4073365	low	arm 1	G	T	False	4	1070	0.0037	4	0.01	True	1.07	0.0	0.95	False	False			False	recurrent low-level
+2419314	4074314	low	arm 1	A	T	False	3	1020	0.0029	2	0.011	False	1.07	0.0	0.91	False	False	1/3	13/1017	False	PASS
+2422121	4077121	low	arm 1	A	T	False	3	943	0.0032	2	0.014	False	1.08	0.0	0.84	False	False	0/3	6/940	False	PASS
+2423460	4078460	low	arm 1	A	T	False	3	1060	0.0028	3	0.007	False	1.08	0.0	0.96	False	False	3/3	12/1057	True	indel artefact
+2425335	4080335	low	arm 1	C	T	False	11	1053	0.0104	5	0.028	True	1.08	0.0	0.96	False	False			False	recurrent low-level
+2429898	4084898	low	arm 1	A	T	False	3	959	0.0031	3	0.006	False	1.09	0.0	0.9	False	False	0/3	16/956	False	PASS
+2434810	4089810	low	arm 1	A	T	False	3	703	0.0043	3	0.009	False	1.06	0.0	0.66	False	False	0/3	46/700	False	PASS
+2434812	4089812	low	arm 1	A	T	False	3	669	0.0045	1	0.021	False	1.06	0.0	0.66	False	False	2/3	11/666	True	indel artefact
+2435480	4090480	low	arm 1	A	T	False	3	704	0.0043	3	0.009	False	1.07	0.0	0.66	False	False	0/3	0/701	False	PASS
+2436382	4091382	low	arm 1	A	T	False	3	979	0.0031	3	0.006	False	1.07	0.0	0.93	False	False	0/3	24/976	False	PASS
+2436447	4091447	low	arm 1	G	T	False	6	979	0.0061	3	0.019	False	1.07	0.0	0.93	False	False	0/6	13/973	False	PASS
+2436452	4091452	low	arm 1	C	T	False	11	941	0.0117	4	0.025	True	1.07	0.0	0.93	False	False			False	recurrent low-level
+2436982	4091982	low	arm 1	A	T	False	4	947	0.0042	4	0.025	True	1.06	0.0	0.92	False	False			False	recurrent low-level
+2437345	4092345	low	arm 1	G	T	False	3	956	0.0031	3	0.006	False	1.06	0.0	0.92	False	False	0/3	35/953	False	PASS
+2437433	4092433	low	arm 1	A	T	False	3	877	0.0034	3	0.011	False	1.06	0.0	0.92	False	False	3/3	69/874	True	indel artefact
+2440915	4095915	low	arm 1	C	T	False	4	953	0.0042	4	0.012	True	1.04	0.0	0.92	False	False			False	recurrent low-level
+2448335	4103335	low	arm 1	A	T	False	3	555	0.0054	2	0.056	False	1.07	0.0	0.55	False	False	0/3	19/552	False	PASS
+2450236	4105236	low	arm 1	C	T	False	3	1020	0.0029	3	0.007	False	1.06	0.0	0.95	False	False	0/3	69/1017	False	PASS
+2450240	4105240	low	arm 1	A	T	False	3	987	0.003	3	0.007	False	1.06	0.0	0.95	False	False	0/3	19/984	False	PASS
+2451370	4106370	low	arm 1	G	T	False	3	929	0.0032	2	0.011	False	1.06	0.0	0.9	False	False	0/3	5/926	False	PASS
+2453755	4108755	low	arm 1	A	T	False	3	877	0.0034	2	0.016	False	1.05	0.0	0.86	False	False	3/3	38/874	True	indel artefact
+2454296	4109296	low	arm 1	C	T	False	3	881	0.0034	2	0.014	False	1.07	0.0	0.86	False	False	1/3	107/878	False	PASS
+2454306	4109306	low	arm 1	C	T	False	5	883	0.0057	4	0.015	True	1.07	0.0	0.86	False	False			False	recurrent low-level
+2466297	4121297	low	arm 1	A	T	False	3	959	0.0031	3	0.007	False	1.02	0.0	0.94	False	False	1/3	23/956	False	PASS
+2467418	4122418	low	arm 1	A	T	False	4	872	0.0046	4	0.008	True	1.04	0.0	0.86	False	False			False	recurrent low-level
+2467420	4122420	low	arm 1	G	T	False	4	874	0.0046	2	0.022	False	1.04	0.0	0.86	False	False	0/4	85/870	False	PASS
+2469617	4124617	low	arm 1	A	T	False	4	922	0.0043	4	0.026	True	1.03	0.0	0.88	False	False			False	recurrent low-level
+2473451	4128451	low	arm 1	C	T	False	15	884	0.017	6	0.034	True	1.04	0.0	0.83	False	False			False	recurrent low-level
+2473926	4128926	low	arm 1	C	T	False	3	859	0.0035	3	0.008	False	1.03	0.0	0.82	False	False	2/3	32/856	True	indel artefact
+2474426	4129426	low	arm 1	A	T	False	72	808	0.0891	7	0.159	False	1.03	0.0	0.82	False	False	0/72	0/736	False	PASS
+2474819	4129819	low	arm 1	A	T	False	3	829	0.0036	2	0.013	False	1.04	0.0	0.82	False	False	1/3	24/826	False	PASS
+2478468	4133468	low	arm 1	A	T	False	4	891	0.0045	2	0.016	False	1.03	0.0	0.84	False	False	0/4	48/887	False	PASS
+2478560	4133560	low	arm 1	A	T	False	3	890	0.0034	2	0.016	False	1.03	0.0	0.84	False	False	1/3	17/887	False	PASS
+2479645	4134645	low	arm 1	G	T	False	3	908	0.0033	3	0.008	False	1.03	0.0	0.87	False	False	0/3	9/905	False	PASS
+2479648	4134648	low	arm 1	A	T	False	3	907	0.0033	3	0.008	False	1.03	0.0	0.87	False	False	0/3	12/904	False	PASS
+2480382	4135382	low	arm 1	G	T	False	3	816	0.0037	2	0.017	False	1.01	0.0	0.78	False	False	3/3	13/813	True	indel artefact
+2481077	4136077	low	arm 1	G	T	False	3	775	0.0039	3	0.009	False	1.01	0.0	0.73	False	False	1/3	118/772	False	PASS
+2484594	4139594	low	arm 1	A	T	False	3	789	0.0038	3	0.01	False	0.99	0.0	0.76	False	False	0/3	17/786	False	PASS
+2489497	4144497	low	arm 1	C	T	False	3	886	0.0034	1	0.016	False	1.0	0.0	0.88	False	False	0/3	32/883	False	PASS
+2489668	4144668	low	arm 1	G	T	False	3	889	0.0034	2	0.011	False	0.99	0.0	0.88	False	False	1/3	9/886	False	PASS
+2493663	4148663	low	arm 1	A	T	False	4	878	0.0046	4	0.013	True	0.98	0.0	0.84	False	False			False	recurrent low-level
+2493670	4148670	low	arm 1	A	T	False	5	878	0.0057	4	0.013	True	0.98	0.0	0.84	False	False			False	recurrent low-level
+2494653	4149653	low	arm 1	A	T	False	4	895	0.0045	3	0.017	False	0.98	0.0	0.86	False	False	0/4	40/891	False	PASS
+2497172	4152172	low	arm 1	A	T	False	4	972	0.0041	3	0.016	False	1.01	0.0	0.92	False	False	0/4	56/968	False	PASS
+2497199	4152199	low	arm 1	C	T	False	3	973	0.0031	2	0.023	False	1.01	0.0	0.92	False	False	0/3	38/970	False	PASS
+2503406	4158406	low	arm 1	G	T	True	4	829	0.0048	4	0.016	True	1.05	0.0	0.8	False	False			False	recurrent low-level
+2510652	4165652	low	arm 1	G	T	False	3	890	0.0034	2	0.011	False	1.04	0.0	0.85	False	False	0/3	159/887	False	PASS
+2512021	4167021	low	arm 1	A	T	False	3	920	0.0033	2	0.013	False	1.04	0.0	0.88	False	False	1/3	93/917	False	PASS
+2514477	4169477	low	arm 1	A	T	False	6	1060	0.0057	5	0.023	True	1.09	0.0	0.98	False	False			False	recurrent low-level
+2038710	3693710	border	arm 2	T	A	False	3	383	0.0078	2	0.025	False	0.46	0.0	0.3	False	True			False	low depth
+2039914	3694914	border	arm 2	C	A	False	7	434	0.0161	1	0.206	False	0.47	0.0	0.35	False	True			False	low depth
+2041995	3696995	border	arm 2	C	A	False	4	448	0.0089	3	0.024	False	0.45	0.0	0.38	False	True			False	low depth
+2045283	3700283	border	arm 2	C	A	False	3	429	0.007	3	0.042	False	0.4	0.0	0.34	False	True			False	low depth
+2049662	3704662	border	arm 2	G	A	False	21	519	0.0405	2	0.475	False	0.52	1.0	0.46	True	True			False	extra copy
+2050614	3705614	border	arm 2	C	A	False	5	523	0.0096	5	0.013	True	0.56	0.0	0.48	False	True			False	recurrent low-level
+2052960	3707960	border	arm 2	G	A	False	4	482	0.0083	2	0.027	False	0.56	0.0	0.46	False	True			False	low depth
+2053237	3708237	border	arm 2	T	A	False	5	480	0.0104	4	0.024	True	0.56	0.0	0.46	False	True			False	recurrent low-level
+2053246	3708246	border	arm 2	G	A	False	4	483	0.0083	4	0.032	True	0.56	0.0	0.46	False	True			False	recurrent low-level
+2053536	3708536	border	arm 2	T	A	False	3	468	0.0064	3	0.033	False	0.56	0.0	0.46	False	True			False	low depth
+2053806	3708806	border	arm 2	T	A	False	8	478	0.0167	4	0.034	True	0.56	0.0	0.46	False	True			False	recurrent low-level
+2053875	3708875	border	arm 2	G	A	False	4	480	0.0083	3	0.021	False	0.56	0.0	0.46	False	True			False	low depth
+2058647	3713647	border	arm 2	T	A	False	10	485	0.0206	5	0.054	True	0.57	0.1	0.46	False	True			False	recurrent low-level
+2058692	3713692	border	arm 2	G	A	False	5	480	0.0104	3	0.033	False	0.57	0.0	0.46	False	True			False	low depth
+2059294	3714294	border	arm 2	T	A	False	3	506	0.0059	2	0.021	False	0.58	0.0	0.47	False	True			False	low depth
+2060119	3715119	border	arm 2	T	A	False	5	529	0.0095	1	0.152	False	0.56	0.6	0.5	True	False			False	extra copy
+2063463	3718463	border	arm 2	T	A	False	4	438	0.0091	4	0.04	True	0.54	0.0	0.44	False	True			False	recurrent low-level
+2066473	3721473	border	arm 2	G	A	False	9	563	0.016	1	0.094	False	0.55	0.0	0.5	False	False	0/9	10/554	False	PASS
+2073175	3728175	border	arm 2	T	A	False	3	510	0.0059	2	0.023	False	0.52	0.0	0.46	False	True			False	low depth
+2074218	3729218	border	arm 2	T	A	False	24	453	0.053	3	0.388	False	0.51	0.0	0.41	False	True			False	low depth
+2074227	3729227	border	arm 2	T	A	False	29	451	0.0643	4	0.449	False	0.51	0.0	0.41	False	True			False	low depth
+2074454	3729454	border	arm 2	T	A	False	3	413	0.0073	2	0.025	False	0.51	0.0	0.41	False	True			False	low depth
+2074806	3729806	border	arm 2	G	A	False	12	446	0.0269	6	0.042	True	0.5	0.0	0.41	False	True			False	recurrent low-level
+2074863	3729863	border	arm 2	T	A	False	3	442	0.0068	3	0.021	False	0.5	0.0	0.41	False	True			False	low depth
+2101107	3756107	border	arm 2	T	A	False	3	611	0.0049	3	0.009	False	0.64	0.0	0.56	False	False	1/3	11/608	False	PASS
+2104232	3759232	border	arm 2	G	A	False	3	546	0.0055	2	0.02	False	0.66	0.0	0.51	False	False	0/3	23/543	False	PASS
+2106305	3761305	border	arm 2	C	A	False	7	549	0.0128	2	0.194	False	0.62	0.0	0.51	False	False	0/7	6/542	False	PASS
+2109119	3764119	border	arm 2	C	A	False	3	574	0.0052	3	0.011	False	0.61	0.0	0.52	False	False	1/3	42/571	False	PASS
+2111277	3766277	border	arm 2	C	A	False	4	532	0.0075	4	0.011	True	0.58	0.0	0.47	False	True			False	recurrent low-level
+2112016	3767016	border	arm 2	C	A	False	3	529	0.0057	3	0.013	False	0.58	0.0	0.47	False	True			False	low depth
+2113095	3768095	border	arm 2	G	A	False	23	474	0.0485	2	0.4	False	0.56	0.0	0.42	False	True			False	low depth
+2116432	3771432	border	arm 2	C	A	False	4	570	0.007	3	0.018	False	0.56	0.0	0.48	False	True			False	low depth
+2116627	3771627	border	arm 2	G	A	False	3	568	0.0053	2	0.019	False	0.56	0.0	0.48	False	True			False	low depth
+2116688	3771688	border	arm 2	T	A	False	3	568	0.0053	2	0.023	False	0.56	0.0	0.48	False	True			False	low depth
+2116693	3771693	border	arm 2	G	A	False	3	568	0.0053	2	0.019	False	0.56	0.0	0.48	False	True			False	low depth
+2116945	3771945	border	arm 2	G	A	False	6	570	0.0105	4	0.038	True	0.55	0.0	0.48	False	True			False	recurrent low-level
+2117292	3772292	border	arm 2	T	A	False	7	561	0.0125	4	0.038	True	0.55	0.0	0.48	False	True			False	recurrent low-level
+2117648	3772648	border	arm 2	T	A	False	8	563	0.0142	4	0.037	True	0.55	0.0	0.48	False	True			False	recurrent low-level
+2117693	3772693	border	arm 2	G	A	False	3	570	0.0053	2	0.018	False	0.55	0.0	0.48	False	True			False	low depth
+2129487	3784487	border	arm 2	T	A	False	5	439	0.0114	5	0.02	True	0.48	0.0	0.4	False	True			False	recurrent low-level
+2135038	3790038	border	arm 2	T	A	False	3	422	0.0071	3	0.02	False	0.45	0.0	0.33	False	True			False	low depth
+2135868	3790868	border	arm 2	T	A	False	3	479	0.0063	3	0.017	False	0.45	0.0	0.37	False	True			False	low depth
+2138938	3793938	border	arm 2	T	A	False	39	503	0.0775	2	0.621	False	0.47	0.0	0.38	False	True			False	low depth
+2143803	3798803	border	arm 2	T	A	False	4	506	0.0079	3	0.021	False	0.47	0.0	0.38	False	True			False	low depth
+2144304	3799304	border	arm 2	T	A	False	3	473	0.0063	2	0.031	False	0.48	0.0	0.36	False	True			False	low depth
+2157453	3812453	border	arm 2	C	A	False	5	517	0.0097	4	0.03	True	0.56	0.0	0.42	False	True			False	recurrent low-level
+2157725	3812725	border	arm 2	C	A	False	8	541	0.0148	5	0.022	True	0.55	0.0	0.44	False	True			False	recurrent low-level
+2158005	3813005	border	arm 2	T	A	False	3	540	0.0056	2	0.038	False	0.55	0.0	0.44	False	True			False	low depth
+2158801	3813801	border	arm 2	T	A	False	20	608	0.0329	6	0.07	True	0.57	0.0	0.5	False	False			False	recurrent low-level
+2167518	3822518	border	arm 2	C	A	False	7	640	0.0109	4	0.033	True	0.62	0.0	0.54	False	False			False	recurrent low-level
+2183556	3838556	border	arm 2	G	A	False	4	542	0.0074	4	0.036	True	0.53	0.0	0.44	False	True			False	recurrent low-level
+2184044	3839044	border	arm 2	T	A	False	4	547	0.0073	2	0.03	False	0.55	0.25	0.45	False	True			False	low depth
+2185593	3840593	border	arm 2	C	A	False	4	573	0.007	2	0.028	False	0.56	0.0	0.49	False	True			False	low depth
+2186286	3841286	border	arm 2	T	A	False	3	549	0.0055	3	0.012	False	0.55	0.0	0.48	False	True			False	low depth
+2187322	3842322	border	arm 2	T	A	False	3	491	0.0061	3	0.036	False	0.55	0.0	0.42	False	True			False	low depth
+2189628	3844628	border	arm 2	T	A	False	3	496	0.006	2	0.022	False	0.55	0.0	0.42	False	True			False	low depth
+2197252	3852252	border	arm 2	T	A	False	7	522	0.0134	3	0.046	False	0.53	0.0	0.44	False	True			False	low depth
+2197986	3852986	border	arm 2	C	A	False	4	523	0.0076	3	0.019	False	0.54	0.0	0.44	False	True			False	low depth
+2200145	3855145	border	arm 2	T	A	False	4	497	0.008	3	0.026	False	0.55	0.0	0.44	False	True			False	low depth
+2201358	3856358	border	arm 2	G	A	False	38	558	0.0681	2	0.523	False	0.52	0.0	0.45	False	True			False	low depth
+2202941	3857941	border	arm 2	G	A	False	3	593	0.0051	3	0.015	False	0.53	0.0	0.47	False	True			False	low depth
+2205553	3860553	border	arm 2	T	A	False	7	543	0.0129	2	0.05	False	0.61	0.0	0.44	False	True			False	low depth
+2207426	3862426	border	arm 2	C	A	False	3	591	0.0051	2	0.023	False	0.67	0.0	0.49	False	True			False	low depth
+2213597	3868597	border	arm 2	T	A	False	4	649	0.0062	4	0.01	True	0.63	0.0	0.52	False	False			False	recurrent low-level
+2214221	3869221	border	arm 2	T	A	False	4	654	0.0061	3	0.017	False	0.64	0.0	0.52	False	False	0/4	11/650	False	PASS
+2215786	3870786	border	arm 2	G	A	False	3	684	0.0044	2	0.017	False	0.68	0.0	0.55	False	False	1/3	60/681	False	PASS
+2217565	3872565	low	arm 2	T	A	False	3	670	0.0045	3	0.022	False	0.73	0.0	0.54	False	False	0/3	63/667	False	PASS
+2217962	3872962	low	arm 2	T	A	False	3	671	0.0045	1	0.028	False	0.73	0.0	0.55	False	False	0/3	42/668	False	PASS
+2223774	3878774	low	arm 2	T	A	False	3	783	0.0038	3	0.008	False	0.81	0.0	0.64	False	False	0/3	25/780	False	PASS
+2228013	3883013	low	arm 2	T	A	False	3	807	0.0037	2	0.014	False	0.88	0.0	0.7	False	False	0/3	9/804	False	PASS
+2230192	3885192	low	arm 2	G	A	False	4	765	0.0052	4	0.01	True	0.93	0.0	0.69	False	False			False	recurrent low-level
+2230794	3885794	low	arm 2	C	A	False	3	784	0.0038	2	0.019	False	0.93	0.0	0.69	False	False	1/3	10/781	False	PASS
+2236401	3891401	low	arm 2	T	A	False	3	926	0.0032	2	0.014	False	0.97	0.0	0.84	False	False	0/3	15/923	False	PASS
+2240012	3895012	low	arm 2	T	A	False	5	930	0.0054	4	0.016	True	0.96	0.0	0.84	False	False			False	recurrent low-level
+2251209	3906209	low	arm 2	T	A	False	3	926	0.0032	2	0.011	False	0.99	0.0	0.85	False	False	0/3	16/923	False	PASS
+2254062	3909062	low	arm 2	C	A	False	6	971	0.0062	5	0.012	True	1.01	0.0	0.86	False	False			False	recurrent low-level
+2254065	3909065	low	arm 2	T	A	False	5	955	0.0052	4	0.012	True	1.01	0.0	0.86	False	False			False	recurrent low-level
+2254763	3909763	low	arm 2	T	A	False	4	937	0.0043	3	0.018	False	1.01	0.0	0.84	False	False	2/4	15/933	True	indel artefact
+2254826	3909826	low	arm 2	T	A	False	5	943	0.0053	4	0.018	True	1.01	0.0	0.84	False	False			False	recurrent low-level
+2255378	3910378	low	arm 2	G	A	False	3	1013	0.003	2	0.01	False	1.01	0.0	0.9	False	False	1/3	54/1010	False	PASS
+2255448	3910448	low	arm 2	C	A	False	3	1014	0.003	3	0.011	False	1.01	0.0	0.9	False	False	1/3	20/1011	False	PASS
+2256392	3911392	low	arm 2	T	A	False	3	1034	0.0029	2	0.014	False	1.01	0.0	0.91	False	False	0/3	14/1031	False	PASS
+2261821	3916821	low	arm 2	T	A	False	3	1031	0.0029	2	0.013	False	1.04	0.0	0.9	False	False	0/3	17/1028	False	PASS
+2265539	3920539	low	arm 2	T	A	False	4	1052	0.0038	4	0.013	True	1.05	0.0	0.91	False	False			False	recurrent low-level
+2267299	3922299	low	arm 2	G	A	False	3	1044	0.0029	2	0.011	False	1.05	0.0	0.9	False	False	1/3	9/1041	False	PASS
+2267345	3922345	low	arm 2	T	A	False	4	1054	0.0038	3	0.011	False	1.05	0.0	0.9	False	False	0/4	13/1050	False	PASS
+2267412	3922412	low	arm 2	T	A	False	3	1053	0.0028	2	0.012	False	1.04	0.0	0.9	False	False	0/3	56/1050	False	PASS
+2267414	3922414	low	arm 2	T	A	False	5	1015	0.0049	3	0.018	False	1.04	0.0	0.9	False	False	0/5	20/1010	False	PASS
+2267712	3922712	low	arm 2	T	A	False	5	1048	0.0048	3	0.013	False	1.04	0.0	0.9	False	False	0/5	159/1043	False	PASS
+2268022	3923022	low	arm 2	G	A	False	3	1018	0.0029	3	0.01	False	1.04	0.0	0.9	False	False	3/3	26/1015	True	indel artefact
+2270589	3925589	low	arm 2	G	A	False	4	1022	0.0039	4	0.007	True	1.04	0.0	0.89	False	False			False	recurrent low-level
+2270814	3925814	low	arm 2	C	A	False	3	1018	0.0029	2	0.014	False	1.04	0.0	0.89	False	False	0/3	3/1015	False	PASS
+2270869	3925869	low	arm 2	C	A	False	3	1018	0.0029	3	0.015	False	1.04	0.0	0.89	False	False	0/3	31/1015	False	PASS
+2273064	3928064	low	arm 2	T	A	False	3	982	0.0031	3	0.007	False	1.06	0.0	0.87	False	False	1/3	33/979	False	PASS
+2273656	3928656	low	arm 2	T	A	False	4	995	0.004	4	0.006	True	1.05	0.0	0.87	False	False			False	recurrent low-level
+2273658	3928658	low	arm 2	T	A	False	4	973	0.0041	3	0.012	False	1.05	0.0	0.87	False	False	0/4	10/969	False	PASS
+2273947	3928947	low	arm 2	T	A	False	3	989	0.003	3	0.006	False	1.05	0.0	0.87	False	False	0/3	183/986	False	PASS
+2273949	3928949	low	arm 2	T	A	False	15	937	0.016	6	0.036	True	1.05	0.0	0.87	False	False			False	recurrent low-level
+2274058	3929058	low	arm 2	T	A	False	3	996	0.003	3	0.006	False	1.05	0.0	0.87	False	False	0/3	128/993	False	PASS
+2274061	3929061	low	arm 2	T	A	False	5	919	0.0054	5	0.018	True	1.05	0.0	0.87	False	False			False	recurrent low-level
+2274195	3929195	low	arm 2	C	A	False	3	993	0.003	2	0.012	False	1.05	0.0	0.87	False	False	0/3	8/990	False	PASS
+2274772	3929772	low	arm 2	G	A	False	3	1066	0.0028	3	0.006	False	1.06	0.0	0.93	False	False	2/3	33/1063	True	indel artefact
+2275019	3930019	low	arm 2	T	A	False	3	1056	0.0028	2	0.011	False	1.06	0.0	0.92	False	False	0/3	6/1053	False	PASS
+2277925	3932925	low	arm 2	T	A	False	3	1058	0.0028	2	0.01	False	1.04	0.0	0.92	False	False	1/3	33/1055	False	PASS
+2277940	3932940	low	arm 2	T	A	False	3	963	0.0031	3	0.006	False	1.04	0.0	0.89	False	False	0/3	38/960	False	PASS
+2290515	3945515	low	arm 2	C	A	False	3	994	0.003	2	0.009	False	1.09	0.0	0.9	False	False	2/3	26/991	True	indel artefact
+2292881	3947881	low	arm 2	T	A	False	3	902	0.0033	2	0.009	False	1.11	0.0	0.81	False	False	0/3	57/899	False	PASS
+2293957	3948957	low	arm 2	T	A	False	5	963	0.0052	4	0.024	True	1.12	0.0	0.91	False	False			False	recurrent low-level
+2295376	3950376	low	arm 2	T	A	False	3	1080	0.0028	2	0.013	False	1.1	0.0	0.98	False	False	0/3	24/1077	False	PASS
+2295700	3950700	low	arm 2	T	A	False	3	911	0.0033	3	0.008	False	1.1	0.0	0.82	False	False	1/3	18/908	False	PASS
+2299468	3954468	low	arm 2	G	A	False	4	999	0.004	3	0.011	False	1.1	0.0	0.92	False	False	0/4	72/995	False	PASS
+2299469	3954469	low	arm 2	G	A	False	3	1001	0.003	3	0.007	False	1.1	0.0	0.92	False	False	1/3	73/998	False	PASS
+2299491	3954491	low	arm 2	T	A	False	3	1000	0.003	3	0.008	False	1.09	0.0	0.92	False	False	0/3	22/997	False	PASS
+2308105	3963105	low	arm 2	T	A	False	3	928	0.0032	2	0.014	False	1.09	0.0	0.9	False	False	1/3	45/925	False	PASS
+2308484	3963484	low	arm 2	T	A	False	3	918	0.0033	3	0.008	False	1.09	0.0	0.9	False	False	1/3	138/915	False	PASS
+2308487	3963487	low	arm 2	T	A	False	11	873	0.0126	4	0.032	True	1.09	0.0	0.9	False	False			False	recurrent low-level
+2309763	3964763	low	arm 2	T	A	False	3	735	0.0041	3	0.017	False	1.08	0.0	0.79	False	False	0/3	32/732	False	PASS
+2309895	3964895	low	arm 2	G	A	False	3	784	0.0038	3	0.017	False	1.08	0.0	0.79	False	False	2/3	39/781	True	indel artefact
+2315879	3970879	low	arm 2	T	A	False	3	810	0.0037	3	0.008	False	1.08	0.0	0.76	False	False	1/3	77/807	False	PASS
+2316109	3971109	low	arm 2	C	A	False	3	810	0.0037	2	0.017	False	1.08	0.0	0.76	False	False	1/3	40/807	False	PASS
+2316552	3971552	low	arm 2	C	A	False	3	809	0.0037	3	0.008	False	1.08	0.0	0.76	False	False	1/3	44/806	False	PASS
+2320289	3975289	low	arm 2	T	A	False	3	879	0.0034	2	0.03	False	1.03	0.0	0.8	False	False	0/3	51/876	False	PASS
+2325604	3980604	low	arm 2	T	A	False	3	981	0.0031	2	0.01	False	1.01	0.0	0.88	False	False	0/3	4/978	False	PASS
+2325624	3980624	low	arm 2	C	A	False	3	977	0.0031	3	0.008	False	1.01	0.0	0.88	False	False	2/3	130/974	True	indel artefact
+2330031	3985031	low	arm 2	T	A	False	3	1025	0.0029	2	0.013	False	0.99	0.0	0.91	False	False	0/3	86/1022	False	PASS
+2330046	3985046	low	arm 2	C	A	False	3	1028	0.0029	2	0.013	False	0.99	0.0	0.91	False	False	0/3	31/1025	False	PASS
+2330271	3985271	low	arm 2	C	A	False	3	933	0.0032	3	0.013	False	0.99	0.0	0.82	False	False	3/3	53/930	True	indel artefact
+2355822	4010822	low	arm 2	T	A	False	3	953	0.0031	3	0.007	False	1.05	0.0	0.82	False	False	2/3	6/950	True	indel artefact
+2357159	4012159	low	arm 2	T	A	False	3	1003	0.003	2	0.011	False	1.05	0.0	0.86	False	False	0/3	75/1000	False	PASS
+2357169	4012169	low	arm 2	T	A	False	4	1002	0.004	3	0.011	False	1.05	0.0	0.86	False	False	0/4	74/998	False	PASS
+2357173	4012173	low	arm 2	T	A	False	3	1002	0.003	3	0.007	False	1.05	0.0	0.86	False	False	0/3	74/999	False	PASS
+2358273	4013273	low	arm 2	C	A	False	3	933	0.0032	3	0.008	False	1.05	0.0	0.83	False	False	0/3	8/930	False	PASS
+2358886	4013886	low	arm 2	T	A	False	3	958	0.0031	2	0.012	False	1.06	0.0	0.83	False	False	0/3	21/955	False	PASS
+2359988	4014988	low	arm 2	T	A	False	3	1047	0.0029	2	0.014	False	1.06	0.0	0.92	False	False	1/3	19/1044	False	PASS
+2361229	4016229	low	arm 2	T	A	False	3	1063	0.0028	3	0.007	False	1.08	0.0	0.94	False	False	1/3	22/1060	False	PASS
+2365886	4020886	low	arm 2	T	A	False	4	790	0.0051	4	0.009	True	1.11	0.0	0.71	False	False			False	recurrent low-level
+2366974	4021974	low	arm 2	T	A	False	3	1050	0.0029	2	0.012	False	1.1	0.0	0.96	False	False	0/3	79/1047	False	PASS
+2367592	4022592	low	arm 2	T	A	False	3	1001	0.003	2	0.011	False	1.1	0.0	0.91	False	False	0/3	9/998	False	PASS
+2367668	4022668	low	arm 2	G	A	False	4	990	0.004	4	0.007	True	1.1	0.0	0.9	False	False			False	recurrent low-level
+2369021	4024021	low	arm 2	T	A	False	3	1019	0.0029	3	0.006	False	1.11	0.0	0.94	False	False	0/3	6/1016	False	PASS
+2374079	4029079	low	arm 2	T	A	False	4	1034	0.0039	3	0.01	False	1.1	0.0	0.96	False	False	0/4	108/1030	False	PASS
+2374085	4029085	low	arm 2	C	A	False	3	1036	0.0029	3	0.006	False	1.1	0.0	0.96	False	False	0/3	56/1033	False	PASS
+2377093	4032093	low	arm 2	T	A	False	3	934	0.0032	3	0.007	False	1.11	0.0	0.88	False	False	0/3	35/931	False	PASS
+2377836	4032836	low	arm 2	T	A	False	8	931	0.0086	4	0.023	True	1.1	0.0	0.88	False	False			False	recurrent low-level
+2380186	4035186	low	arm 2	T	A	False	3	958	0.0031	3	0.007	False	1.13	0.0	0.88	False	False	0/3	10/955	False	PASS
+2382311	4037311	low	arm 2	T	A	False	3	1004	0.003	1	0.06	False	1.13	0.0	0.93	False	False	0/3	10/1001	False	PASS
+2383983	4038983	low	arm 2	T	A	False	3	1006	0.003	3	0.007	False	1.11	0.0	0.93	False	False	1/3	24/1003	False	PASS
+2384070	4039070	low	arm 2	C	A	False	3	1006	0.003	3	0.007	False	1.11	0.0	0.93	False	False	1/3	80/1003	False	PASS
+2385758	4040758	low	arm 2	T	A	False	3	848	0.0035	3	0.008	False	1.12	0.0	0.84	False	False	0/3	23/845	False	PASS
+2385765	4040765	low	arm 2	T	A	False	4	921	0.0043	4	0.018	True	1.12	0.0	0.84	False	False			False	recurrent low-level
+2385794	4040794	low	arm 2	T	A	False	4	922	0.0043	4	0.014	True	1.13	0.0	0.84	False	False			False	recurrent low-level
+2389824	4044824	low	arm 2	T	A	False	3	823	0.0036	3	0.02	False	1.13	0.0	0.75	False	False	0/3	44/820	False	PASS
+2390108	4045108	low	arm 2	T	A	False	3	986	0.003	3	0.006	False	1.12	0.0	0.91	False	False	0/3	69/983	False	PASS
+2391639	4046639	low	arm 2	C	A	False	4	956	0.0042	3	0.012	False	1.13	0.0	0.95	False	False	1/4	17/952	False	PASS
+2393305	4048305	low	arm 2	G	A	False	3	968	0.0031	3	0.007	False	1.13	0.0	0.9	False	False	2/3	59/965	True	indel artefact
+2396233	4051233	low	arm 2	T	A	False	3	974	0.0031	2	0.013	False	1.13	0.0	0.93	False	False	0/3	94/971	False	PASS
+2396242	4051242	low	arm 2	T	A	False	5	981	0.0051	4	0.01	True	1.13	0.0	0.93	False	False			False	recurrent low-level
+2397292	4052292	low	arm 2	T	A	False	5	1025	0.0049	4	0.02	True	1.13	0.0	1.03	False	False			False	recurrent low-level
+2397596	4052596	low	arm 2	T	A	False	3	1080	0.0028	3	0.006	False	1.13	0.0	1.03	False	False	2/3	17/1077	True	indel artefact
+2397606	4052606	low	arm 2	T	A	False	3	1076	0.0028	2	0.009	False	1.13	0.0	1.03	False	False	3/3	29/1073	True	indel artefact
+2397730	4052730	low	arm 2	C	A	False	3	1080	0.0028	2	0.011	False	1.13	0.0	1.03	False	False	0/3	98/1077	False	PASS
+2398156	4053156	low	arm 2	T	A	False	3	979	0.0031	2	0.012	False	1.12	0.0	0.94	False	False	0/3	19/976	False	PASS
+2402016	4057016	low	arm 2	T	A	False	3	815	0.0037	2	0.011	False	1.1	0.0	0.78	False	False	0/3	17/812	False	PASS
+2402100	4057100	low	arm 2	T	A	False	3	815	0.0037	3	0.008	False	1.1	0.0	0.78	False	False	1/3	24/812	False	PASS
+2411217	4066217	low	arm 2	T	A	False	27	880	0.0307	2	0.385	False	1.09	0.0	0.82	False	False	0/27	2/853	False	PASS
+2411898	4066898	low	arm 2	T	A	False	3	877	0.0034	2	0.014	False	1.1	0.0	0.82	False	False	0/3	32/874	False	PASS
+2412631	4067631	low	arm 2	T	A	False	3	982	0.0031	3	0.007	False	1.08	0.0	0.92	False	False	1/3	26/979	False	PASS
+2413695	4068695	low	arm 2	T	A	False	3	863	0.0035	3	0.008	False	1.07	0.0	0.81	False	False	1/3	14/860	False	PASS
+2418052	4073052	low	arm 2	T	A	False	3	1052	0.0029	3	0.007	False	1.07	0.0	0.99	False	False	0/3	12/1049	False	PASS
+2418291	4073291	low	arm 2	C	A	False	3	1052	0.0029	3	0.006	False	1.07	0.0	0.99	False	False	1/3	9/1049	False	PASS
+2418355	4073355	low	arm 2	T	A	False	3	1006	0.003	2	0.014	False	1.07	0.0	0.95	False	False	0/3	100/1003	False	PASS
+2424951	4079951	low	arm 2	T	A	False	3	1027	0.0029	2	0.014	False	1.08	0.0	0.96	False	False	1/3	8/1024	False	PASS
+2428911	4083911	low	arm 2	T	A	False	3	1008	0.003	3	0.006	False	1.08	0.0	0.9	False	False	1/3	97/1005	False	PASS
+2429538	4084538	low	arm 2	T	A	False	3	1006	0.003	3	0.01	False	1.09	0.0	0.9	False	False	0/3	156/1003	False	PASS
+2429549	4084549	low	arm 2	C	A	False	3	1007	0.003	3	0.006	False	1.09	0.0	0.9	False	False	0/3	5/1004	False	PASS
+2430000	4085000	low	arm 2	T	A	False	3	1032	0.0029	3	0.006	False	1.09	0.0	0.92	False	False	0/3	8/1029	False	PASS
+2434900	4089900	low	arm 2	T	A	False	3	739	0.0041	2	0.016	False	1.06	0.0	0.66	False	False	1/3	9/736	False	PASS
+2435628	4090628	low	arm 2	T	A	False	3	738	0.0041	3	0.01	False	1.08	0.0	0.66	False	False	2/3	26/735	True	indel artefact
+2438295	4093295	low	arm 2	C	A	False	3	976	0.0031	2	0.012	False	1.05	0.0	0.86	False	False	0/3	36/973	False	PASS
+2438966	4093966	low	arm 2	T	A	False	3	976	0.0031	2	0.01	False	1.04	0.0	0.86	False	False	0/3	4/973	False	PASS
+2439558	4094558	low	arm 2	T	A	False	3	987	0.003	3	0.007	False	1.05	0.0	0.87	False	False	1/3	7/984	False	PASS
+2439702	4094702	low	arm 2	C	A	False	3	963	0.0031	3	0.007	False	1.06	0.0	0.87	False	False	3/3	27/960	True	indel artefact
+2441059	4096059	low	arm 2	C	A	False	3	1025	0.0029	2	0.013	False	1.04	0.0	0.92	False	False	1/3	37/1022	False	PASS
+2453545	4108545	low	arm 2	T	A	False	4	943	0.0042	3	0.011	False	1.05	0.0	0.86	False	False	3/4	33/939	True	indel artefact
+2455160	4110160	low	arm 2	C	A	False	6	1082	0.0055	5	0.011	True	1.07	0.0	0.95	False	False			False	recurrent low-level
+2455161	4110161	low	arm 2	C	A	False	4	1085	0.0037	3	0.011	False	1.07	0.0	0.95	False	False	1/4	107/1081	False	PASS
+2455229	4110229	low	arm 2	T	A	False	5	1083	0.0046	4	0.01	True	1.07	0.0	0.95	False	False			False	recurrent low-level
+2458627	4113627	low	arm 2	C	A	False	3	1041	0.0029	2	0.013	False	1.04	0.0	0.9	False	False	0/3	104/1038	False	PASS
+2458807	4113807	low	arm 2	T	A	False	3	979	0.0031	3	0.006	False	1.05	0.0	0.9	False	False	1/3	41/976	False	PASS
+2458817	4113817	low	arm 2	C	A	False	8	1031	0.0078	4	0.026	True	1.05	0.0	0.9	False	False			False	recurrent low-level
+2462740	4117740	low	arm 2	T	A	False	3	1027	0.0029	2	0.01	False	1.02	0.0	0.89	False	False	0/3	30/1024	False	PASS
+2467417	4122417	low	arm 2	T	A	False	3	988	0.003	3	0.007	False	1.04	0.0	0.86	False	False	0/3	72/985	False	PASS
+2467419	4122419	low	arm 2	G	A	False	6	984	0.0061	4	0.02	True	1.04	0.0	0.86	False	False			False	recurrent low-level
+2468617	4123617	low	arm 2	C	A	False	3	1000	0.003	1	0.016	False	1.03	0.0	0.88	False	False	0/3	14/997	False	PASS
+2470145	4125145	low	arm 2	T	A	False	3	988	0.003	2	0.013	False	1.02	0.0	0.88	False	False	1/3	12/985	False	PASS
+2471814	4126814	low	arm 2	T	A	False	6	826	0.0073	3	0.023	False	1.04	0.0	0.82	False	False	2/6	39/820	False	PASS
+2471822	4126822	low	arm 2	T	A	False	5	904	0.0055	3	0.022	False	1.04	0.0	0.82	False	False	0/5	40/899	False	PASS
+2472856	4127856	low	arm 2	T	A	False	5	922	0.0054	4	0.012	True	1.04	0.0	0.83	False	False			False	recurrent low-level
+2473967	4128967	low	arm 2	T	A	False	3	925	0.0032	2	0.013	False	1.04	0.0	0.82	False	False	1/3	46/922	False	PASS
+2474864	4129864	low	arm 2	T	A	False	3	915	0.0033	3	0.007	False	1.04	0.0	0.82	False	False	1/3	16/912	False	PASS
+2478313	4133313	low	arm 2	G	A	False	3	943	0.0032	2	0.012	False	1.04	0.0	0.84	False	False	0/3	59/940	False	PASS
+2478503	4133503	low	arm 2	C	A	False	11	944	0.0117	2	0.278	False	1.03	0.0	0.84	False	False	0/11	48/933	False	PASS
+2479332	4134332	low	arm 2	G	A	False	3	947	0.0032	3	0.007	False	1.02	0.0	0.85	False	False	0/3	21/944	False	PASS
+2479399	4134399	low	arm 2	T	A	False	3	962	0.0031	3	0.007	False	1.02	0.0	0.85	False	False	1/3	23/959	False	PASS
+2479844	4134844	low	arm 2	T	A	False	3	978	0.0031	3	0.007	False	1.02	0.0	0.87	False	False	1/3	55/975	False	PASS
+2482133	4137133	low	arm 2	G	A	False	3	848	0.0035	3	0.008	False	1.0	0.0	0.75	False	False	0/3	46/845	False	PASS
+2493659	4148659	low	arm 2	C	A	False	3	958	0.0031	3	0.01	False	0.98	0.0	0.84	False	False	0/3	71/955	False	PASS
+2494582	4149582	low	arm 2	T	A	False	3	971	0.0031	2	0.011	False	0.99	0.0	0.86	False	False	0/3	36/968	False	PASS
+2500862	4155862	low	arm 2	T	A	False	3	944	0.0032	2	0.015	False	1.03	0.0	0.88	False	False	0/3	32/941	False	PASS
+2501305	4156305	low	arm 2	C	A	False	3	947	0.0032	3	0.007	False	1.03	0.0	0.85	False	False	0/3	24/944	False	PASS
+2510661	4165661	low	arm 2	T	A	False	4	963	0.0042	2	0.016	False	1.04	0.0	0.85	False	False	0/4	28/959	False	PASS
+2510663	4165663	low	arm 2	T	A	False	6	964	0.0062	4	0.014	True	1.04	0.0	0.85	False	False			False	recurrent low-level
+2512072	4167072	low	arm 2	G	A	False	3	985	0.003	1	0.015	False	1.05	0.0	0.88	False	False	0/3	32/982	False	PASS
+2512077	4167077	low	arm 2	T	A	False	3	988	0.003	3	0.007	False	1.05	0.0	0.88	False	False	1/3	58/985	False	PASS
+2512089	4167089	low	arm 2	C	A	False	3	989	0.003	3	0.018	False	1.05	0.0	0.88	False	False	0/3	24/986	False	PASS
+2514822	4169822	low	arm 2	C	A	False	3	776	0.0039	2	0.014	False	1.09	0.0	0.71	False	False	1/3	12/773	False	PASS
+2033385	3688385	border	arm 2	A	C	False	3	384	0.0078	3	0.014	False	0.47	0.0	0.33	False	True			False	low depth
+2039237	3694237	border	arm 2	T	C	False	4	425	0.0094	3	0.025	False	0.46	0.0	0.35	False	True			False	low depth
+2041246	3696246	border	arm 2	A	C	False	3	427	0.007	3	0.014	False	0.47	0.0	0.38	False	True			False	low depth
+2041996	3696996	border	arm 2	A	C	False	4	418	0.0096	3	0.026	False	0.45	0.0	0.38	False	True			False	low depth
+2050615	3705615	border	arm 2	A	C	False	6	496	0.0121	5	0.027	True	0.56	0.0	0.48	False	True			False	recurrent low-level
+2062867	3717867	border	arm 2	T	C	False	3	474	0.0063	3	0.037	False	0.55	0.0	0.44	False	True			False	low depth
+2108743	3763743	border	arm 2	A	C	False	5	542	0.0092	5	0.031	True	0.62	0.0	0.52	False	False			False	recurrent low-level
+2111276	3766276	border	arm 2	A	C	False	3	532	0.0056	3	0.011	False	0.58	0.0	0.47	False	True			False	low depth
+2112755	3767755	border	arm 2	A	C	False	4	556	0.0072	3	0.019	False	0.57	0.0	0.5	False	False	4/4	17/552	True	indel artefact
+2116430	3771430	border	arm 2	A	C	False	3	567	0.0053	2	0.018	False	0.56	0.0	0.48	False	True			False	low depth
+2116433	3771433	border	arm 2	A	C	False	4	555	0.0072	3	0.024	False	0.56	0.0	0.48	False	True			False	low depth
+2119691	3774691	border	arm 2	A	C	False	3	495	0.0061	3	0.015	False	0.53	0.0	0.43	False	True			False	low depth
+2120757	3775757	border	arm 2	A	C	False	12	522	0.023	1	0.231	False	0.52	0.0	0.44	False	True			False	low depth
+2128953	3783953	border	arm 2	T	C	False	13	469	0.0277	1	0.255	False	0.47	0.0	0.4	False	True			False	low depth
+2129293	3784293	border	arm 2	A	C	False	5	444	0.0113	3	0.039	False	0.48	0.0	0.4	False	True			False	low depth
+2135931	3790931	border	arm 2	T	C	False	3	478	0.0063	2	0.026	False	0.45	0.0	0.37	False	True			False	low depth
+2135937	3790937	border	arm 2	T	C	False	3	470	0.0064	3	0.018	False	0.45	0.0	0.37	False	True			False	low depth
+2157722	3812722	border	arm 2	A	C	False	3	544	0.0055	2	0.02	False	0.55	0.0	0.44	False	True			False	low depth
+2164299	3819299	border	arm 2	G	C	False	34	608	0.0559	2	0.574	False	0.61	0.0	0.51	False	False	0/34	11/574	False	PASS
+2167519	3822519	border	arm 2	A	C	False	5	610	0.0082	4	0.018	True	0.62	0.0	0.54	False	False			False	recurrent low-level
+2180755	3835755	border	arm 2	A	C	False	3	634	0.0047	3	0.011	False	0.56	0.0	0.51	False	False	1/3	9/631	False	PASS
+2186993	3841993	border	arm 2	A	C	False	3	471	0.0064	2	0.026	False	0.55	0.0	0.42	False	True			False	low depth
+2198514	3853514	border	arm 2	T	C	False	34	564	0.0603	2	0.484	False	0.55	0.0	0.48	False	True			False	low depth
+2203482	3858482	border	arm 2	A	C	False	3	565	0.0053	2	0.018	False	0.57	0.0	0.47	False	True			False	low depth
+2239153	3894153	low	arm 2	A	C	False	4	846	0.0047	3	0.017	False	0.96	0.0	0.85	False	False	2/4	32/842	True	indel artefact
+2245924	3900924	low	arm 2	T	C	False	3	772	0.0039	3	0.021	False	0.94	0.0	0.72	False	False	2/3	16/769	True	indel artefact
+2252716	3907716	low	arm 2	A	C	False	3	954	0.0031	2	0.014	False	1.0	0.0	0.86	False	False	0/3	40/951	False	PASS
+2254063	3909063	low	arm 2	A	C	False	5	970	0.0052	4	0.012	True	1.01	0.0	0.86	False	False			False	recurrent low-level
+2267169	3922169	low	arm 2	G	C	False	31	1011	0.0307	2	0.423	False	1.05	0.0	0.88	False	False	0/31	7/980	False	PASS
+2270871	3925871	low	arm 2	T	C	False	3	1010	0.003	3	0.015	False	1.04	0.0	0.89	False	False	0/3	23/1007	False	PASS
+2278284	3933284	low	arm 2	T	C	False	3	989	0.003	2	0.012	False	1.05	0.0	0.88	False	False	1/3	33/986	False	PASS
+2278290	3933290	low	arm 2	T	C	False	3	995	0.003	3	0.006	False	1.05	0.0	0.88	False	False	1/3	40/992	False	PASS
+2278326	3933326	low	arm 2	T	C	False	3	992	0.003	3	0.006	False	1.05	0.0	0.88	False	False	2/3	61/989	True	indel artefact
+2278329	3933329	low	arm 2	T	C	False	3	998	0.003	3	0.006	False	1.05	0.0	0.88	False	False	0/3	88/995	False	PASS
+2278332	3933332	low	arm 2	T	C	False	4	988	0.004	3	0.026	False	1.05	0.0	0.88	False	False	1/4	57/984	False	PASS
+2278335	3933335	low	arm 2	T	C	False	3	998	0.003	3	0.006	False	1.05	0.0	0.88	False	False	0/3	108/995	False	PASS
+2278338	3933338	low	arm 2	T	C	False	6	987	0.0061	4	0.011	True	1.05	0.0	0.88	False	False			False	recurrent low-level
+2278341	3933341	low	arm 2	T	C	False	4	999	0.004	3	0.01	False	1.05	0.0	0.88	False	False	0/4	107/995	False	PASS
+2278353	3933353	low	arm 2	T	C	False	3	1002	0.003	1	0.015	False	1.05	0.0	0.88	False	False	0/3	67/999	False	PASS
+2278359	3933359	low	arm 2	T	C	False	4	1002	0.004	3	0.01	False	1.05	0.0	0.88	False	False	0/4	61/998	False	PASS
+2293955	3948955	low	arm 2	A	C	False	6	991	0.0061	4	0.023	True	1.12	0.0	0.91	False	False			False	recurrent low-level
+2294735	3949735	low	arm 2	A	C	False	6	1044	0.0057	5	0.014	True	1.11	0.0	0.98	False	False			False	recurrent low-level
+2294768	3949768	low	arm 2	T	C	False	4	989	0.004	3	0.009	False	1.11	0.0	0.98	False	False	4/4	54/985	True	indel artefact
+2304314	3959314	low	arm 2	G	C	False	3	951	0.0032	3	0.013	False	1.09	0.0	0.88	False	False	1/3	20/948	False	PASS
+2308596	3963596	low	arm 2	T	C	False	4	908	0.0044	2	0.014	False	1.09	0.0	0.9	False	False	3/4	20/904	True	indel artefact
+2319779	3974779	low	arm 2	A	C	False	4	879	0.0046	1	0.047	False	1.04	0.0	0.8	False	False	0/4	26/875	False	PASS
+2325625	3980625	low	arm 2	A	C	False	10	890	0.0112	6	0.022	True	1.01	0.0	0.88	False	False			False	recurrent low-level
+2330047	3985047	low	arm 2	A	C	False	3	1022	0.0029	2	0.013	False	0.99	0.0	0.91	False	False	1/3	24/1019	False	PASS
+2357346	4012346	low	arm 2	A	C	False	3	983	0.0031	2	0.013	False	1.05	0.0	0.86	False	False	1/3	30/980	False	PASS
+2360298	4015298	low	arm 2	G	C	False	39	1075	0.0363	1	0.443	False	1.06	0.46	0.93	False	False	0/39	17/1036	False	PASS
+2365945	4020945	low	arm 2	A	C	False	3	734	0.0041	2	0.019	False	1.11	0.0	0.71	False	False	1/3	36/731	False	PASS
+2373545	4028545	low	arm 2	T	C	False	3	884	0.0034	2	0.013	False	1.11	0.0	0.83	False	False	3/3	5/881	True	indel artefact
+2376719	4031719	low	arm 2	A	C	False	3	934	0.0032	3	0.007	False	1.11	0.0	0.88	False	False	0/3	20/931	False	PASS
+2377892	4032892	low	arm 2	A	C	False	3	933	0.0032	2	0.014	False	1.1	0.0	0.88	False	False	1/3	16/930	False	PASS
+2390920	4045920	low	arm 2	T	C	False	3	1027	0.0029	3	0.007	False	1.13	0.0	1.0	False	False	1/3	42/1024	False	PASS
+2419249	4074249	low	arm 2	G	C	False	3	962	0.0031	2	0.014	False	1.07	0.0	0.91	False	False	1/3	10/959	False	PASS
+2425334	4080334	low	arm 2	T	C	False	4	1030	0.0039	4	0.011	True	1.08	0.0	0.96	False	False			False	recurrent low-level
+2425336	4080336	low	arm 2	T	C	False	6	937	0.0064	5	0.022	True	1.08	0.0	0.96	False	False			False	recurrent low-level
+2428092	4083092	low	arm 2	A	C	False	3	995	0.003	3	0.006	False	1.08	0.0	0.9	False	False	2/3	8/992	True	indel artefact
+2434651	4089651	low	arm 2	A	C	False	3	705	0.0043	2	0.014	False	1.06	0.0	0.66	False	False	2/3	11/702	True	indel artefact
+2437444	4092444	low	arm 2	T	C	False	4	1026	0.0039	4	0.011	True	1.06	0.0	0.92	False	False			False	recurrent low-level
+2438296	4093296	low	arm 2	T	C	False	3	974	0.0031	2	0.012	False	1.05	0.0	0.86	False	False	0/3	34/971	False	PASS
+2439727	4094727	low	arm 2	G	C	False	3	986	0.003	3	0.013	False	1.06	0.0	0.87	False	False	0/3	42/983	False	PASS
+2439729	4094729	low	arm 2	G	C	False	7	969	0.0072	3	0.025	False	1.06	0.0	0.87	False	False	5/7	20/962	True	indel artefact
+2440914	4095914	low	arm 2	T	C	False	5	1040	0.0048	4	0.009	True	1.04	0.0	0.92	False	False			False	recurrent low-level
+2440916	4095916	low	arm 2	T	C	False	8	964	0.0083	4	0.018	True	1.04	0.0	0.92	False	False			False	recurrent low-level
+2453335	4108335	low	arm 2	A	C	False	3	991	0.003	3	0.007	False	1.05	0.0	0.86	False	False	0/3	57/988	False	PASS
+2455162	4110162	low	arm 2	A	C	False	3	1015	0.003	3	0.01	False	1.07	0.0	0.95	False	False	0/3	38/1012	False	PASS
+2456524	4111524	low	arm 2	A	C	False	4	1010	0.004	2	0.017	False	1.06	0.0	0.89	False	False	4/4	14/1006	True	indel artefact
+2456543	4111543	low	arm 2	A	C	False	3	1005	0.003	2	0.014	False	1.06	0.0	0.89	False	False	3/3	11/1002	True	indel artefact
+2459331	4114331	low	arm 2	T	C	False	3	762	0.0039	3	0.009	False	1.05	0.0	0.67	False	False	2/3	15/759	True	indel artefact
+2462688	4117688	low	arm 2	A	C	False	4	810	0.0049	3	0.017	False	1.01	0.0	0.71	False	False	2/4	18/806	True	indel artefact
+2468618	4123618	low	arm 2	G	C	False	5	992	0.005	3	0.028	False	1.03	0.0	0.88	False	False	3/5	4/987	True	indel artefact
+2478310	4133310	low	arm 2	T	C	False	3	943	0.0032	2	0.012	False	1.04	0.0	0.84	False	False	0/3	96/940	False	PASS
+2480588	4135588	low	arm 2	T	C	False	3	862	0.0035	2	0.013	False	1.01	0.0	0.78	False	False	3/3	29/859	True	indel artefact
+2499134	4154134	low	arm 2	T	C	False	3	922	0.0033	3	0.008	False	1.01	0.0	0.83	False	False	0/3	9/919	False	PASS
+2502594	4157594	low	arm 2	A	C	False	3	1065	0.0028	3	0.007	False	1.04	0.0	0.94	False	False	0/3	27/1062	False	PASS
+2630851	4285851	high	arm 2	A	C	False	3	224	0.0134	3	0.083	False	0.98	0.0	0.22	False	True			False	low depth
+2048527	3703527	border	arm 2	A	G	False	3	502	0.006	3	0.013	False	0.52	0.0	0.45	False	True			False	low depth
+2050934	3705934	border	arm 2	A	G	False	3	462	0.0065	2	0.024	False	0.55	0.0	0.45	False	True			False	low depth
+2051381	3706381	border	arm 2	A	G	False	20	490	0.0408	2	0.474	False	0.56	0.85	0.45	True	True			False	extra copy
+2053243	3708243	border	arm 2	A	G	False	3	484	0.0062	3	0.032	False	0.56	0.0	0.46	False	True			False	low depth
+2058698	3713698	border	arm 2	A	G	False	5	429	0.0117	1	0.625	False	0.57	0.4	0.46	False	True			False	low depth
+2060058	3715058	border	arm 2	T	G	False	3	519	0.0058	3	0.011	False	0.56	0.0	0.49	False	True			False	low depth
+2060894	3715894	border	arm 2	T	G	False	6	496	0.0121	5	0.032	True	0.57	0.0	0.47	False	True			False	recurrent low-level
+2061227	3716227	border	arm 2	T	G	False	3	473	0.0063	3	0.012	False	0.58	0.0	0.46	False	True			False	low depth
+2074809	3729809	border	arm 2	A	G	False	3	411	0.0073	2	0.029	False	0.5	0.0	0.41	False	True			False	low depth
+2074812	3729812	border	arm 2	A	G	False	5	429	0.0117	4	0.069	True	0.5	0.0	0.41	False	True			False	recurrent low-level
+2106173	3761173	border	arm 2	T	G	False	4	548	0.0073	4	0.032	True	0.62	0.0	0.51	False	False			False	recurrent low-level
+2112339	3767339	border	arm 2	A	G	False	3	557	0.0054	3	0.03	False	0.57	0.0	0.51	False	False	3/3	38/554	True	indel artefact
+2117346	3772346	border	arm 2	A	G	False	3	566	0.0053	3	0.013	False	0.55	0.0	0.48	False	True			False	low depth
+2122180	3777180	border	arm 2	T	G	False	4	449	0.0089	1	0.089	False	0.48	0.0	0.39	False	True			False	low depth
+2129120	3784120	border	arm 2	T	G	False	3	468	0.0064	3	0.013	False	0.47	0.0	0.4	False	True			False	low depth
+2187314	3842314	border	arm 2	A	G	False	8	450	0.0178	4	0.043	True	0.55	0.0	0.42	False	True			False	recurrent low-level
+2205544	3860544	border	arm 2	A	G	False	4	498	0.008	4	0.022	True	0.61	0.0	0.44	False	True			False	recurrent low-level
+2215787	3870787	border	arm 2	A	G	False	4	663	0.006	4	0.017	True	0.68	0.0	0.55	False	False			False	recurrent low-level
+2217869	3872869	low	arm 2	T	G	False	6	405	0.0148	3	0.094	False	0.73	0.0	0.55	False	False	0/6	67/399	False	PASS
+2217872	3872872	low	arm 2	T	G	False	4	631	0.0063	3	0.019	False	0.73	0.0	0.55	False	False	0/4	292/627	False	PASS
+2220490	3875490	low	arm 2	C	G	False	5	771	0.0065	1	0.079	False	0.77	0.0	0.61	False	False	0/5	12/766	False	PASS
+2238409	3893409	low	arm 2	A	G	False	3	893	0.0034	3	0.008	False	0.96	0.0	0.81	False	False	0/3	20/890	False	PASS
+2238995	3893995	low	arm 2	A	G	False	3	966	0.0031	2	0.011	False	0.96	0.0	0.87	False	False	1/3	37/963	False	PASS
+2242436	3897436	low	arm 2	A	G	False	3	803	0.0037	3	0.009	False	0.97	0.0	0.72	False	False	1/3	61/800	False	PASS
+2251444	3906444	low	arm 2	A	G	False	3	901	0.0033	2	0.014	False	1.0	0.0	0.86	False	False	1/3	23/898	False	PASS
+2252389	3907389	low	arm 2	T	G	False	3	994	0.003	3	0.007	False	1.01	0.0	0.91	False	False	0/3	90/991	False	PASS
+2255638	3910638	low	arm 2	C	G	False	3	1059	0.0028	3	0.006	False	1.02	0.0	0.93	False	False	3/3	65/1056	True	indel artefact
+2262702	3917702	low	arm 2	A	G	False	4	982	0.0041	3	0.011	False	1.05	0.0	0.88	False	False	2/4	21/978	True	indel artefact
+2263496	3918496	low	arm 2	T	G	False	3	878	0.0034	2	0.014	False	1.04	0.0	0.78	False	False	2/3	11/875	True	indel artefact
+2270590	3925590	low	arm 2	A	G	False	5	1022	0.0049	4	0.013	True	1.04	0.0	0.89	False	False			False	recurrent low-level
+2272310	3927310	low	arm 2	T	G	False	3	943	0.0032	3	0.006	False	1.04	0.0	0.83	False	False	0/3	26/940	False	PASS
+2274901	3929901	low	arm 2	A	G	False	8	1057	0.0076	1	0.145	False	1.06	0.0	0.92	False	False	0/8	13/1049	False	PASS
+2276790	3931790	low	arm 2	T	G	False	3	1011	0.003	2	0.013	False	1.05	0.0	0.88	False	False	0/3	27/1008	False	PASS
+2280999	3935999	low	arm 2	A	G	False	3	689	0.0044	2	0.014	False	1.06	0.0	0.63	False	False	1/3	16/686	False	PASS
+2293657	3948657	low	arm 2	T	G	False	4	952	0.0042	3	0.009	False	1.12	0.0	0.91	False	False	3/4	22/948	True	indel artefact
+2293990	3948990	low	arm 2	T	G	False	3	897	0.0033	3	0.013	False	1.12	0.0	0.91	False	False	3/3	56/894	True	indel artefact
+2294036	3949036	low	arm 2	C	G	False	55	991	0.0555	2	0.488	False	1.12	0.0	0.91	False	False	0/55	9/936	False	PASS
+2294775	3949775	low	arm 2	T	G	False	3	1082	0.0028	2	0.008	False	1.11	0.0	0.98	False	False	0/3	18/1079	False	PASS
+2299470	3954470	low	arm 2	A	G	False	5	965	0.0052	3	0.014	False	1.09	0.0	0.92	False	False	1/5	37/960	False	PASS
+2361479	4016479	low	arm 2	T	G	False	3	1063	0.0028	3	0.007	False	1.08	0.0	0.94	False	False	0/3	11/1060	False	PASS
+2367665	4022665	low	arm 2	T	G	False	3	988	0.003	1	0.016	False	1.1	0.0	0.9	False	False	0/3	107/985	False	PASS
+2370200	4025200	low	arm 2	T	G	False	3	1027	0.0029	3	0.023	False	1.11	0.0	0.94	False	False	0/3	11/1024	False	PASS
+2376229	4031229	low	arm 2	A	G	False	3	885	0.0034	3	0.007	False	1.11	0.0	0.88	False	False	2/3	49/882	True	indel artefact
+2377135	4032135	low	arm 2	A	G	False	3	934	0.0032	2	0.012	False	1.11	0.0	0.88	False	False	1/3	28/931	False	PASS
+2377513	4032513	low	arm 2	C	G	False	7	924	0.0076	4	0.014	True	1.1	0.0	0.88	False	False			False	recurrent low-level
+2397799	4052799	low	arm 2	A	G	False	5	1011	0.0049	3	0.012	False	1.13	0.0	0.97	False	False	2/5	11/1006	False	PASS
+2399565	4054565	low	arm 2	C	G	False	3	910	0.0033	3	0.012	False	1.12	0.0	0.87	False	False	0/3	79/907	False	PASS
+2408010	4063010	low	arm 2	T	G	False	3	1074	0.0028	3	0.006	False	1.12	0.0	1.01	False	False	1/3	11/1071	False	PASS
+2409863	4064863	low	arm 2	T	G	False	3	900	0.0033	3	0.008	False	1.09	0.0	0.84	False	False	0/3	10/897	False	PASS
+2411434	4066434	low	arm 2	T	G	False	3	878	0.0034	3	0.014	False	1.09	0.0	0.82	False	False	0/3	6/875	False	PASS
+2418364	4073364	low	arm 2	T	G	False	3	1008	0.003	2	0.014	False	1.07	0.0	0.95	False	False	0/3	40/1005	False	PASS
+2428696	4083696	low	arm 2	A	G	False	3	1003	0.003	2	0.012	False	1.08	0.0	0.9	False	False	1/3	25/1000	False	PASS
+2439728	4094728	low	arm 2	C	G	False	7	984	0.0071	4	0.014	True	1.06	0.0	0.87	False	False			False	recurrent low-level
+2453336	4108336	low	arm 2	C	G	False	3	991	0.003	3	0.007	False	1.05	0.0	0.86	False	False	0/3	59/988	False	PASS
+2467418	4122418	low	arm 2	A	G	False	3	988	0.003	3	0.007	False	1.04	0.0	0.86	False	False	0/3	72/985	False	PASS
+2467421	4122421	low	arm 2	T	G	False	5	951	0.0053	4	0.013	True	1.04	0.0	0.86	False	False			False	recurrent low-level
+2472896	4127896	low	arm 2	T	G	False	3	897	0.0033	2	0.014	False	1.04	0.0	0.83	False	False	0/3	23/894	False	PASS
+2481078	4136078	low	arm 2	T	G	False	6	743	0.0081	2	0.031	False	1.01	0.0	0.73	False	False	3/6	66/737	True	indel artefact
+2488342	4143342	low	arm 2	A	G	False	3	808	0.0037	3	0.023	False	1.0	0.0	0.69	False	False	0/3	12/805	False	PASS
+2510644	4165644	low	arm 2	A	G	False	3	963	0.0031	3	0.007	False	1.04	0.0	0.85	False	False	0/3	55/960	False	PASS
+2510651	4165651	low	arm 2	T	G	False	4	962	0.0042	3	0.014	False	1.04	0.0	0.85	False	False	0/4	198/958	False	PASS
+2512073	4167073	low	arm 2	A	G	False	6	975	0.0062	3	0.015	False	1.05	0.17	0.88	False	False	4/6	18/969	True	indel artefact
+2038880	3693880	border	arm 2	A	T	False	4	433	0.0092	4	0.014	True	0.46	0.0	0.35	False	True			False	recurrent low-level
+2039234	3694234	border	arm 2	C	T	False	13	430	0.0302	5	0.073	True	0.46	0.0	0.35	False	True			False	recurrent low-level
+2039505	3694505	border	arm 2	C	T	False	7	429	0.0163	3	0.048	False	0.46	0.0	0.35	False	True			False	low depth
+2045877	3700877	border	arm 2	A	T	False	3	442	0.0068	3	0.013	False	0.41	0.0	0.34	False	True			False	low depth
+2053846	3708846	border	arm 2	A	T	False	3	480	0.0063	3	0.034	False	0.56	0.33	0.46	False	True			False	low depth
+2055201	3710201	border	arm 2	G	T	False	13	544	0.0239	1	0.342	False	0.58	0.62	0.52	True	False			False	extra copy
+2058650	3713650	border	arm 2	A	T	False	4	478	0.0084	3	0.025	False	0.57	0.0	0.46	False	True			False	low depth
+2060056	3715056	border	arm 2	G	T	False	3	524	0.0057	2	0.02	False	0.56	0.0	0.49	False	True			False	low depth
+2060893	3715893	border	arm 2	G	T	False	3	500	0.006	2	0.023	False	0.57	0.0	0.47	False	True			False	low depth
+2063426	3718426	border	arm 2	G	T	False	3	483	0.0062	2	0.022	False	0.54	0.0	0.44	False	True			False	low depth
+2063460	3718460	border	arm 2	A	T	False	13	475	0.0274	5	0.062	True	0.54	0.0	0.44	False	True			False	recurrent low-level
+2063752	3718752	border	arm 2	A	T	False	4	519	0.0077	3	0.021	False	0.54	0.0	0.47	False	True			False	low depth
+2063779	3718779	border	arm 2	A	T	False	3	518	0.0058	2	0.02	False	0.54	0.0	0.47	False	True			False	low depth
+2074148	3729148	border	arm 2	A	T	False	3	453	0.0066	3	0.016	False	0.51	0.0	0.41	False	True			False	low depth
+2074181	3729181	border	arm 2	C	T	False	5	452	0.0111	3	0.027	False	0.51	0.0	0.41	False	True			False	low depth
+2074224	3729224	border	arm 2	A	T	False	3	449	0.0067	3	0.017	False	0.51	0.0	0.41	False	True			False	low depth
+2074451	3729451	border	arm 2	A	T	False	9	445	0.0202	5	0.041	True	0.51	0.0	0.41	False	True			False	recurrent low-level
+2075122	3730122	border	arm 2	A	T	False	8	448	0.0179	5	0.042	True	0.49	0.0	0.41	False	True			False	recurrent low-level
+2075386	3730386	border	arm 2	A	T	False	4	447	0.0089	3	0.028	False	0.49	0.0	0.41	False	True			False	low depth
+2075434	3730434	border	arm 2	A	T	False	4	447	0.0089	3	0.028	False	0.49	0.0	0.41	False	True			False	low depth
+2076111	3731111	border	arm 2	A	T	False	6	452	0.0133	4	0.034	True	0.48	0.0	0.41	False	True			False	recurrent low-level
+2076706	3731706	border	arm 2	G	T	False	3	452	0.0066	3	0.018	False	0.48	0.0	0.41	False	True			False	low depth
+2101106	3756106	border	arm 2	A	T	False	3	614	0.0049	3	0.01	False	0.64	0.0	0.56	False	False	0/3	15/611	False	PASS
+2106172	3761172	border	arm 2	G	T	False	4	549	0.0073	4	0.032	True	0.62	0.0	0.51	False	False			False	recurrent low-level
+2106174	3761174	border	arm 2	G	T	False	3	536	0.0056	3	0.036	False	0.62	0.0	0.51	False	False	0/3	10/533	False	PASS
+2106946	3761946	border	arm 2	A	T	False	3	549	0.0055	3	0.01	False	0.62	0.0	0.51	False	False	0/3	34/546	False	PASS
+2108544	3763544	border	arm 2	A	T	False	3	575	0.0052	2	0.022	False	0.62	0.0	0.52	False	False	1/3	20/572	False	PASS
+2118569	3773569	border	arm 2	C	T	False	3	515	0.0058	3	0.018	False	0.55	0.0	0.43	False	True			False	low depth
+2118634	3773634	border	arm 2	A	T	False	3	515	0.0058	2	0.023	False	0.55	0.0	0.43	False	True			False	low depth
+2126933	3781933	border	arm 2	A	T	False	3	465	0.0065	3	0.05	False	0.44	0.0	0.38	False	True			False	low depth
+2129121	3784121	border	arm 2	G	T	False	3	468	0.0064	3	0.013	False	0.47	0.0	0.4	False	True			False	low depth
+2129486	3784486	border	arm 2	A	T	False	6	464	0.0129	4	0.04	True	0.48	0.0	0.4	False	True			False	recurrent low-level
+2135869	3790869	border	arm 2	A	T	False	3	475	0.0063	3	0.018	False	0.45	0.0	0.37	False	True			False	low depth
+2135875	3790875	border	arm 2	A	T	False	4	466	0.0086	3	0.022	False	0.45	0.0	0.37	False	True			False	low depth
+2135934	3790934	border	arm 2	C	T	False	9	479	0.0188	4	0.039	True	0.45	0.0	0.37	False	True			False	recurrent low-level
+2143806	3798806	border	arm 2	A	T	False	4	504	0.0079	3	0.021	False	0.47	0.0	0.38	False	True			False	low depth
+2144341	3799341	border	arm 2	C	T	False	5	472	0.0106	5	0.018	True	0.48	0.0	0.36	False	True			False	recurrent low-level
+2144359	3799359	border	arm 2	A	T	False	7	473	0.0148	3	0.034	False	0.48	0.0	0.36	False	True			False	low depth
+2154395	3809395	border	arm 2	G	T	False	4	543	0.0074	3	0.022	False	0.54	0.0	0.46	False	True			False	low depth
+2154428	3809428	border	arm 2	A	T	False	3	546	0.0055	3	0.012	False	0.53	0.0	0.46	False	True			False	low depth
+2158781	3813781	border	arm 2	A	T	False	4	612	0.0065	3	0.02	False	0.57	0.0	0.5	False	False	0/4	45/608	False	PASS
+2158804	3813804	border	arm 2	A	T	False	4	609	0.0066	3	0.019	False	0.57	0.0	0.5	False	False	1/4	22/605	False	PASS
+2159258	3814258	border	arm 2	A	T	False	3	598	0.005	2	0.036	False	0.58	0.0	0.5	False	False	2/3	7/595	True	indel artefact
+2183620	3838620	border	arm 2	A	T	False	4	539	0.0074	3	0.021	False	0.53	0.0	0.44	False	True			False	low depth
+2184042	3839042	border	arm 2	A	T	False	4	551	0.0073	2	0.029	False	0.55	0.0	0.45	False	True			False	low depth
+2184047	3839047	border	arm 2	A	T	False	4	498	0.008	3	0.021	False	0.55	0.0	0.45	False	True			False	low depth
+2187323	3842323	border	arm 2	A	T	False	4	491	0.0081	4	0.034	True	0.55	0.0	0.42	False	True			False	recurrent low-level
+2187372	3842372	border	arm 2	A	T	False	3	455	0.0066	3	0.015	False	0.55	0.0	0.42	False	True			False	low depth
+2195457	3850457	border	arm 2	A	T	False	3	541	0.0055	3	0.016	False	0.53	0.0	0.46	False	True			False	low depth
+2197265	3852265	border	arm 2	C	T	False	4	521	0.0077	3	0.025	False	0.53	0.0	0.44	False	True			False	low depth
+2197385	3852385	border	arm 2	A	T	False	3	523	0.0057	3	0.015	False	0.53	0.0	0.44	False	True			False	low depth
+2197706	3852706	border	arm 2	A	T	False	9	523	0.0172	5	0.062	True	0.53	0.0	0.44	False	True			False	recurrent low-level
+2198508	3853508	border	arm 2	C	T	False	10	534	0.0187	5	0.083	True	0.55	0.0	0.48	False	True			False	recurrent low-level
+2199453	3854453	border	arm 2	G	T	False	3	568	0.0053	2	0.027	False	0.56	0.0	0.48	False	True			False	low depth
+2200144	3855144	border	arm 2	A	T	False	3	539	0.0056	3	0.013	False	0.55	0.0	0.44	False	True			False	low depth
+2201940	3856940	border	arm 2	C	T	False	38	558	0.0681	2	0.523	False	0.53	0.0	0.45	False	True			False	low depth
+2204949	3859949	border	arm 2	A	T	False	33	542	0.0609	2	0.544	False	0.59	0.0	0.44	False	True			False	low depth
+2205543	3860543	border	arm 2	G	T	False	3	543	0.0055	3	0.014	False	0.61	0.0	0.44	False	True			False	low depth
+2205552	3860552	border	arm 2	A	T	False	3	544	0.0055	1	0.029	False	0.61	0.0	0.44	False	True			False	low depth
+2205554	3860554	border	arm 2	A	T	False	5	536	0.0093	2	0.03	False	0.61	0.0	0.44	False	True			False	low depth
+2213598	3868598	border	arm 2	A	T	False	3	645	0.0047	3	0.01	False	0.63	0.0	0.52	False	False	2/3	9/642	True	indel artefact
+2214788	3869788	border	arm 2	G	T	False	4	705	0.0057	4	0.009	True	0.65	0.0	0.56	False	False			False	recurrent low-level
+2217568	3872568	low	arm 2	A	T	False	3	528	0.0057	2	0.023	False	0.73	0.0	0.54	False	False	0/3	61/525	False	PASS
+2217866	3872866	low	arm 2	G	T	False	12	671	0.0179	5	0.028	True	0.73	0.0	0.55	False	False			False	recurrent low-level
+2217963	3872963	low	arm 2	A	T	False	3	668	0.0045	1	0.028	False	0.73	0.0	0.55	False	False	1/3	37/665	False	PASS
+2230267	3885267	low	arm 2	G	T	False	3	784	0.0038	1	0.02	False	0.93	0.0	0.69	False	False	0/3	28/781	False	PASS
+2232768	3887768	low	arm 2	C	T	False	3	888	0.0034	3	0.013	False	0.96	0.0	0.8	False	False	1/3	8/885	False	PASS
+2240011	3895011	low	arm 2	A	T	False	3	930	0.0032	3	0.008	False	0.96	0.0	0.84	False	False	0/3	104/927	False	PASS
+2240013	3895013	low	arm 2	A	T	False	3	898	0.0033	3	0.018	False	0.96	0.0	0.84	False	False	2/3	22/895	True	indel artefact
+2245923	3900923	low	arm 2	C	T	False	4	796	0.005	4	0.021	True	0.94	0.0	0.72	False	False			False	recurrent low-level
+2248089	3903089	low	arm 2	A	T	False	3	829	0.0036	3	0.02	False	0.96	0.0	0.76	False	False	1/3	33/826	False	PASS
+2248095	3903095	low	arm 2	A	T	False	3	816	0.0037	3	0.009	False	0.96	0.0	0.76	False	False	3/3	11/813	True	indel artefact
+2252379	3907379	low	arm 2	A	T	False	3	996	0.003	2	0.01	False	1.01	0.0	0.91	False	False	0/3	27/993	False	PASS
+2252390	3907390	low	arm 2	G	T	False	5	994	0.005	4	0.01	True	1.01	0.0	0.91	False	False			False	recurrent low-level
+2253030	3908030	low	arm 2	G	T	False	3	954	0.0031	3	0.006	False	1.0	0.0	0.86	False	False	0/3	22/951	False	PASS
+2253795	3908795	low	arm 2	G	T	False	3	972	0.0031	2	0.012	False	1.02	0.0	0.86	False	False	2/3	31/969	True	indel artefact
+2254853	3909853	low	arm 2	G	T	False	3	945	0.0032	2	0.013	False	1.01	0.0	0.84	False	False	3/3	86/942	True	indel artefact
+2255955	3910955	low	arm 2	G	T	False	3	1032	0.0029	3	0.018	False	1.02	0.0	0.9	False	False	0/3	36/1029	False	PASS
+2264978	3919978	low	arm 2	G	T	False	3	992	0.003	3	0.006	False	1.05	0.0	0.86	False	False	0/3	12/989	False	PASS
+2267413	3922413	low	arm 2	A	T	False	6	1054	0.0057	4	0.018	True	1.04	0.0	0.9	False	False			False	recurrent low-level
+2270394	3925394	low	arm 2	A	T	False	3	1018	0.0029	3	0.014	False	1.04	0.0	0.89	False	False	2/3	80/1015	True	indel artefact
+2270591	3925591	low	arm 2	G	T	False	4	1021	0.0039	4	0.007	True	1.04	0.0	0.89	False	False			False	recurrent low-level
+2270867	3925867	low	arm 2	A	T	False	3	1015	0.003	3	0.015	False	1.04	0.0	0.89	False	False	0/3	28/1012	False	PASS
+2270973	3925973	low	arm 2	A	T	False	4	1006	0.004	4	0.01	True	1.03	0.0	0.89	False	False			False	recurrent low-level
+2272311	3927311	low	arm 2	G	T	False	3	937	0.0032	3	0.006	False	1.04	0.0	0.83	False	False	0/3	20/934	False	PASS
+2272991	3927991	low	arm 2	C	T	False	15	979	0.0153	1	0.259	False	1.05	0.0	0.87	False	False	0/15	15/964	False	PASS
+2273107	3928107	low	arm 2	C	T	False	4	960	0.0042	3	0.011	False	1.06	0.0	0.87	False	False	0/4	37/956	False	PASS
+2273113	3928113	low	arm 2	A	T	False	3	980	0.0031	2	0.011	False	1.06	0.0	0.87	False	False	0/3	9/977	False	PASS
+2273657	3928657	low	arm 2	A	T	False	3	996	0.003	3	0.006	False	1.05	0.0	0.87	False	False	0/3	33/993	False	PASS
+2273762	3928762	low	arm 2	C	T	False	4	998	0.004	1	0.07	False	1.06	0.0	0.87	False	False	0/4	8/994	False	PASS
+2273948	3928948	low	arm 2	A	T	False	12	989	0.0121	6	0.029	True	1.05	0.0	0.87	False	False			False	recurrent low-level
+2274059	3929059	low	arm 2	A	T	False	4	994	0.004	3	0.011	False	1.05	0.0	0.87	False	False	1/4	126/990	False	PASS
+2274060	3929060	low	arm 2	A	T	False	7	998	0.007	4	0.021	True	1.05	0.0	0.87	False	False			False	recurrent low-level
+2277887	3932887	low	arm 2	A	T	False	3	1058	0.0028	3	0.009	False	1.05	0.0	0.92	False	False	0/3	71/1055	False	PASS
+2277936	3932936	low	arm 2	A	T	False	3	1042	0.0029	2	0.01	False	1.04	0.0	0.92	False	False	0/3	86/1039	False	PASS
+2278277	3933277	low	arm 2	C	T	False	4	1002	0.004	3	0.013	False	1.05	0.0	0.88	False	False	2/4	97/998	True	indel artefact
+2278283	3933283	low	arm 2	C	T	False	3	1003	0.003	3	0.006	False	1.05	0.0	0.88	False	False	1/3	71/1000	False	PASS
+2278295	3933295	low	arm 2	C	T	False	5	1000	0.005	3	0.011	False	1.05	0.0	0.88	False	False	3/5	72/995	True	indel artefact
+2278319	3933319	low	arm 2	C	T	False	3	997	0.003	3	0.007	False	1.05	0.0	0.88	False	False	2/3	94/994	True	indel artefact
+2278330	3933330	low	arm 2	C	T	False	5	997	0.005	3	0.026	False	1.05	0.0	0.88	False	False	1/5	78/992	False	PASS
+2278331	3933331	low	arm 2	C	T	False	5	998	0.005	4	0.013	True	1.05	0.0	0.88	False	False			False	recurrent low-level
+2278336	3933336	low	arm 2	C	T	False	6	991	0.0061	5	0.011	True	1.05	0.0	0.88	False	False			False	recurrent low-level
+2278337	3933337	low	arm 2	C	T	False	5	999	0.005	4	0.011	True	1.05	0.0	0.88	False	False			False	recurrent low-level
+2278342	3933342	low	arm 2	C	T	False	3	993	0.003	3	0.026	False	1.05	0.0	0.88	False	False	1/3	85/990	False	PASS
+2278343	3933343	low	arm 2	C	T	False	6	1003	0.006	4	0.012	True	1.05	0.0	0.88	False	False			False	recurrent low-level
+2278355	3933355	low	arm 2	C	T	False	4	1002	0.004	2	0.015	False	1.05	0.0	0.88	False	False	0/4	60/998	False	PASS
+2286440	3941440	low	arm 2	A	T	False	3	1030	0.0029	1	0.019	False	1.07	0.0	0.95	False	False	0/3	18/1027	False	PASS
+2293656	3948656	low	arm 2	G	T	False	4	989	0.004	3	0.009	False	1.12	0.0	0.91	False	False	1/4	86/985	False	PASS
+2293953	3948953	low	arm 2	C	T	False	7	988	0.0071	5	0.022	True	1.12	0.0	0.91	False	False			False	recurrent low-level
+2294454	3949454	low	arm 2	A	T	False	3	968	0.0031	3	0.007	False	1.12	0.0	0.91	False	False	0/3	18/965	False	PASS
+2294733	3949733	low	arm 2	C	T	False	3	1074	0.0028	3	0.007	False	1.11	0.0	0.98	False	False	1/3	42/1071	False	PASS
+2294767	3949767	low	arm 2	C	T	False	3	1077	0.0028	3	0.013	False	1.11	0.0	0.98	False	False	1/3	167/1074	False	PASS
+2294776	3949776	low	arm 2	G	T	False	3	1082	0.0028	3	0.007	False	1.11	0.0	0.98	False	False	0/3	18/1079	False	PASS
+2295339	3950339	low	arm 2	A	T	False	6	990	0.0061	5	0.013	True	1.11	0.0	0.98	False	False			False	recurrent low-level
+2298449	3953449	low	arm 2	A	T	False	3	904	0.0033	1	0.014	False	1.09	0.0	0.79	False	False	0/3	11/901	False	PASS
+2299425	3954425	low	arm 2	C	T	False	3	1001	0.003	2	0.016	False	1.09	0.0	0.92	False	False	0/3	74/998	False	PASS
+2299466	3954466	low	arm 2	A	T	False	4	1001	0.004	3	0.011	False	1.1	0.0	0.92	False	False	0/4	93/997	False	PASS
+2300436	3955436	low	arm 2	A	T	False	3	1001	0.003	2	0.013	False	1.09	0.0	0.92	False	False	1/3	20/998	False	PASS
+2304157	3959157	low	arm 2	A	T	False	3	921	0.0033	2	0.01	False	1.09	0.0	0.88	False	False	1/3	20/918	False	PASS
+2308207	3963207	low	arm 2	G	T	False	3	927	0.0032	3	0.013	False	1.09	0.0	0.9	False	False	0/3	6/924	False	PASS
+2308486	3963486	low	arm 2	A	T	False	3	926	0.0032	2	0.014	False	1.09	0.0	0.9	False	False	1/3	87/923	False	PASS
+2309762	3964762	low	arm 2	A	T	False	5	783	0.0064	4	0.016	True	1.08	0.0	0.79	False	False			False	recurrent low-level
+2320287	3975287	low	arm 2	A	T	False	4	878	0.0046	2	0.03	False	1.03	0.0	0.8	False	False	0/4	50/874	False	PASS
+2325624	3980624	low	arm 2	C	T	False	6	977	0.0061	6	0.012	True	1.01	0.0	0.88	False	False			False	recurrent low-level
+2330042	3985042	low	arm 2	A	T	False	3	1022	0.0029	3	0.007	False	0.99	0.0	0.91	False	False	1/3	33/1019	False	PASS
+2353616	4008616	low	arm 2	G	T	False	3	992	0.003	2	0.01	False	1.04	0.0	0.84	False	False	1/3	4/989	False	PASS
+2356408	4011408	low	arm 2	A	T	False	3	957	0.0031	3	0.012	False	1.05	0.0	0.83	False	False	0/3	24/954	False	PASS
+2356521	4011521	low	arm 2	A	T	False	3	977	0.0031	2	0.011	False	1.04	0.0	0.83	False	False	0/3	25/974	False	PASS
+2357161	4012161	low	arm 2	A	T	False	5	1003	0.005	2	0.017	False	1.05	0.0	0.86	False	False	1/5	73/998	False	PASS
+2357171	4012171	low	arm 2	A	T	False	3	1003	0.003	3	0.007	False	1.05	0.0	0.86	False	False	0/3	75/1000	False	PASS
+2357349	4012349	low	arm 2	A	T	False	3	1002	0.003	3	0.012	False	1.05	0.0	0.86	False	False	0/3	51/999	False	PASS
+2357715	4012715	low	arm 2	A	T	False	3	1001	0.003	2	0.011	False	1.05	0.0	0.86	False	False	1/3	40/998	False	PASS
+2357927	4012927	low	arm 2	A	T	False	3	976	0.0031	2	0.013	False	1.05	0.0	0.86	False	False	0/3	39/973	False	PASS
+2359997	4014997	low	arm 2	A	T	False	3	1072	0.0028	3	0.012	False	1.06	0.0	0.92	False	False	1/3	52/1069	False	PASS
+2361226	4016226	low	arm 2	A	T	False	3	1062	0.0028	2	0.011	False	1.07	0.0	0.94	False	False	0/3	22/1059	False	PASS
+2365783	4020783	low	arm 2	A	T	False	4	775	0.0052	3	0.017	False	1.11	0.0	0.71	False	False	3/4	6/771	True	indel artefact
+2366222	4021222	low	arm 2	A	T	False	3	1049	0.0029	2	0.012	False	1.11	0.0	0.96	False	False	1/3	50/1046	False	PASS
+2366975	4021975	low	arm 2	A	T	False	5	1004	0.005	4	0.012	True	1.1	0.0	0.96	False	False			False	recurrent low-level
+2366981	4021981	low	arm 2	A	T	False	5	1047	0.0048	3	0.013	False	1.1	0.0	0.96	False	False	0/5	48/1042	False	PASS
+2366985	4021985	low	arm 2	A	T	False	6	1026	0.0058	4	0.011	True	1.1	0.0	0.96	False	False			False	recurrent low-level
+2369392	4024392	low	arm 2	G	T	False	3	1029	0.0029	2	0.011	False	1.1	0.0	0.94	False	False	0/3	10/1026	False	PASS
+2370131	4025131	low	arm 2	A	T	False	4	1047	0.0038	3	0.011	False	1.1	0.0	0.95	False	False	0/4	17/1043	False	PASS
+2374080	4029080	low	arm 2	A	T	False	3	1011	0.003	2	0.013	False	1.1	0.0	0.96	False	False	0/3	34/1008	False	PASS
+2374621	4029621	low	arm 2	A	T	False	3	995	0.003	3	0.006	False	1.11	0.0	0.93	False	False	1/3	10/992	False	PASS
+2376373	4031373	low	arm 2	A	T	False	3	933	0.0032	3	0.006	False	1.11	0.0	0.88	False	False	0/3	13/930	False	PASS
+2377837	4032837	low	arm 2	A	T	False	3	882	0.0034	2	0.013	False	1.1	0.0	0.88	False	False	0/3	36/879	False	PASS
+2380196	4035196	low	arm 2	G	T	False	3	958	0.0031	3	0.007	False	1.13	0.0	0.88	False	False	0/3	10/955	False	PASS
+2381536	4036536	low	arm 2	A	T	False	3	975	0.0031	2	0.011	False	1.12	0.0	0.89	False	False	0/3	61/972	False	PASS
+2385795	4040795	low	arm 2	A	T	False	5	870	0.0057	4	0.014	True	1.13	0.0	0.84	False	False			False	recurrent low-level
+2390919	4045919	low	arm 2	C	T	False	3	1076	0.0028	3	0.006	False	1.13	0.0	1.0	False	False	3/3	89/1073	True	indel artefact
+2396234	4051234	low	arm 2	A	T	False	8	909	0.0088	4	0.021	True	1.13	0.0	0.93	False	False			False	recurrent low-level
+2396241	4051241	low	arm 2	A	T	False	3	982	0.0031	3	0.007	False	1.13	0.0	0.93	False	False	1/3	73/979	False	PASS
+2397047	4052047	low	arm 2	A	T	False	4	1065	0.0038	3	0.011	False	1.14	0.0	1.01	False	False	0/4	12/1061	False	PASS
+2397605	4052605	low	arm 2	A	T	False	3	1080	0.0028	2	0.009	False	1.13	0.0	1.03	False	False	2/3	29/1077	True	indel artefact
+2397798	4052798	low	arm 2	G	T	False	3	1019	0.0029	2	0.012	False	1.13	0.0	0.97	False	False	0/3	56/1016	False	PASS
+2398274	4053274	low	arm 2	A	T	False	3	987	0.003	2	0.012	False	1.12	0.0	0.94	False	False	0/3	16/984	False	PASS
+2411435	4066435	low	arm 2	G	T	False	3	880	0.0034	2	0.016	False	1.09	0.0	0.82	False	False	3/3	5/877	True	indel artefact
+2412377	4067377	low	arm 2	G	T	False	3	990	0.003	2	0.014	False	1.09	0.0	0.92	False	False	0/3	10/987	False	PASS
+2412634	4067634	low	arm 2	C	T	False	5	970	0.0052	5	0.008	True	1.08	0.0	0.92	False	False			False	recurrent low-level
+2418356	4073356	low	arm 2	A	T	False	3	953	0.0031	3	0.007	False	1.07	0.0	0.95	False	False	0/3	47/950	False	PASS
+2418362	4073362	low	arm 2	A	T	False	3	1008	0.003	3	0.011	False	1.07	0.0	0.95	False	False	0/3	15/1005	False	PASS
+2418365	4073365	low	arm 2	G	T	False	4	1008	0.004	3	0.014	False	1.07	0.0	0.95	False	False	1/4	39/1004	False	PASS
+2418459	4073459	low	arm 2	G	T	False	4	1007	0.004	2	0.015	False	1.07	0.0	0.95	False	False	0/4	55/1003	False	PASS
+2418605	4073605	low	arm 2	A	T	False	4	966	0.0041	3	0.014	False	1.06	0.0	0.95	False	False	1/4	25/962	False	PASS
+2419474	4074474	low	arm 2	G	T	False	3	953	0.0031	2	0.01	False	1.07	0.0	0.91	False	False	1/3	8/950	False	PASS
+2419649	4074649	low	arm 2	G	T	False	3	915	0.0033	3	0.007	False	1.08	0.0	0.87	False	False	0/3	27/912	False	PASS
+2425335	4080335	low	arm 2	C	T	False	8	1030	0.0078	4	0.019	True	1.08	0.0	0.96	False	False			False	recurrent low-level
+2429537	4084537	low	arm 2	A	T	False	3	1006	0.003	3	0.01	False	1.09	0.0	0.9	False	False	0/3	157/1003	False	PASS
+2429540	4084540	low	arm 2	A	T	False	4	925	0.0043	4	0.011	True	1.09	0.0	0.9	False	False			False	recurrent low-level
+2434810	4089810	low	arm 2	A	T	False	3	735	0.0041	3	0.014	False	1.06	0.0	0.66	False	False	0/3	44/732	False	PASS
+2434812	4089812	low	arm 2	A	T	False	4	710	0.0056	3	0.017	False	1.06	0.0	0.66	False	False	4/4	15/706	True	indel artefact
+2435313	4090313	low	arm 2	A	T	False	3	737	0.0041	3	0.009	False	1.07	0.0	0.66	False	False	0/3	27/734	False	PASS
+2435616	4090616	low	arm 2	A	T	False	3	738	0.0041	3	0.01	False	1.08	0.0	0.66	False	False	2/3	22/735	True	indel artefact
+2436892	4091892	low	arm 2	G	T	False	3	1033	0.0029	3	0.007	False	1.06	0.0	0.92	False	False	1/3	16/1030	False	PASS
+2437020	4092020	low	arm 2	A	T	False	3	1035	0.0029	3	0.013	False	1.07	0.0	0.92	False	False	0/3	22/1032	False	PASS
+2437433	4092433	low	arm 2	A	T	False	6	930	0.0065	3	0.032	False	1.06	0.0	0.92	False	False	2/6	57/924	False	PASS
+2437443	4092443	low	arm 2	C	T	False	3	1033	0.0029	3	0.013	False	1.06	0.0	0.92	False	False	2/3	12/1030	True	indel artefact
+2438299	4093299	low	arm 2	C	T	False	3	949	0.0032	3	0.007	False	1.05	0.0	0.86	False	False	0/3	9/946	False	PASS
+2440915	4095915	low	arm 2	C	T	False	9	1039	0.0087	5	0.018	True	1.04	0.0	0.92	False	False			False	recurrent low-level
+2452273	4107273	low	arm 2	C	T	False	6	915	0.0066	1	0.046	False	1.06	0.0	0.8	False	False	0/6	14/909	False	PASS
+2456782	4111782	low	arm 2	A	T	False	3	991	0.003	2	0.01	False	1.05	0.0	0.89	False	False	0/3	44/988	False	PASS
+2457229	4112229	low	arm 2	A	T	False	3	1023	0.0029	2	0.014	False	1.05	0.0	0.89	False	False	1/3	45/1020	False	PASS
+2457342	4112342	low	arm 2	A	T	False	3	1024	0.0029	1	0.015	False	1.05	0.0	0.89	False	False	0/3	14/1021	False	PASS
+2458516	4113516	low	arm 2	A	T	False	3	1041	0.0029	3	0.011	False	1.05	0.0	0.9	False	False	0/3	27/1038	False	PASS
+2458805	4113805	low	arm 2	A	T	False	4	1039	0.0038	3	0.014	False	1.05	0.0	0.9	False	False	0/4	112/1035	False	PASS
+2459330	4114330	low	arm 2	C	T	False	3	773	0.0039	3	0.009	False	1.05	0.0	0.67	False	False	1/3	25/770	False	PASS
+2467418	4122418	low	arm 2	A	T	False	6	988	0.0061	4	0.02	True	1.04	0.0	0.86	False	False			False	recurrent low-level
+2467420	4122420	low	arm 2	G	T	False	3	987	0.003	3	0.007	False	1.04	0.0	0.86	False	False	0/3	71/984	False	PASS
+2470144	4125144	low	arm 2	A	T	False	4	1003	0.004	3	0.013	False	1.02	0.0	0.88	False	False	1/4	56/999	False	PASS
+2471169	4126169	low	arm 2	A	T	False	3	938	0.0032	2	0.013	False	1.03	0.0	0.84	False	False	3/3	131/935	True	indel artefact
+2471812	4126812	low	arm 2	A	T	False	6	908	0.0066	4	0.014	True	1.04	0.0	0.82	False	False			False	recurrent low-level
+2471823	4126823	low	arm 2	A	T	False	3	875	0.0034	3	0.014	False	1.04	0.0	0.82	False	False	0/3	11/872	False	PASS
+2472855	4127855	low	arm 2	A	T	False	4	922	0.0043	3	0.012	False	1.04	0.0	0.83	False	False	0/4	27/918	False	PASS
+2472857	4127857	low	arm 2	A	T	False	3	907	0.0033	3	0.007	False	1.04	0.0	0.83	False	False	1/3	15/904	False	PASS
+2473651	4128651	low	arm 2	A	T	False	5	857	0.0058	4	0.014	True	1.04	0.0	0.82	False	False			False	recurrent low-level
+2473926	4128926	low	arm 2	C	T	False	3	912	0.0033	2	0.013	False	1.03	0.0	0.82	False	False	0/3	34/909	False	PASS
+2473939	4128939	low	arm 2	A	T	False	3	925	0.0032	2	0.013	False	1.03	0.0	0.82	False	False	0/3	10/922	False	PASS
+2474426	4129426	low	arm 2	A	T	False	5	924	0.0054	4	0.013	True	1.03	0.0	0.82	False	False			False	recurrent low-level
+2477436	4132436	low	arm 2	G	T	False	3	830	0.0036	2	0.014	False	1.04	0.0	0.74	False	False	0/3	12/827	False	PASS
+2477684	4132684	low	arm 2	A	T	False	4	950	0.0042	3	0.013	False	1.03	0.0	0.85	False	False	0/4	30/946	False	PASS
+2478468	4133468	low	arm 2	A	T	False	3	944	0.0032	3	0.006	False	1.03	0.0	0.84	False	False	1/3	55/941	False	PASS
+2478511	4133511	low	arm 2	A	T	False	3	930	0.0032	3	0.007	False	1.03	0.0	0.84	False	False	2/3	38/927	True	indel artefact
+2480055	4135055	low	arm 2	A	T	False	3	978	0.0031	2	0.011	False	1.02	0.0	0.87	False	False	1/3	86/975	False	PASS
+2481077	4136077	low	arm 2	G	T	False	4	814	0.0049	1	0.028	False	1.01	0.0	0.73	False	False	0/4	139/810	False	PASS
+2491005	4146005	low	arm 2	C	T	False	3	956	0.0031	2	0.015	False	1.0	0.0	0.84	False	False	0/3	18/953	False	PASS
+2493053	4148053	low	arm 2	A	T	False	3	960	0.0031	2	0.011	False	0.99	0.0	0.84	False	False	1/3	15/957	False	PASS
+2493670	4148670	low	arm 2	A	T	False	3	960	0.0031	3	0.01	False	0.98	0.0	0.84	False	False	1/3	31/957	False	PASS
+2498812	4153812	low	arm 2	A	T	False	4	918	0.0044	2	0.016	False	1.01	0.0	0.82	False	False	0/4	60/914	False	PASS
+2502368	4157368	low	arm 2	A	T	False	3	1029	0.0029	3	0.007	False	1.04	0.0	0.91	False	False	1/3	21/1026	False	PASS
+2510650	4165650	low	arm 2	A	T	False	3	963	0.0031	3	0.007	False	1.04	0.0	0.85	False	False	0/3	199/960	False	PASS
+2510652	4165652	low	arm 2	G	T	False	4	962	0.0042	4	0.007	True	1.04	0.0	0.85	False	False			False	recurrent low-level
+2510662	4165662	low	arm 2	A	T	False	8	961	0.0083	4	0.021	True	1.04	0.0	0.85	False	False			False	recurrent low-level
+2510664	4165664	low	arm 2	A	T	False	4	947	0.0042	3	0.015	False	1.04	0.0	0.85	False	False	1/4	11/943	False	PASS
+2513863	4168863	low	arm 2	A	T	False	3	1066	0.0028	2	0.013	False	1.09	0.0	0.96	False	False	0/3	13/1063	False	PASS

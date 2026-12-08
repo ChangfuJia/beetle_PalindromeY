@@ -1,0 +1,10 @@
+set	junction_a	junction_b	direction	zone	same_chunk	start_new	end_new	start_complete	end_complete	junction_gap_bp	switch_reads	kept_reads	kept_by_pool	low_conf_reads	clipped_or_split_reads	non_switching_reads_through	switch_fraction	status	reciprocal_kept
+GA	SM0881	SM0882	0->1	high	True	2620887	2630564	4275887	4285564	9677	6	5	GA:5	1	0	33	0.1316	recurrent (>= 3 kept reads)	False
+GA	SM0782	SM0783	0->1	low	True	2469616	2470177	4124616	4125177	561	3	2	GA:2	1	0	112	0.0175	singleton (1-2 kept reads)	False
+GA	SM0784	SM0785	1->0	low	True	2470284	2471004	4125284	4126004	720	2	2	GA:2	0	0	108	0.0182	singleton (1-2 kept reads)	False
+GA	SM0002	SM0003	0->1	border	True	2029660	2029854	3684660	3684854	194	3	0		3	3	48	0.0	no kept read	False
+GA	SM0010	SM0011	0->1	border	True	2036257	2038665	3691257	3693665	2408	1	0		1	1	50	0.0	no kept read	False
+GA	SM0047	SM0048	1->0	border	True	2050212	2050725	3705212	3705725	513	7	0		1	7	64	0.0	no kept read	False
+GA	SM0372	SM0373	0->1	border	True	2199532	2201008	3854532	3856008	1476	1	0		1	1	101	0.0	no kept read	False
+GA	SM0413	SM0414	1->0	low	True	2218086	2218116	3873086	3873116	30	8	0		8	1	79	0.0	no kept read	False
+GA	SM0413	SM0415	1->0	low	True	2218086	2219890	3873086	3874890	1804	1	0		1	0	0		no kept read	False

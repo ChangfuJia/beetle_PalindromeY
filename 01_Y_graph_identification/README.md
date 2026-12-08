@@ -14,3 +14,12 @@ Y-linkage levels, subgraph extraction, and the male- vs female-specific 31-mer c
 | 7 | `07_sex_specific_kmers.ipynb` | Y-mers vs female-specific 31-mers |
 
 Helper / original files (`lib/`): `annotate_y_graph_simple.sh`, `extract_gfa_subset.pl`, `extract_selected_subgraph.pl`, `hifiasm_0.25.0_Trio.cpp`, `make_bandage_color_rutg_csv.sh`, `merge_y_gfa_results.sh`
+
+## Outputs (executed notebooks)
+Notebooks were executed with their outputs embedded (open them on GitHub to see printed summaries and figures inline): [`05_unitig_Y_support_and_depth.ipynb`](05_unitig_Y_support_and_depth.ipynb), [`07_sex_specific_kmers.ipynb`](07_sex_specific_kmers.ipynb).
+
+### Figures
+
+**sex_specific_kmers_freq_FC**
+
+![sex_specific_kmers_freq_FC](figures/sex_specific_kmers_freq_FC.png)

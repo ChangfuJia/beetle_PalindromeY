@@ -13,3 +13,12 @@ Read-to-graph alignment (GraphAligner), telomeres (tidk), re-assembly of the Y r
 | 7 | `07_telomere_summary.ipynb` | Telomeric arrays at the Y-graph ends (Supplementary Fig. 3c) |
 
 Helper / original files (`lib/`): `autosome_curation_pipeline.sh`, `build_fc_reference.sh`, `pools_homcov_full.tsv`, `pools_homcov_half.tsv`, `reassemble_homcov.sh`, `rescue_from_uncovered_iterative.sh`, `run_pool_Yreads_hifiasm.sh`, `trim_rescued_overlaps.sh`, `y_contig_cov.py`
+
+## Outputs (executed notebooks)
+Notebooks were executed with their outputs embedded (open them on GitHub to see printed summaries and figures inline): [`06_graphaligner_read_paths.ipynb`](06_graphaligner_read_paths.ipynb), [`07_telomere_summary.ipynb`](07_telomere_summary.ipynb).
+
+### Tables
+
+- [`graphalign_summary.tsv`](tables/graphalign_summary.tsv)
+- [`telomere_arrays_w1k.tsv`](tables/telomere_arrays_w1k.tsv)
+- [`telomere_terminal_summary.tsv`](tables/telomere_terminal_summary.tsv)

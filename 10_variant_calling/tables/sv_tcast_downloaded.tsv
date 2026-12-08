@@ -1,0 +1,652 @@
+id	pool	type	pos0	svlen	af	region	evidence	score	n_units	TCAST
+FA|INS|1715030|74|0.0345|spacer	FA	INS	1715030	74	0.0345	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+FA|DEL|1715034|205|0.0299|spacer	FA	DEL	1715034	205	0.0299	spacer	DEL_annotation_overlap	0.0000		no
+FA|DEL|1719603|84|0.0345|spacer	FA	DEL	1719603	84	0.0345	spacer	DEL_annotation_overlap	0.0000		no
+FA|INS|1720794|99|0.0588|spacer	FA	INS	1720794	99	0.0588	spacer	INS_align_to_downloaded_TCAST	0.5000	2	yes
+FA|INS|1721254|365|0.0588|spacer	FA	INS	1721254	365	0.0588	spacer	INS_align_to_downloaded_TCAST	0.2857	7	no
+FA|DEL|2022109|362|0.0208|spacer	FA	DEL	2022109	362	0.0208	spacer	DEL_annotation_overlap	1.0000		yes
+FA|DEL|2031273|209|0.0282|spacer	FA	DEL	2031273	209	0.0282	spacer	DEL_annotation_overlap	0.0000		no
+FA|INS|2032823|669|0.0526|spacer	FA	INS	2032823	669	0.0526	spacer	INS_align_to_downloaded_TCAST	0.0000	13	no
+FA|DEL|2036345|254|0.0377|spacer	FA	DEL	2036345	254	0.0377	spacer	DEL_annotation_overlap	0.0000		no
+FA|DEL|2039943|98|0.0357|spacer	FA	DEL	2039943	98	0.0357	spacer	DEL_annotation_overlap	1.0000		yes
+FA|DEL|2041168|312|0.0364|spacer	FA	DEL	2041168	312	0.0364	spacer	DEL_annotation_overlap	1.0000		yes
+FA|DEL|2042034|329|0.0364|spacer	FA	DEL	2042034	329	0.0364	spacer	DEL_annotation_overlap	1.0000		yes
+FA|INS|2429010|2195|0.0400|spacer	FA	INS	2429010	2195	0.0400	spacer	INS_align_to_downloaded_TCAST	1.0000	44	yes
+FA|INS|3582820|144|0.0759|spacer	FA	INS	3582820	144	0.0759	spacer	INS_align_to_downloaded_TCAST	0.6667	3	yes
+FA|INS|3585291|185|0.1446|spacer	FA	INS	3585291	185	0.1446	spacer	INS_align_to_downloaded_TCAST	1.0000	4	yes
+FA|INS|3586222|377|0.0290|spacer	FA	INS	3586222	377	0.0290	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+FA|DEL|5285617|16423|0.6000|arm	FA	DEL	5285617	16423	0.6000	arm	DEL_annotation_overlap	0.0000		no
+FA|DEL|5308059|20870|0.0071|arm	FA	DEL	5308059	20870	0.0071	arm	DEL_annotation_overlap	0.0000		no
+FA|DEL|5310064|6051|0.0076|arm	FA	DEL	5310064	6051	0.0076	arm	DEL_annotation_overlap	0.0000		no
+FA|DEL|5311090|6050|0.0342|arm	FA	DEL	5311090	6050	0.0342	arm	DEL_annotation_overlap	0.0000		no
+FA|DEL|5313937|124|0.2806|arm	FA	DEL	5313937	124	0.2806	arm	DEL_annotation_overlap	0.0000		no
+FA|INS|5319914|353|0.0071|arm	FA	INS	5319914	353	0.0071	arm	INS_align_to_downloaded_TCAST	0.0000	7	no
+FA|INS|5322593|99|0.0153|arm	FA	INS	5322593	99	0.0153	arm	INS_align_to_downloaded_TCAST	0.0000	2	no
+FA|INS|5323018|528|0.0155|arm	FA	INS	5323018	528	0.0155	arm	INS_align_to_downloaded_TCAST	0.0000	11	no
+FA|DEL|5329036|3976|0.0303|arm	FA	DEL	5329036	3976	0.0303	arm	DEL_annotation_overlap	0.0000		no
+FA|DEL|5329477|2417|0.1717|arm	FA	DEL	5329477	2417	0.1717	arm	DEL_annotation_overlap	0.0000		no
+FB|DEL|390876|3983764|0.0625|arm	FB	DEL	390876	3983764	0.0625	arm	DEL_annotation_overlap	0.3599		no
+FB|INS|1101448|557|0.5000|arm	FB	INS	1101448	557	0.5000	arm	INS_align_to_downloaded_TCAST	0.0000	11	no
+FB|INS|1260054|922|0.9941|arm	FB	INS	1260054	922	0.9941	arm	INS_align_to_downloaded_TCAST	0.0000	18	no
+FB|DEL|1714224|330|0.0727|spacer	FB	DEL	1714224	330	0.0727	spacer	DEL_annotation_overlap	1.0000		yes
+FB|INS|1715030|81|0.0577|spacer	FB	INS	1715030	81	0.0577	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+FB|DEL|1715534|266|0.0357|spacer	FB	DEL	1715534	266	0.0357	spacer	DEL_annotation_overlap	0.0000		no
+FB|INS|1720794|113|0.0392|spacer	FB	INS	1720794	113	0.0392	spacer	INS_align_to_downloaded_TCAST	0.5000	2	yes
+FB|INS|1721254|345|0.0556|spacer	FB	INS	1721254	345	0.0556	spacer	INS_align_to_downloaded_TCAST	0.2857	7	no
+FB|DEL|1767332|702206|0.0330|spacer	FB	DEL	1767332	702206	0.0330	spacer	DEL_annotation_overlap	0.6581		yes
+FB|INS|2225782|1097|0.0685|spacer	FB	INS	2225782	1097	0.0685	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+FB|INS|2225973|1099|0.5067|spacer	FB	INS	2225973	1099	0.5067	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+FB|INS|2226403|1099|0.0875|spacer	FB	INS	2226403	1099	0.0875	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+FB|DEL|2226433|1098|0.0349|spacer	FB	DEL	2226433	1098	0.0349	spacer	DEL_annotation_overlap	1.0000		yes
+FB|INS|2226688|1100|0.0241|spacer	FB	INS	2226688	1100	0.0241	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+FB|INS|2628750|217|0.0385|spacer	FB	INS	2628750	217	0.0385	spacer	INS_align_to_downloaded_TCAST	0.0000	4	no
+FB|DEL|2629837|467|0.0351|spacer	FB	DEL	2629837	467	0.0351	spacer	DEL_annotation_overlap	0.0000		no
+FB|DEL|2630599|56|0.0351|spacer	FB	DEL	2630599	56	0.0351	spacer	DEL_annotation_overlap	0.0000		no
+FB|DEL|2630916|388|0.0357|spacer	FB	DEL	2630916	388	0.0357	spacer	DEL_annotation_overlap	1.0000		yes
+FB|INS|2632575|115|0.0385|spacer	FB	INS	2632575	115	0.0385	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+FB|INS|2633169|55|0.0385|spacer	FB	INS	2633169	55	0.0385	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+FB|DEL|2818789|376|0.0211|spacer	FB	DEL	2818789	376	0.0211	spacer	DEL_annotation_overlap	1.0000		yes
+FB|DEL|2823542|376|0.0204|spacer	FB	DEL	2823542	376	0.0204	spacer	DEL_annotation_overlap	1.0000		yes
+FB|DEL|2824673|377|0.0303|spacer	FB	DEL	2824673	377	0.0303	spacer	DEL_annotation_overlap	1.0000		yes
+FB|DEL|2825799|360|0.0291|spacer	FB	DEL	2825799	360	0.0291	spacer	DEL_annotation_overlap	1.0000		yes
+FB|DEL|2826531|377|0.0208|spacer	FB	DEL	2826531	377	0.0208	spacer	DEL_annotation_overlap	1.0000		yes
+FB|DEL|2827657|360|0.0215|spacer	FB	DEL	2827657	360	0.0215	spacer	DEL_annotation_overlap	1.0000		yes
+FB|DEL|2856718|172|0.0187|spacer	FB	DEL	2856718	172	0.0187	spacer	DEL_annotation_overlap	1.0000		yes
+FB|DEL|2858015|362|0.0187|spacer	FB	DEL	2858015	362	0.0187	spacer	DEL_annotation_overlap	1.0000		yes
+FB|INS|2859831|63|0.0220|spacer	FB	INS	2859831	63	0.0220	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+FB|DEL|2860233|143|0.0192|spacer	FB	DEL	2860233	143	0.0192	spacer	DEL_annotation_overlap	0.0000		no
+FB|DEL|2860776|239|0.0202|spacer	FB	DEL	2860776	239	0.0202	spacer	DEL_annotation_overlap	0.0000		no
+FB|DEL|2975603|323|0.0351|spacer	FB	DEL	2975603	323	0.0351	spacer	DEL_annotation_overlap	1.0000		yes
+FB|DEL|2976302|332|0.0351|spacer	FB	DEL	2976302	332	0.0351	spacer	DEL_annotation_overlap	1.0000		yes
+FB|DEL|2976913|307|0.0323|spacer	FB	DEL	2976913	307	0.0323	spacer	DEL_annotation_overlap	1.0000		yes
+FB|DEL|2977303|253|0.0323|spacer	FB	DEL	2977303	253	0.0323	spacer	DEL_annotation_overlap	1.0000		yes
+FB|DEL|2978133|883|0.0323|spacer	FB	DEL	2978133	883	0.0323	spacer	DEL_annotation_overlap	1.0000		yes
+FB|DEL|3227136|1115|0.9551|spacer	FB	DEL	3227136	1115	0.9551	spacer	DEL_annotation_overlap	1.0000		yes
+FB|DEL|3281905|738|0.9496|spacer	FB	DEL	3281905	738	0.9496	spacer	DEL_annotation_overlap	1.0000		yes
+FB|INS|3582820|144|0.0581|spacer	FB	INS	3582820	144	0.0581	spacer	INS_align_to_downloaded_TCAST	0.6667	3	yes
+FB|INS|3585290|185|0.0778|spacer	FB	INS	3585290	185	0.0778	spacer	INS_align_to_downloaded_TCAST	1.0000	4	yes
+FB|INS|3586222|377|0.0698|spacer	FB	INS	3586222	377	0.0698	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+FB|DEL|5308247|6050|0.0109|arm	FB	DEL	5308247	6050	0.0109	arm	DEL_annotation_overlap	0.0000		no
+FB|DEL|5309838|6050|0.0154|arm	FB	DEL	5309838	6050	0.0154	arm	DEL_annotation_overlap	0.0000		no
+FB|DEL|5310409|6049|0.0117|arm	FB	DEL	5310409	6049	0.0117	arm	DEL_annotation_overlap	0.0000		no
+FB|DEL|5310790|6050|0.0154|arm	FB	DEL	5310790	6050	0.0154	arm	DEL_annotation_overlap	0.0000		no
+FB|DEL|5311213|6050|0.0317|arm	FB	DEL	5311213	6050	0.0317	arm	DEL_annotation_overlap	0.0000		no
+FB|DEL|5313893|84|0.0964|arm	FB	DEL	5313893	84	0.0964	arm	DEL_annotation_overlap	0.0000		no
+FB|DEL|5313954|143|0.1673|arm	FB	DEL	5313954	143	0.1673	arm	DEL_annotation_overlap	0.0000		no
+FB|DEL|5316633|2932|0.0254|arm	FB	DEL	5316633	2932	0.0254	arm	DEL_annotation_overlap	0.0000		no
+FB|INS|5322593|99|0.0133|arm	FB	INS	5322593	99	0.0133	arm	INS_align_to_downloaded_TCAST	0.0000	2	no
+FB|INS|5323044|524|0.0133|arm	FB	INS	5323044	524	0.0133	arm	INS_align_to_downloaded_TCAST	0.0000	11	no
+FB|DEL|5329028|3984|0.0256|arm	FB	DEL	5329028	3984	0.0256	arm	DEL_annotation_overlap	0.0000		no
+FB|DEL|5329588|2415|0.0128|arm	FB	DEL	5329588	2415	0.0128	arm	DEL_annotation_overlap	0.0000		no
+FC|DEL|1714223|331|0.0253|spacer	FC	DEL	1714223	331	0.0253	spacer	DEL_annotation_overlap	1.0000		yes
+FC|INS|1715059|70|0.0417|spacer	FC	INS	1715059	70	0.0417	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+FC|DEL|1872895|362|0.0291|spacer	FC	DEL	1872895	362	0.0291	spacer	DEL_annotation_overlap	1.0000		yes
+FC|DEL|1874814|243|0.0182|spacer	FC	DEL	1874814	243	0.0182	spacer	DEL_annotation_overlap	1.0000		yes
+FC|DEL|1875369|261|0.0180|spacer	FC	DEL	1875369	261	0.0180	spacer	DEL_annotation_overlap	0.1379		no
+FC|INS|2625122|95|0.0351|spacer	FC	INS	2625122	95	0.0351	spacer	INS_align_to_downloaded_TCAST	0.5000	2	yes
+FC|DEL|2849961|362|0.0165|spacer	FC	DEL	2849961	362	0.0165	spacer	DEL_annotation_overlap	1.0000		yes
+FC|DEL|2853664|360|0.0171|spacer	FC	DEL	2853664	360	0.0171	spacer	DEL_annotation_overlap	1.0000		yes
+FC|DEL|2856753|332|0.0259|spacer	FC	DEL	2856753	332	0.0259	spacer	DEL_annotation_overlap	1.0000		yes
+FC|DEL|2857972|361|0.0248|spacer	FC	DEL	2857972	361	0.0248	spacer	DEL_annotation_overlap	1.0000		yes
+FC|DEL|2859617|199|0.0165|spacer	FC	DEL	2859617	199	0.0165	spacer	DEL_annotation_overlap	0.0704		no
+FC|DEL|2860205|177|0.0246|spacer	FC	DEL	2860205	177	0.0246	spacer	DEL_annotation_overlap	0.0000		no
+FC|DEL|2860784|223|0.0242|spacer	FC	DEL	2860784	223	0.0242	spacer	DEL_annotation_overlap	0.0000		no
+FC|INS|2861000|89|0.0187|spacer	FC	INS	2861000	89	0.0187	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+FC|INS|2862080|84|0.0265|spacer	FC	INS	2862080	84	0.0265	spacer	INS_align_to_downloaded_TCAST	0.0000	2	no
+FC|DEL|2930813|245|0.0253|spacer	FC	DEL	2930813	245	0.0253	spacer	DEL_annotation_overlap	1.0000		yes
+FC|DEL|2930899|612|0.0256|spacer	FC	DEL	2930899	612	0.0256	spacer	DEL_annotation_overlap	1.0000		yes
+FC|DEL|2932077|253|0.0250|spacer	FC	DEL	2932077	253	0.0250	spacer	DEL_annotation_overlap	1.0000		yes
+FC|INS|2932290|114|0.0270|spacer	FC	INS	2932290	114	0.0270	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+FC|DEL|2933478|275|0.0244|spacer	FC	DEL	2933478	275	0.0244	spacer	DEL_annotation_overlap	1.0000		yes
+FC|DEL|3531839|57|0.0635|spacer	FC	DEL	3531839	57	0.0635	spacer	DEL_annotation_overlap	0.0000		no
+FC|INS|3629762|79|0.0364|spacer	FC	INS	3629762	79	0.0364	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+FC|INS|3636219|73|0.0357|spacer	FC	INS	3636219	73	0.0357	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+FC|INS|3636685|58|0.0351|spacer	FC	INS	3636685	58	0.0351	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+FC|DEL|5313931|113|0.2650|arm	FC	DEL	5313931	113	0.2650	arm	DEL_annotation_overlap	0.0000		no
+FC|DEL|5316633|2932|0.0215|arm	FC	DEL	5316633	2932	0.0215	arm	DEL_annotation_overlap	0.0000		no
+FC|INS|5319914|365|0.0223|arm	FC	INS	5319914	365	0.0223	arm	INS_align_to_downloaded_TCAST	0.0000	7	no
+FC|INS|5322593|99|0.0223|arm	FC	INS	5322593	99	0.0223	arm	INS_align_to_downloaded_TCAST	0.0000	2	no
+FC|INS|5323033|518|0.0226|arm	FC	INS	5323033	518	0.0226	arm	INS_align_to_downloaded_TCAST	0.0000	10	no
+FC|DEL|5329028|3984|0.0606|arm	FC	DEL	5329028	3984	0.0606	arm	DEL_annotation_overlap	0.0000		no
+FC|DEL|5329638|2416|0.0087|arm	FC	DEL	5329638	2416	0.0087	arm	DEL_annotation_overlap	0.0000		no
+GA|INS|28140|1265|0.6667|arm	GA	INS	28140	1265	0.6667	arm	INS_align_to_downloaded_TCAST	0.0000	25	no
+GA|INS|909494|1296|0.1064|arm	GA	INS	909494	1296	0.1064	arm	INS_align_to_downloaded_TCAST	0.0000	26	no
+GA|INS|911774|4011|0.0682|arm	GA	INS	911774	4011	0.0682	arm	INS_align_to_downloaded_TCAST	0.0000	80	no
+GA|DEL|952491|94|0.1429|arm	GA	DEL	952491	94	0.1429	arm	DEL_annotation_overlap	0.0000		no
+GA|DEL|1425253|1468|0.2162|spacer	GA	DEL	1425253	1468	0.2162	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|1573243|196|0.3000|spacer	GA	DEL	1573243	196	0.3000	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|1574589|1775|0.3700|spacer	GA	DEL	1574589	1775	0.3700	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|1576040|1774|0.0825|spacer	GA	DEL	1576040	1774	0.0825	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|1577166|377|0.1633|spacer	GA	DEL	1577166	377	0.1633	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|1577918|330|0.1600|spacer	GA	DEL	1577918	330	0.1600	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|1580299|311|0.1900|spacer	GA	DEL	1580299	311	0.1900	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|1580581|68|0.0737|spacer	GA	INS	1580581	68	0.0737	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+GA|INS|1580581|806|0.1111|spacer	GA	INS	1580581	806	0.1111	spacer	INS_align_to_downloaded_TCAST	1.0000	16	yes
+GA|INS|1584905|60|0.0441|spacer	GA	INS	1584905	60	0.0441	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+GA|INS|1585089|923|0.1014|spacer	GA	INS	1585089	923	0.1014	spacer	INS_align_to_downloaded_TCAST	0.0000	18	no
+GA|INS|1587063|744|0.3134|spacer	GA	INS	1587063	744	0.3134	spacer	INS_align_to_downloaded_TCAST	1.0000	15	yes
+GA|INS|1587435|703|0.0909|spacer	GA	INS	1587435	703	0.0909	spacer	INS_align_to_downloaded_TCAST	1.0000	14	yes
+GA|INS|1589642|375|0.2000|spacer	GA	INS	1589642	375	0.2000	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+GA|DEL|1594283|2197|0.0769|spacer	GA	DEL	1594283	2197	0.0769	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|1598520|283|0.0312|spacer	GA	DEL	1598520	283	0.0312	spacer	DEL_annotation_overlap	0.0000		no
+GA|INS|1633470|172|0.0500|spacer	GA	INS	1633470	172	0.0500	spacer	INS_align_to_downloaded_TCAST	0.0000	3	no
+GA|DEL|1658585|2967|0.1148|spacer	GA	DEL	1658585	2967	0.1148	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|1659720|2967|0.3091|spacer	GA	DEL	1659720	2967	0.3091	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|1706238|55|0.0408|spacer	GA	INS	1706238	55	0.0408	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+GA|DEL|1715046|1175|0.6889|spacer	GA	DEL	1715046	1175	0.6889	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|1776995|63|0.4848|spacer	GA	DEL	1776995	63	0.4848	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|1795264|2145|0.4167|spacer	GA	DEL	1795264	2145	0.4167	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|1799278|728|0.3333|spacer	GA	DEL	1799278	728	0.3333	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|1800578|1172|0.4118|spacer	GA	DEL	1800578	1172	0.4118	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|1801158|1312|0.4242|spacer	GA	DEL	1801158	1312	0.4242	spacer	DEL_annotation_overlap	0.0000		no
+GA|INS|1801159|102|0.1515|spacer	GA	INS	1801159	102	0.1515	spacer	INS_align_to_downloaded_TCAST	0.0000	2	no
+GA|DEL|1803040|99|0.3784|spacer	GA	DEL	1803040	99	0.3784	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|1803589|89|0.3500|spacer	GA	DEL	1803589	89	0.3500	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|1805086|856218|0.0513|spacer	GA	DEL	1805086	856218	0.0513	spacer	DEL_annotation_overlap	0.6535		yes
+GA|INS|1864688|1095|0.0536|spacer	GA	INS	1864688	1095	0.0536	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+GA|INS|1864933|1097|0.3559|spacer	GA	INS	1864933	1097	0.3559	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+GA|DEL|1890758|590|0.0548|spacer	GA	DEL	1890758	590	0.0548	spacer	DEL_annotation_overlap	0.0000		no
+GA|INS|1900927|376|0.1754|spacer	GA	INS	1900927	376	0.1754	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+GA|DEL|1912256|3171|0.0513|spacer	GA	DEL	1912256	3171	0.0513	spacer	DEL_annotation_overlap	0.8038		yes
+GA|DEL|1915852|1714|0.0541|spacer	GA	DEL	1915852	1714	0.0541	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|1980410|489224|0.0606|spacer	GA	DEL	1980410	489224	0.0606	spacer	DEL_annotation_overlap	0.6787		yes
+GA|INS|1983256|1428|0.5122|spacer	GA	INS	1983256	1428	0.5122	spacer	INS_align_to_downloaded_TCAST	1.0000	29	yes
+GA|DEL|1983992|353|0.0930|spacer	GA	DEL	1983992	353	0.0930	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|1992898|2594|0.1316|spacer	GA	DEL	1992898	2594	0.1316	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|1995188|448|0.0889|spacer	GA	DEL	1995188	448	0.0889	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|1995306|2594|0.1136|spacer	GA	DEL	1995306	2594	0.1136	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2002820|737|0.1176|spacer	GA	DEL	2002820	737	0.1176	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2013181|331|0.0526|spacer	GA	DEL	2013181	331	0.0526	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2022891|1477|0.3818|spacer	GA	DEL	2022891	1477	0.3818	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2032143|198|0.0351|spacer	GA	DEL	2032143	198	0.0351	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|2041954|244|0.0339|spacer	GA	DEL	2041954	244	0.0339	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2041955|1068|0.4407|spacer	GA	DEL	2041955	1068	0.4407	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|2149905|238|0.0571|spacer	GA	INS	2149905	238	0.0571	spacer	INS_align_to_downloaded_TCAST	0.8000	5	yes
+GA|INS|2150363|606|0.2973|spacer	GA	INS	2150363	606	0.2973	spacer	INS_align_to_downloaded_TCAST	1.0000	12	yes
+GA|INS|2150400|974|0.0857|spacer	GA	INS	2150400	974	0.0857	spacer	INS_align_to_downloaded_TCAST	0.9500	20	yes
+GA|INS|2150501|411|0.2973|spacer	GA	INS	2150501	411	0.2973	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+GA|INS|2152375|2926|0.4390|spacer	GA	INS	2152375	2926	0.4390	spacer	INS_align_to_downloaded_TCAST	0.0169	59	no
+GA|DEL|2171152|1061|0.0678|spacer	GA	DEL	2171152	1061	0.0678	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2184691|377|0.3684|spacer	GA	DEL	2184691	377	0.3684	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|2189412|56|0.0444|spacer	GA	INS	2189412	56	0.0444	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+GA|INS|2189839|314|0.0455|spacer	GA	INS	2189839	314	0.0455	spacer	INS_align_to_downloaded_TCAST	1.0000	6	yes
+GA|DEL|2191103|369|0.0417|spacer	GA	DEL	2191103	369	0.0417	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|2203188|728|0.0392|spacer	GA	INS	2203188	728	0.0392	spacer	INS_align_to_downloaded_TCAST	1.0000	15	yes
+GA|INS|2203321|729|0.5769|spacer	GA	INS	2203321	729	0.5769	spacer	INS_align_to_downloaded_TCAST	1.0000	15	yes
+GA|INS|2225697|1097|0.1489|spacer	GA	INS	2225697	1097	0.1489	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+GA|INS|2225973|1098|0.3617|spacer	GA	INS	2225973	1098	0.3617	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+GA|INS|2226370|1096|0.0444|spacer	GA	INS	2226370	1096	0.0444	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+GA|DEL|2226433|1098|0.2000|spacer	GA	DEL	2226433	1098	0.2000	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|2274740|2229|0.1562|spacer	GA	INS	2274740	2229	0.1562	spacer	INS_align_to_downloaded_TCAST	1.0000	45	yes
+GA|INS|2278263|369|0.3143|spacer	GA	INS	2278263	369	0.3143	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+GA|DEL|2296024|737|0.4681|spacer	GA	DEL	2296024	737	0.4681	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|2304191|83|0.6286|spacer	GA	INS	2304191	83	0.6286	spacer	INS_align_to_downloaded_TCAST	0.5000	2	yes
+GA|DEL|2320695|2970|0.5789|spacer	GA	DEL	2320695	2970	0.5789	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2400803|913|0.0435|spacer	GA	DEL	2400803	913	0.0435	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|2409531|2229|0.1111|spacer	GA	INS	2409531	2229	0.1111	spacer	INS_align_to_downloaded_TCAST	1.0000	45	yes
+GA|INS|2410306|376|0.3235|spacer	GA	INS	2410306	376	0.3235	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+GA|INS|2411203|370|0.2500|spacer	GA	INS	2411203	370	0.2500	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+GA|INS|2411370|361|0.2424|spacer	GA	INS	2411370	361	0.2424	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+GA|DEL|2411985|737|0.0541|spacer	GA	DEL	2411985	737	0.0541	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|2412162|376|0.2500|spacer	GA	INS	2412162	376	0.2500	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+GA|DEL|2423265|115|0.4167|spacer	GA	DEL	2423265	115	0.4167	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2456906|12236|0.2449|spacer	GA	DEL	2456906	12236	0.2449	spacer	DEL_annotation_overlap	0.0000		no
+GA|INS|2577713|375|0.4828|spacer	GA	INS	2577713	375	0.4828	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+GA|DEL|2617656|1091|0.5116|spacer	GA	DEL	2617656	1091	0.5116	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|2620478|83|0.5610|spacer	GA	INS	2620478	83	0.5610	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+GA|DEL|2636398|64|0.6140|spacer	GA	DEL	2636398	64	0.6140	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2651580|1522|0.5098|spacer	GA	DEL	2651580	1522	0.5098	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2664717|2568|0.5439|spacer	GA	DEL	2664717	2568	0.5439	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2674019|97|0.6444|spacer	GA	DEL	2674019	97	0.6444	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|2855827|360|0.0517|spacer	GA	INS	2855827	360	0.0517	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+GA|DEL|2856308|352|0.0317|spacer	GA	DEL	2856308	352	0.0317	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2856773|332|0.0625|spacer	GA	DEL	2856773	332	0.0625	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2858764|361|0.0299|spacer	GA	DEL	2858764	361	0.0299	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|2859461|450|0.0312|spacer	GA	INS	2859461	450	0.0312	spacer	INS_align_to_downloaded_TCAST	0.6667	9	yes
+GA|INS|2859537|79|0.0308|spacer	GA	INS	2859537	79	0.0308	spacer	INS_align_to_downloaded_TCAST	0.5000	2	yes
+GA|DEL|2859618|246|0.0286|spacer	GA	DEL	2859618	246	0.0286	spacer	DEL_annotation_overlap	0.0528		no
+GA|INS|2859815|75|0.0448|spacer	GA	INS	2859815	75	0.0448	spacer	INS_align_to_downloaded_TCAST	0.5000	2	yes
+GA|INS|2860108|52|0.0597|spacer	GA	INS	2860108	52	0.0597	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+GA|INS|2860373|67|0.0588|spacer	GA	INS	2860373	67	0.0588	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+GA|INS|2861000|95|0.0441|spacer	GA	INS	2861000	95	0.0441	spacer	INS_align_to_downloaded_TCAST	0.5000	2	yes
+GA|DEL|2935513|834|0.1111|spacer	GA	DEL	2935513	834	0.1111	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|2935578|2468|0.9444|spacer	GA	INS	2935578	2468	0.9444	spacer	INS_align_to_downloaded_TCAST	0.0000	49	no
+GA|INS|2937715|2468|0.9565|spacer	GA	INS	2937715	2468	0.9565	spacer	INS_align_to_downloaded_TCAST	0.0000	49	no
+GA|DEL|2949629|1058|0.0339|spacer	GA	DEL	2949629	1058	0.0339	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|2953870|303|0.0755|spacer	GA	DEL	2953870	303	0.0755	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|2956848|10695|0.4468|spacer	GA	DEL	2956848	10695	0.4468	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|2961370|6174|0.0370|spacer	GA	DEL	2961370	6174	0.0370	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|2975341|331|0.0536|spacer	GA	DEL	2975341	331	0.0536	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|2975360|722|0.0833|spacer	GA	INS	2975360	722	0.0833	spacer	INS_align_to_downloaded_TCAST	1.0000	14	yes
+GA|INS|2975649|1517|0.0833|spacer	GA	INS	2975649	1517	0.0833	spacer	INS_align_to_downloaded_TCAST	1.0000	30	yes
+GA|INS|2975773|4049|0.2500|spacer	GA	INS	2975773	4049	0.2500	spacer	INS_align_to_downloaded_TCAST	1.0000	81	yes
+GA|INS|2976929|54|0.0600|spacer	GA	INS	2976929	54	0.0600	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+GA|INS|2977532|114|0.0392|spacer	GA	INS	2977532	114	0.0392	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+GA|INS|2983355|318|0.5111|spacer	GA	INS	2983355	318	0.5111	spacer	INS_align_to_downloaded_TCAST	0.0000	6	no
+GA|DEL|2988745|63|0.1600|spacer	GA	DEL	2988745	63	0.1600	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|2998779|63|0.3529|spacer	GA	DEL	2998779	63	0.3529	spacer	DEL_annotation_overlap	0.0000		no
+GA|INS|3000186|376|0.2083|spacer	GA	INS	3000186	376	0.2083	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+GA|DEL|3000231|353|0.0667|spacer	GA	DEL	3000231	353	0.0667	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|3000590|385|0.2273|spacer	GA	INS	3000590	385	0.2273	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+GA|INS|3001372|405|0.2500|spacer	GA	INS	3001372	405	0.2500	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+GA|INS|3001724|381|0.2778|spacer	GA	INS	3001724	381	0.2778	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+GA|DEL|3003572|9049|0.2143|spacer	GA	DEL	3003572	9049	0.2143	spacer	DEL_annotation_overlap	0.5215		yes
+GA|INS|3005487|89|0.5000|spacer	GA	INS	3005487	89	0.5000	spacer	INS_align_to_downloaded_TCAST	0.0000	2	no
+GA|INS|3005775|1499|0.6250|spacer	GA	INS	3005775	1499	0.6250	spacer	INS_align_to_downloaded_TCAST	0.0000	30	no
+GA|DEL|3008861|242|0.0667|spacer	GA	DEL	3008861	242	0.0667	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|3012983|2820|0.0816|spacer	GA	DEL	3012983	2820	0.0816	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|3013543|619|0.0508|spacer	GA	DEL	3013543	619	0.0508	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|3014382|2090|0.0484|spacer	GA	DEL	3014382	2090	0.0484	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|3018641|332|0.0400|spacer	GA	DEL	3018641	332	0.0400	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|3123973|2189|0.5000|spacer	GA	DEL	3123973	2189	0.5000	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|3131831|1484|0.0678|spacer	GA	DEL	3131831	1484	0.0678	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|3136640|587|0.0851|spacer	GA	INS	3136640	587	0.0851	spacer	INS_align_to_downloaded_TCAST	0.1667	12	no
+GA|DEL|3141666|8367|0.0714|spacer	GA	DEL	3141666	8367	0.0714	spacer	DEL_annotation_overlap	0.1178		no
+GA|DEL|3143120|15626|0.0556|spacer	GA	DEL	3143120	15626	0.0556	spacer	DEL_annotation_overlap	0.0535		no
+GA|DEL|3147132|73|0.0882|spacer	GA	DEL	3147132	73	0.0882	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|3148688|51|0.0645|spacer	GA	DEL	3148688	51	0.0645	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|3148973|1045|0.2581|spacer	GA	DEL	3148973	1045	0.2581	spacer	DEL_annotation_overlap	0.0000		no
+GA|INS|3155462|103|0.0851|spacer	GA	INS	3155462	103	0.0851	spacer	INS_align_to_downloaded_TCAST	0.0000	2	no
+GA|INS|3155462|71|0.1064|spacer	GA	INS	3155462	71	0.1064	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+GA|INS|3156972|53|0.3400|spacer	GA	INS	3156972	53	0.3400	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+GA|DEL|3157460|59|0.3208|spacer	GA	DEL	3157460	59	0.3208	spacer	DEL_annotation_overlap	0.0000		no
+GA|INS|3345804|1417|0.0492|spacer	GA	INS	3345804	1417	0.0492	spacer	INS_align_to_downloaded_TCAST	0.9643	28	yes
+GA|DEL|3399534|2229|0.4400|spacer	GA	DEL	3399534	2229	0.4400	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|3402232|1059|0.4200|spacer	GA	DEL	3402232	1059	0.4200	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|3410281|1668|0.1852|spacer	GA	DEL	3410281	1668	0.1852	spacer	DEL_annotation_overlap	0.0066		no
+GA|DEL|3412167|1062|0.1852|spacer	GA	DEL	3412167	1062	0.1852	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|3414041|754|0.2041|spacer	GA	DEL	3414041	754	0.2041	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|3414791|360|0.3111|spacer	GA	INS	3414791	360	0.3111	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+GA|INS|3435631|707|0.5893|spacer	GA	INS	3435631	707	0.5893	spacer	INS_align_to_downloaded_TCAST	1.0000	14	yes
+GA|INS|3471858|375|0.5370|spacer	GA	INS	3471858	375	0.5370	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+GA|INS|3475902|2182|0.3208|spacer	GA	INS	3475902	2182	0.3208	spacer	INS_align_to_downloaded_TCAST	1.0000	44	yes
+GA|DEL|3499276|643|0.0667|spacer	GA	DEL	3499276	643	0.0667	spacer	DEL_annotation_overlap	0.0000		no
+GA|INS|3509656|212|0.0455|spacer	GA	INS	3509656	212	0.0455	spacer	INS_align_to_downloaded_TCAST	0.0000	4	no
+GA|INS|3514433|1343|0.6087|spacer	GA	INS	3514433	1343	0.6087	spacer	INS_align_to_downloaded_TCAST	1.0000	27	yes
+GA|INS|3525406|2092|0.0526|spacer	GA	INS	3525406	2092	0.0526	spacer	INS_align_to_downloaded_TCAST	0.0000	42	no
+GA|INS|3533869|111|0.0847|spacer	GA	INS	3533869	111	0.0847	spacer	INS_align_to_downloaded_TCAST	0.0000	2	no
+GA|DEL|3534201|304|0.0606|spacer	GA	DEL	3534201	304	0.0606	spacer	DEL_annotation_overlap	0.0000		no
+GA|DEL|3534889|1792|0.0563|spacer	GA	DEL	3534889	1792	0.0563	spacer	DEL_annotation_overlap	0.0000		no
+GA|INS|3540990|207|0.0469|spacer	GA	INS	3540990	207	0.0469	spacer	INS_align_to_downloaded_TCAST	0.0000	4	no
+GA|INS|3541446|375|0.0625|spacer	GA	INS	3541446	375	0.0625	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+GA|DEL|3543840|731|0.0667|spacer	GA	DEL	3543840	731	0.0667	spacer	DEL_annotation_overlap	1.0000		yes
+GA|DEL|3546999|5721|0.4493|spacer	GA	DEL	3546999	5721	0.4493	spacer	DEL_annotation_overlap	0.9018		yes
+GA|DEL|3582820|2471|0.9841|spacer	GA	DEL	3582820	2471	0.9841	spacer	DEL_annotation_overlap	0.0004		no
+GA|INS|3582820|144|0.0781|spacer	GA	INS	3582820	144	0.0781	spacer	INS_align_to_downloaded_TCAST	0.6667	3	yes
+GA|INS|3585291|185|0.1029|spacer	GA	INS	3585291	185	0.1029	spacer	INS_align_to_downloaded_TCAST	1.0000	4	yes
+GA|INS|3586222|376|0.0333|spacer	GA	INS	3586222	376	0.0333	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+GA|DEL|3661295|329|0.5098|spacer	GA	DEL	3661295	329	0.5098	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|3769189|1061|0.0833|spacer	GA	INS	3769189	1061	0.0833	spacer	INS_align_to_downloaded_TCAST	1.0000	21	yes
+GA|INS|3769675|1062|0.0323|spacer	GA	INS	3769675	1062	0.0323	spacer	INS_align_to_downloaded_TCAST	0.9524	21	yes
+GA|INS|3770196|1060|0.0339|spacer	GA	INS	3770196	1060	0.0339	spacer	INS_align_to_downloaded_TCAST	1.0000	21	yes
+GA|DEL|3838745|217|0.2466|spacer	GA	DEL	3838745	217	0.2466	spacer	DEL_annotation_overlap	1.0000		yes
+GA|INS|4000479|10727|0.0267|arm	GA	INS	4000479	10727	0.0267	arm	INS_align_to_downloaded_TCAST	0.0000	215	no
+GA|DEL|4000483|1100869|0.0345|arm	GA	DEL	4000483	1100869	0.0345	arm	DEL_annotation_overlap	0.0000		no
+GA|DEL|4004464|1690|0.3566|arm	GA	DEL	4004464	1690	0.3566	arm	DEL_annotation_overlap	0.0000		no
+GA|DEL|5289474|4715|0.5333|arm	GA	DEL	5289474	4715	0.5333	arm	DEL_annotation_overlap	0.0000		no
+GA|DEL|5295754|6265|0.2750|arm	GA	DEL	5295754	6265	0.2750	arm	DEL_annotation_overlap	0.0000		no
+GA|DEL|5304695|2932|0.0361|arm	GA	DEL	5304695	2932	0.0361	arm	DEL_annotation_overlap	0.0000		no
+GA|INS|5308058|3033|0.0227|arm	GA	INS	5308058	3033	0.0227	arm	INS_align_to_downloaded_TCAST	0.0000	61	no
+GA|INS|5313864|4628|0.0845|arm	GA	INS	5313864	4628	0.0845	arm	INS_align_to_downloaded_TCAST	0.0000	93	no
+GA|DEL|5313930|125|0.1200|arm	GA	DEL	5313930	125	0.1200	arm	DEL_annotation_overlap	0.0000		no
+GA|DEL|5319984|84|0.0238|arm	GA	DEL	5319984	84	0.0238	arm	DEL_annotation_overlap	0.0000		no
+GA|DEL|5322582|160|0.0253|arm	GA	DEL	5322582	160	0.0253	arm	DEL_annotation_overlap	0.0000		no
+GA|DEL|5329417|2177|0.0909|arm	GA	DEL	5329417	2177	0.0909	arm	DEL_annotation_overlap	0.0000		no
+MA|INS|5594|7743|0.7500|arm	MA	INS	5594	7743	0.7500	arm	INS_align_to_downloaded_TCAST	0.0000	155	no
+MA|INS|1260054|922|0.2000|arm	MA	INS	1260054	922	0.2000	arm	INS_align_to_downloaded_TCAST	0.0000	18	no
+MA|DEL|1767331|3812|0.7917|spacer	MA	DEL	1767331	3812	0.7917	spacer	DEL_annotation_overlap	0.0000		no
+MA|DEL|1799278|728|0.1053|spacer	MA	DEL	1799278	728	0.1053	spacer	DEL_annotation_overlap	0.0000		no
+MA|DEL|1800583|1087|0.1111|spacer	MA	DEL	1800583	1087	0.1111	spacer	DEL_annotation_overlap	0.0000		no
+MA|DEL|1801158|1312|0.3333|spacer	MA	DEL	1801158	1312	0.3333	spacer	DEL_annotation_overlap	0.0000		no
+MA|DEL|1803040|99|0.2778|spacer	MA	DEL	1803040	99	0.2778	spacer	DEL_annotation_overlap	0.0000		no
+MA|DEL|1803589|90|0.3125|spacer	MA	DEL	1803589	90	0.3125	spacer	DEL_annotation_overlap	0.0000		no
+MA|DEL|1952021|6180|0.3214|spacer	MA	DEL	1952021	6180	0.3214	spacer	DEL_annotation_overlap	0.0919		no
+MA|DEL|2190721|6044|0.5000|spacer	MA	DEL	2190721	6044	0.5000	spacer	DEL_annotation_overlap	1.0000		yes
+MA|DEL|2190895|1648|0.1429|spacer	MA	DEL	2190895	1648	0.1429	spacer	DEL_annotation_overlap	1.0000		yes
+MA|DEL|2217037|3328|0.2069|spacer	MA	DEL	2217037	3328	0.2069	spacer	DEL_annotation_overlap	1.0000		yes
+MA|INS|2225973|1098|0.3500|spacer	MA	INS	2225973	1098	0.3500	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+MA|DEL|2226433|1098|0.0870|spacer	MA	DEL	2226433	1098	0.0870	spacer	DEL_annotation_overlap	1.0000		yes
+MA|DEL|2648132|84|0.0800|spacer	MA	DEL	2648132	84	0.0800	spacer	DEL_annotation_overlap	0.0000		no
+MA|DEL|2975083|114|0.1034|spacer	MA	DEL	2975083	114	0.1034	spacer	DEL_annotation_overlap	1.0000		yes
+MA|DEL|2976142|96|0.0667|spacer	MA	DEL	2976142	96	0.0667	spacer	DEL_annotation_overlap	1.0000		yes
+MA|DEL|3131831|1484|0.0690|spacer	MA	DEL	3131831	1484	0.0690	spacer	DEL_annotation_overlap	1.0000		yes
+MA|DEL|3136593|6672|0.0909|spacer	MA	DEL	3136593	6672	0.0909	spacer	DEL_annotation_overlap	0.1478		no
+MA|DEL|3143888|8305|0.1250|spacer	MA	DEL	3143888	8305	0.1250	spacer	DEL_annotation_overlap	0.0000		no
+MA|INS|3155457|111|0.1333|spacer	MA	INS	3155457	111	0.1333	spacer	INS_align_to_downloaded_TCAST	0.0000	2	no
+MA|INS|3156974|54|0.1000|spacer	MA	INS	3156974	54	0.1000	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+MA|DEL|3157456|61|0.0870|spacer	MA	DEL	3157456	61	0.0870	spacer	DEL_annotation_overlap	0.0000		no
+MA|INS|3164808|361|0.0800|spacer	MA	INS	3164808	361	0.0800	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MA|DEL|3227138|1114|0.2963|spacer	MA	DEL	3227138	1114	0.2963	spacer	DEL_annotation_overlap	1.0000		yes
+MA|DEL|3281904|739|0.2308|spacer	MA	DEL	3281904	739	0.2308	spacer	DEL_annotation_overlap	1.0000		yes
+MA|INS|3331673|3632|0.0571|spacer	MA	INS	3331673	3632	0.0571	spacer	INS_align_to_downloaded_TCAST	1.0000	73	yes
+MA|INS|3504930|1763|0.1429|spacer	MA	INS	3504930	1763	0.1429	spacer	INS_align_to_downloaded_TCAST	1.0000	35	yes
+MA|DEL|3582019|362|0.1154|spacer	MA	DEL	3582019	362	0.1154	spacer	DEL_annotation_overlap	1.0000		yes
+MA|DEL|3582572|72|0.1724|spacer	MA	DEL	3582572	72	0.1724	spacer	DEL_annotation_overlap	1.0000		yes
+MA|DEL|3582820|2471|0.7800|spacer	MA	DEL	3582820	2471	0.7800	spacer	DEL_annotation_overlap	0.0004		no
+MA|INS|3582820|144|0.3158|spacer	MA	INS	3582820	144	0.3158	spacer	INS_align_to_downloaded_TCAST	0.6667	3	yes
+MA|INS|3585290|185|0.3607|spacer	MA	INS	3585290	185	0.3607	spacer	INS_align_to_downloaded_TCAST	1.0000	4	yes
+MA|INS|3629745|59|0.1667|spacer	MA	INS	3629745	59	0.1667	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+MA|INS|4069473|922|0.6486|arm	MA	INS	4069473	922	0.6486	arm	INS_align_to_downloaded_TCAST	0.0000	18	no
+MA|INS|5307973|126|0.1453|arm	MA	INS	5307973	126	0.1453	arm	INS_align_to_downloaded_TCAST	0.0000	3	no
+MA|DEL|5310620|6050|0.0116|arm	MA	DEL	5310620	6050	0.0116	arm	DEL_annotation_overlap	0.0000		no
+MA|DEL|5313953|110|0.3333|arm	MA	DEL	5313953	110	0.3333	arm	DEL_annotation_overlap	0.0000		no
+MA|DEL|5316633|2932|0.0191|arm	MA	DEL	5316633	2932	0.0191	arm	DEL_annotation_overlap	0.0000		no
+MA|DEL|5319945|77|0.0660|arm	MA	DEL	5319945	77	0.0660	arm	DEL_annotation_overlap	0.0000		no
+MA|DEL|5319957|3085|0.0867|arm	MA	DEL	5319957	3085	0.0867	arm	DEL_annotation_overlap	0.0000		no
+MA|DEL|5322582|160|0.0311|arm	MA	DEL	5322582	160	0.0311	arm	DEL_annotation_overlap	0.0000		no
+MB|INS|380910|922|0.0511|arm	MB	INS	380910	922	0.0511	arm	INS_align_to_downloaded_TCAST	0.0000	18	no
+MB|DEL|390876|3983761|0.0667|arm	MB	DEL	390876	3983761	0.0667	arm	DEL_annotation_overlap	0.3599		no
+MB|INS|1260054|922|0.0302|arm	MB	INS	1260054	922	0.0302	arm	INS_align_to_downloaded_TCAST	0.0000	18	no
+MB|DEL|1573240|196|0.0319|spacer	MB	DEL	1573240	196	0.0319	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|1574615|1775|0.0632|spacer	MB	DEL	1574615	1775	0.0632	spacer	DEL_annotation_overlap	1.0000		yes
+MB|INS|1580581|807|0.0238|spacer	MB	INS	1580581	807	0.0238	spacer	INS_align_to_downloaded_TCAST	1.0000	16	yes
+MB|INS|1587063|743|0.0274|spacer	MB	INS	1587063	743	0.0274	spacer	INS_align_to_downloaded_TCAST	1.0000	15	yes
+MB|INS|1589642|375|0.0270|spacer	MB	INS	1589642	375	0.0270	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+MB|DEL|1658559|2967|0.0366|spacer	MB	DEL	1658559	2967	0.0366	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|1715038|1175|0.0308|spacer	MB	DEL	1715038	1175	0.0308	spacer	DEL_annotation_overlap	0.0000		no
+MB|INS|1715059|118|0.0323|spacer	MB	INS	1715059	118	0.0323	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MB|INS|1715197|275|0.0323|spacer	MB	INS	1715197	275	0.0323	spacer	INS_align_to_downloaded_TCAST	0.1667	6	no
+MB|DEL|1719603|84|0.0345|spacer	MB	DEL	1719603	84	0.0345	spacer	DEL_annotation_overlap	0.0000		no
+MB|DEL|1720504|208|0.0357|spacer	MB	DEL	1720504	208	0.0357	spacer	DEL_annotation_overlap	0.0000		no
+MB|INS|1720789|112|0.0444|spacer	MB	INS	1720789	112	0.0444	spacer	INS_align_to_downloaded_TCAST	0.5000	2	yes
+MB|DEL|1721028|234|0.0357|spacer	MB	DEL	1721028	234	0.0357	spacer	DEL_annotation_overlap	0.0000		no
+MB|INS|1721254|401|0.0455|spacer	MB	INS	1721254	401	0.0455	spacer	INS_align_to_downloaded_TCAST	0.5000	8	yes
+MB|DEL|1723934|419|0.0400|spacer	MB	DEL	1723934	419	0.0400	spacer	DEL_annotation_overlap	1.0000		yes
+MB|INS|1728828|58|0.0417|spacer	MB	INS	1728828	58	0.0417	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+MB|DEL|1767331|3812|0.0455|spacer	MB	DEL	1767331	3812	0.0455	spacer	DEL_annotation_overlap	0.0000		no
+MB|DEL|1776995|63|0.0323|spacer	MB	DEL	1776995	63	0.0323	spacer	DEL_annotation_overlap	0.0000		no
+MB|DEL|1795264|2145|0.0312|spacer	MB	DEL	1795264	2145	0.0312	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|1801158|1312|0.0351|spacer	MB	DEL	1801158	1312	0.0351	spacer	DEL_annotation_overlap	0.0000		no
+MB|DEL|1803586|87|0.0312|spacer	MB	DEL	1803586	87	0.0312	spacer	DEL_annotation_overlap	0.0000		no
+MB|INS|1864973|1099|0.0213|spacer	MB	INS	1864973	1099	0.0213	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+MB|INS|1900900|377|0.0294|spacer	MB	INS	1900900	377	0.0294	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+MB|INS|1983256|1427|0.0270|spacer	MB	INS	1983256	1427	0.0270	spacer	INS_align_to_downloaded_TCAST	1.0000	29	yes
+MB|DEL|2041961|1068|0.0597|spacer	MB	DEL	2041961	1068	0.0597	spacer	DEL_annotation_overlap	1.0000		yes
+MB|INS|2045295|728|0.0270|spacer	MB	INS	2045295	728	0.0270	spacer	INS_align_to_downloaded_TCAST	1.0000	15	yes
+MB|INS|2152442|2936|0.0312|spacer	MB	INS	2152442	2936	0.0312	spacer	INS_align_to_downloaded_TCAST	0.0508	59	no
+MB|DEL|2184687|377|0.0685|spacer	MB	DEL	2184687	377	0.0685	spacer	DEL_annotation_overlap	1.0000		yes
+MB|INS|2203321|729|0.0198|spacer	MB	INS	2203321	729	0.0198	spacer	INS_align_to_downloaded_TCAST	1.0000	15	yes
+MB|DEL|2224958|1108|0.0278|spacer	MB	DEL	2224958	1108	0.0278	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|2226433|1098|0.0256|spacer	MB	DEL	2226433	1098	0.0256	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|2320696|2971|0.0267|spacer	MB	DEL	2320696	2971	0.0267	spacer	DEL_annotation_overlap	1.0000		yes
+MB|INS|2410306|377|0.0250|spacer	MB	INS	2410306	377	0.0250	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+MB|INS|2411203|368|0.0267|spacer	MB	INS	2411203	368	0.0267	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MB|INS|2411370|361|0.0267|spacer	MB	INS	2411370	361	0.0267	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MB|INS|2412162|377|0.0282|spacer	MB	INS	2412162	377	0.0282	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+MB|DEL|2423265|115|0.0278|spacer	MB	DEL	2423265	115	0.0278	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|2456907|12236|0.0268|spacer	MB	DEL	2456907	12236	0.0268	spacer	DEL_annotation_overlap	0.0000		no
+MB|DEL|2604301|331|0.0278|spacer	MB	DEL	2604301	331	0.0278	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|2617656|1090|0.0405|spacer	MB	DEL	2617656	1090	0.0405	spacer	DEL_annotation_overlap	1.0000		yes
+MB|INS|2620478|78|0.0339|spacer	MB	INS	2620478	78	0.0339	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MB|INS|2625076|134|0.0357|spacer	MB	INS	2625076	134	0.0357	spacer	INS_align_to_downloaded_TCAST	0.3333	3	no
+MB|INS|2625315|84|0.0577|spacer	MB	INS	2625315	84	0.0577	spacer	INS_align_to_downloaded_TCAST	0.5000	2	yes
+MB|DEL|2626453|358|0.0333|spacer	MB	DEL	2626453	358	0.0333	spacer	DEL_annotation_overlap	0.0000		no
+MB|INS|2628750|217|0.0877|spacer	MB	INS	2628750	217	0.0877	spacer	INS_align_to_downloaded_TCAST	0.0000	4	no
+MB|DEL|2629864|494|0.0606|spacer	MB	DEL	2629864	494	0.0606	spacer	DEL_annotation_overlap	0.0000		no
+MB|DEL|2631697|371|0.0448|spacer	MB	DEL	2631697	371	0.0448	spacer	DEL_annotation_overlap	1.0000		yes
+MB|INS|2632575|115|0.0517|spacer	MB	INS	2632575	115	0.0517	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MB|INS|2633169|55|0.0526|spacer	MB	INS	2633169	55	0.0526	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+MB|DEL|2635687|323|0.0303|spacer	MB	DEL	2635687	323	0.0303	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|2636398|64|0.0597|spacer	MB	DEL	2636398	64	0.0597	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|2636668|371|0.0303|spacer	MB	DEL	2636668	371	0.0303	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|2638561|323|0.0455|spacer	MB	DEL	2638561	323	0.0455	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|2651580|1522|0.0685|spacer	MB	DEL	2651580	1522	0.0685	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|2664717|2568|0.0460|spacer	MB	DEL	2664717	2568	0.0460	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|2674019|97|0.0435|spacer	MB	DEL	2674019	97	0.0435	spacer	DEL_annotation_overlap	1.0000		yes
+MB|INS|2752272|78|0.0227|spacer	MB	INS	2752272	78	0.0227	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MB|INS|2752652|54|0.0233|spacer	MB	INS	2752652	54	0.0233	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+MB|DEL|2754101|368|0.0202|spacer	MB	DEL	2754101	368	0.0202	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|2758750|182|0.0200|spacer	MB	DEL	2758750	182	0.0200	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|2758971|103|0.0202|spacer	MB	DEL	2758971	103	0.0202	spacer	DEL_annotation_overlap	1.0000		yes
+MB|INS|2862080|87|0.0187|spacer	MB	INS	2862080	87	0.0187	spacer	INS_align_to_downloaded_TCAST	0.0000	2	no
+MB|INS|2975773|4045|0.0667|spacer	MB	INS	2975773	4045	0.0667	spacer	INS_align_to_downloaded_TCAST	1.0000	81	yes
+MB|INS|2983355|319|0.0750|spacer	MB	INS	2983355	319	0.0750	spacer	INS_align_to_downloaded_TCAST	0.0000	6	no
+MB|DEL|2988745|63|0.0488|spacer	MB	DEL	2988745	63	0.0488	spacer	DEL_annotation_overlap	0.0000		no
+MB|DEL|3399537|2229|0.0270|spacer	MB	DEL	3399537	2229	0.0270	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|3402232|1059|0.0286|spacer	MB	DEL	3402232	1059	0.0286	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|3405112|331|0.0625|spacer	MB	DEL	3405112	331	0.0625	spacer	DEL_annotation_overlap	1.0000		yes
+MB|INS|3414791|361|0.0233|spacer	MB	INS	3414791	361	0.0233	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MB|INS|3435631|707|0.0290|spacer	MB	INS	3435631	707	0.0290	spacer	INS_align_to_downloaded_TCAST	1.0000	14	yes
+MB|INS|3471858|375|0.0247|spacer	MB	INS	3471858	375	0.0247	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+MB|INS|3475902|2186|0.0312|spacer	MB	INS	3475902	2186	0.0312	spacer	INS_align_to_downloaded_TCAST	1.0000	44	yes
+MB|INS|3514433|1346|0.0667|spacer	MB	INS	3514433	1346	0.0667	spacer	INS_align_to_downloaded_TCAST	1.0000	27	yes
+MB|DEL|3546995|5721|0.0864|spacer	MB	DEL	3546995	5721	0.0864	spacer	DEL_annotation_overlap	0.9018		yes
+MB|INS|3582820|144|0.0600|spacer	MB	INS	3582820	144	0.0600	spacer	INS_align_to_downloaded_TCAST	0.6667	3	yes
+MB|INS|3585291|185|0.0917|spacer	MB	INS	3585291	185	0.0917	spacer	INS_align_to_downloaded_TCAST	1.0000	4	yes
+MB|INS|3586222|377|0.0309|spacer	MB	INS	3586222	377	0.0309	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+MB|INS|3636219|394|0.0339|spacer	MB	INS	3636219	394	0.0339	spacer	INS_align_to_downloaded_TCAST	0.3750	8	no
+MB|INS|3641297|52|0.0345|spacer	MB	INS	3641297	52	0.0345	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+MB|DEL|3661296|330|0.0326|spacer	MB	DEL	3661296	330	0.0326	spacer	DEL_annotation_overlap	1.0000		yes
+MB|DEL|5285622|16466|0.6000|arm	MB	DEL	5285622	16466	0.6000	arm	DEL_annotation_overlap	0.0000		no
+MB|DEL|5289474|4715|0.0526|arm	MB	DEL	5289474	4715	0.0526	arm	DEL_annotation_overlap	0.0000		no
+MB|DEL|5295751|6269|0.0342|arm	MB	DEL	5295751	6269	0.0342	arm	DEL_annotation_overlap	0.0000		no
+MB|INS|5307973|446|0.0472|arm	MB	INS	5307973	446	0.0472	arm	INS_align_to_downloaded_TCAST	0.0000	9	no
+MB|DEL|5308882|6048|0.0059|arm	MB	DEL	5308882	6048	0.0059	arm	DEL_annotation_overlap	0.0000		no
+MB|DEL|5309343|6049|0.0059|arm	MB	DEL	5309343	6049	0.0059	arm	DEL_annotation_overlap	0.0000		no
+MB|DEL|5309838|6049|0.0062|arm	MB	DEL	5309838	6049	0.0062	arm	DEL_annotation_overlap	0.0000		no
+MB|DEL|5311182|6050|0.0131|arm	MB	DEL	5311182	6050	0.0131	arm	DEL_annotation_overlap	0.0000		no
+MB|DEL|5313929|121|0.2848|arm	MB	DEL	5313929	121	0.2848	arm	DEL_annotation_overlap	0.0000		no
+MB|DEL|5316633|2932|0.0297|arm	MB	DEL	5316633	2932	0.0297	arm	DEL_annotation_overlap	0.0000		no
+MB|INS|5319914|354|0.0139|arm	MB	INS	5319914	354	0.0139	arm	INS_align_to_downloaded_TCAST	0.0000	7	no
+MB|DEL|5319984|84|0.0063|arm	MB	DEL	5319984	84	0.0063	arm	DEL_annotation_overlap	0.0000		no
+MB|DEL|5322582|160|0.0098|arm	MB	DEL	5322582	160	0.0098	arm	DEL_annotation_overlap	0.0000		no
+MB|INS|5322593|99|0.0180|arm	MB	INS	5322593	99	0.0180	arm	INS_align_to_downloaded_TCAST	0.0000	2	no
+MB|INS|5322945|524|0.0180|arm	MB	INS	5322945	524	0.0180	arm	INS_align_to_downloaded_TCAST	0.0000	11	no
+MB|DEL|5329052|4039|0.0415|arm	MB	DEL	5329052	4039	0.0415	arm	DEL_annotation_overlap	0.0000		no
+MB|DEL|5329509|2418|0.0104|arm	MB	DEL	5329509	2418	0.0104	arm	DEL_annotation_overlap	0.0000		no
+MC|INS|1260054|922|0.5771|arm	MC	INS	1260054	922	0.5771	arm	INS_align_to_downloaded_TCAST	0.0000	18	no
+MC|DEL|1314408|4014650|0.2642|arm	MC	DEL	1314408	4014650	0.2642	arm	DEL_annotation_overlap	0.3563		no
+MC|INS|1668916|331|0.0385|spacer	MC	INS	1668916	331	0.0385	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|INS|1669165|55|0.0395|spacer	MC	INS	1669165	55	0.0395	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+MC|DEL|1709605|331|0.0260|spacer	MC	DEL	1709605	331	0.0260	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|1711079|362|0.0588|spacer	MC	DEL	1711079	362	0.0588	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|1712461|361|0.0260|spacer	MC	INS	1712461	361	0.0260	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|INS|1713578|362|0.0946|spacer	MC	INS	1713578	362	0.0946	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|DEL|1714223|331|0.0500|spacer	MC	DEL	1714223	331	0.0500	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|1715030|98|0.1408|spacer	MC	INS	1715030	98	0.1408	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MC|DEL|1720486|226|0.0317|spacer	MC	DEL	1720486	226	0.0317	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|1720777|476|0.1094|spacer	MC	DEL	1720777	476	0.1094	spacer	DEL_annotation_overlap	0.0000		no
+MC|INS|1722596|248|0.1111|spacer	MC	INS	1722596	248	0.1111	spacer	INS_align_to_downloaded_TCAST	1.0000	5	yes
+MC|DEL|1723845|175|0.0741|spacer	MC	DEL	1723845	175	0.0741	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|1723995|328373|0.0714|spacer	MC	DEL	1723995	328373	0.0714	spacer	DEL_annotation_overlap	0.6342		yes
+MC|INS|1729951|80|0.0625|spacer	MC	INS	1729951	80	0.0625	spacer	INS_align_to_downloaded_TCAST	0.0000	2	no
+MC|DEL|1799278|728|0.0345|spacer	MC	DEL	1799278	728	0.0345	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|1800601|1084|0.0769|spacer	MC	DEL	1800601	1084	0.0769	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|1801158|1312|0.1429|spacer	MC	DEL	1801158	1312	0.1429	spacer	DEL_annotation_overlap	0.0000		no
+MC|INS|1801159|102|0.0488|spacer	MC	INS	1801159	102	0.0488	spacer	INS_align_to_downloaded_TCAST	0.0000	2	no
+MC|DEL|1801664|60|0.0426|spacer	MC	DEL	1801664	60	0.0426	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|1803040|99|0.1346|spacer	MC	DEL	1803040	99	0.1346	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|1803589|90|0.1186|spacer	MC	DEL	1803589	90	0.1186	spacer	DEL_annotation_overlap	0.0000		no
+MC|INS|1807228|243|0.0333|spacer	MC	INS	1807228	243	0.0333	spacer	INS_align_to_downloaded_TCAST	1.0000	5	yes
+MC|DEL|1813712|307|0.0256|spacer	MC	DEL	1813712	307	0.0256	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|1869972|360|0.0189|spacer	MC	DEL	1869972	360	0.0189	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|1872176|362|0.0179|spacer	MC	DEL	1872176	362	0.0179	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|1968273|2781|0.1575|spacer	MC	DEL	1968273	2781	0.1575	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|1968866|2780|0.0382|spacer	MC	DEL	1968866	2780	0.0382	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|2022873|360|0.0500|spacer	MC	DEL	2022873	360	0.0500	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2023586|362|0.0202|spacer	MC	DEL	2023586	362	0.0202	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2025002|362|0.0235|spacer	MC	DEL	2025002	362	0.0235	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2026556|361|0.0244|spacer	MC	DEL	2026556	361	0.0244	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2027316|360|0.0256|spacer	MC	DEL	2027316	360	0.0256	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2028263|79|0.1077|spacer	MC	INS	2028263	79	0.1077	spacer	INS_align_to_downloaded_TCAST	0.5000	2	yes
+MC|DEL|2029115|362|0.0563|spacer	MC	DEL	2029115	362	0.0563	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2029534|353|0.0357|spacer	MC	INS	2029534	353	0.0357	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|DEL|2031273|200|0.0294|spacer	MC	DEL	2031273	200	0.0294	spacer	DEL_annotation_overlap	0.0000		no
+MC|INS|2033371|111|0.0345|spacer	MC	INS	2033371	111	0.0345	spacer	INS_align_to_downloaded_TCAST	0.0000	2	no
+MC|INS|2037442|53|0.0286|spacer	MC	INS	2037442	53	0.0286	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+MC|INS|2038793|238|0.0278|spacer	MC	INS	2038793	238	0.0278	spacer	INS_align_to_downloaded_TCAST	1.0000	5	yes
+MC|INS|2039319|713|0.0429|spacer	MC	INS	2039319	713	0.0429	spacer	INS_align_to_downloaded_TCAST	0.9286	14	yes
+MC|INS|2044193|396|0.0260|spacer	MC	INS	2044193	396	0.0260	spacer	INS_align_to_downloaded_TCAST	0.8750	8	yes
+MC|DEL|2052989|362|0.0303|spacer	MC	DEL	2052989	362	0.0303	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2055470|55|0.0345|spacer	MC	INS	2055470	55	0.0345	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+MC|DEL|2076308|126|0.0649|spacer	MC	DEL	2076308	126	0.0649	spacer	DEL_annotation_overlap	0.0000		no
+MC|INS|2078124|248|0.0794|spacer	MC	INS	2078124	248	0.0794	spacer	INS_align_to_downloaded_TCAST	1.0000	5	yes
+MC|INS|2078712|61|0.0806|spacer	MC	INS	2078712	61	0.0806	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+MC|DEL|2079442|587|0.0667|spacer	MC	DEL	2079442	587	0.0667	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2081277|330|0.0794|spacer	MC	INS	2081277	330	0.0794	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|DEL|2082210|1532187|0.0274|spacer	MC	DEL	2082210	1532187	0.0274	spacer	DEL_annotation_overlap	0.5766		yes
+MC|DEL|2187178|69|0.0274|spacer	MC	DEL	2187178	69	0.0274	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2190721|6044|0.0882|spacer	MC	DEL	2190721	6044	0.0882	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2195787|307|0.0357|spacer	MC	INS	2195787	307	0.0357	spacer	INS_align_to_downloaded_TCAST	0.8333	6	yes
+MC|DEL|2195884|323|0.0286|spacer	MC	DEL	2195884	323	0.0286	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2196187|55|0.0484|spacer	MC	INS	2196187	55	0.0484	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+MC|INS|2225782|1097|0.0824|spacer	MC	INS	2225782	1097	0.0824	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+MC|INS|2225973|1098|0.4598|spacer	MC	INS	2225973	1098	0.4598	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+MC|INS|2226463|1097|0.0341|spacer	MC	INS	2226463	1097	0.0341	spacer	INS_align_to_downloaded_TCAST	1.0000	22	yes
+MC|DEL|2226478|1098|0.1053|spacer	MC	DEL	2226478	1098	0.1053	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2398028|323|0.0405|spacer	MC	INS	2398028	323	0.0405	spacer	INS_align_to_downloaded_TCAST	1.0000	6	yes
+MC|DEL|2400224|353|0.0238|spacer	MC	DEL	2400224	353	0.0238	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2401261|362|0.0227|spacer	MC	DEL	2401261	362	0.0227	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2404033|82|0.0417|spacer	MC	INS	2404033	82	0.0417	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MC|DEL|2404972|354|0.0488|spacer	MC	DEL	2404972	354	0.0488	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2406502|358|0.0267|spacer	MC	INS	2406502	358	0.0267	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|INS|2625076|131|0.0408|spacer	MC	INS	2625076	131	0.0408	spacer	INS_align_to_downloaded_TCAST	0.3333	3	no
+MC|INS|2625083|80|0.0600|spacer	MC	INS	2625083	80	0.0600	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MC|INS|2625315|80|0.0600|spacer	MC	INS	2625315	80	0.0600	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MC|DEL|2625593|93|0.0656|spacer	MC	DEL	2625593	93	0.0656	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|2626453|358|0.0952|spacer	MC	DEL	2626453	358	0.0952	spacer	DEL_annotation_overlap	0.0000		no
+MC|INS|2628750|216|0.2899|spacer	MC	INS	2628750	216	0.2899	spacer	INS_align_to_downloaded_TCAST	0.0000	4	no
+MC|DEL|2629879|501|0.2738|spacer	MC	DEL	2629879	501	0.2738	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|2631453|376|0.1477|spacer	MC	DEL	2631453	376	0.1477	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2631704|372|0.1099|spacer	MC	DEL	2631704	372	0.1099	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2633599|672940|0.0274|spacer	MC	DEL	2633599	672940	0.0274	spacer	DEL_annotation_overlap	0.5370		yes
+MC|DEL|2633599|294256|0.0405|spacer	MC	DEL	2633599	294256	0.0405	spacer	DEL_annotation_overlap	0.5627		yes
+MC|DEL|2633619|441|0.0563|spacer	MC	DEL	2633619	441	0.0563	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2634115|345|0.0417|spacer	MC	DEL	2634115	345	0.0417	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2634574|527|0.0548|spacer	MC	DEL	2634574	527	0.0548	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2635159|473|0.0563|spacer	MC	DEL	2635159	473	0.0563	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2635687|323|0.0597|spacer	MC	DEL	2635687	323	0.0597	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2636668|371|0.0635|spacer	MC	DEL	2636668	371	0.0635	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2638557|323|0.0556|spacer	MC	DEL	2638557	323	0.0556	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2747846|922|0.2353|spacer	MC	INS	2747846	922	0.2353	spacer	INS_align_to_downloaded_TCAST	0.0000	18	no
+MC|DEL|2755549|362|0.0225|spacer	MC	DEL	2755549	362	0.0225	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2757402|361|0.0385|spacer	MC	INS	2757402	361	0.0385	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|DEL|2758748|218|0.0326|spacer	MC	DEL	2758748	218	0.0326	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2758971|103|0.0225|spacer	MC	DEL	2758971	103	0.0225	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2765866|359|0.0602|spacer	MC	INS	2765866	359	0.0602	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|INS|2766818|381|0.0250|spacer	MC	INS	2766818	381	0.0250	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+MC|INS|2767636|747|0.0250|spacer	MC	INS	2767636	747	0.0250	spacer	INS_align_to_downloaded_TCAST	1.0000	15	yes
+MC|INS|2769444|322|0.0506|spacer	MC	INS	2769444	322	0.0506	spacer	INS_align_to_downloaded_TCAST	1.0000	6	yes
+MC|INS|2769717|360|0.1154|spacer	MC	INS	2769717	360	0.1154	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|INS|2770668|116|0.1806|spacer	MC	INS	2770668	116	0.1806	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MC|DEL|2770967|67|0.0241|spacer	MC	DEL	2770967	67	0.0241	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2771482|60|0.2055|spacer	MC	INS	2771482	60	0.2055	spacer	INS_align_to_downloaded_TCAST	1.0000	1	yes
+MC|DEL|2771923|372|0.0250|spacer	MC	DEL	2771923	372	0.0250	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2772070|246|0.2055|spacer	MC	INS	2772070	246	0.2055	spacer	INS_align_to_downloaded_TCAST	0.8000	5	yes
+MC|DEL|2773768|207|0.2535|spacer	MC	DEL	2773768	207	0.2535	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|2777173|358|0.0519|spacer	MC	DEL	2777173	358	0.0519	spacer	DEL_annotation_overlap	0.0000		no
+MC|INS|2778275|65|0.0448|spacer	MC	INS	2778275	65	0.0448	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+MC|INS|2778600|77|0.0308|spacer	MC	INS	2778600	77	0.0308	spacer	INS_align_to_downloaded_TCAST	0.0000	2	no
+MC|INS|2778804|381|0.0308|spacer	MC	INS	2778804	381	0.0308	spacer	INS_align_to_downloaded_TCAST	0.1250	8	no
+MC|DEL|2779958|532000|0.0299|spacer	MC	DEL	2779958	532000	0.0299	spacer	DEL_annotation_overlap	0.5398		yes
+MC|DEL|2809903|361|0.0175|spacer	MC	DEL	2809903	361	0.0175	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2811797|304|0.0268|spacer	MC	DEL	2811797	304	0.0268	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2813283|421|0.0333|spacer	MC	INS	2813283	421	0.0333	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+MC|DEL|2814430|332|0.0306|spacer	MC	DEL	2814430	332	0.0306	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2815697|330|0.0341|spacer	MC	DEL	2815697	330	0.0341	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2819547|361|0.0282|spacer	MC	INS	2819547	361	0.0282	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|DEL|2819934|364|0.0247|spacer	MC	DEL	2819934	364	0.0247	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2825813|360|0.0217|spacer	MC	DEL	2825813	360	0.0217	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2826509|377|0.0430|spacer	MC	DEL	2826509	377	0.0430	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2827662|359|0.0316|spacer	MC	DEL	2827662	359	0.0316	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2828323|376|0.0316|spacer	MC	DEL	2828323	376	0.0316	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2831356|348|0.0962|spacer	MC	DEL	2831356	348	0.0962	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2832850|375|0.1058|spacer	MC	DEL	2832850	375	0.1058	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2833861|292|0.0784|spacer	MC	DEL	2833861	292	0.0784	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2834219|679|0.0860|spacer	MC	DEL	2834219	679	0.0860	spacer	DEL_annotation_overlap	0.9779		yes
+MC|DEL|2834239|151|0.0333|spacer	MC	DEL	2834239	151	0.0333	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2835116|271|0.0957|spacer	MC	DEL	2835116	271	0.0957	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2835144|362|0.0290|spacer	MC	INS	2835144	362	0.0290	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|DEL|2835236|1085|0.0225|spacer	MC	DEL	2835236	1085	0.0225	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2836613|331|0.0808|spacer	MC	DEL	2836613	331	0.0808	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2836627|730|0.0211|spacer	MC	DEL	2836627	730	0.0211	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2839220|377|0.0404|spacer	MC	DEL	2839220	377	0.0404	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2857165|340|0.0196|spacer	MC	DEL	2857165	340	0.0196	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2859624|231|0.0204|spacer	MC	DEL	2859624	231	0.0204	spacer	DEL_annotation_overlap	0.0303		no
+MC|INS|2927485|78|0.0370|spacer	MC	INS	2927485	78	0.0370	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MC|INS|2927660|129|0.0364|spacer	MC	INS	2927660	129	0.0364	spacer	INS_align_to_downloaded_TCAST	1.0000	3	yes
+MC|DEL|2928915|407|0.0548|spacer	MC	DEL	2928915	407	0.0548	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2930829|989|0.0533|spacer	MC	DEL	2930829	989	0.0533	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2930926|114|0.0508|spacer	MC	INS	2930926	114	0.0508	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MC|DEL|2932080|252|0.0617|spacer	MC	DEL	2932080	252	0.0617	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2933478|275|0.0482|spacer	MC	DEL	2933478	275	0.0482	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2934053|368|0.1429|spacer	MC	DEL	2934053	368	0.1429	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2935578|2471|0.9815|spacer	MC	INS	2935578	2471	0.9815	spacer	INS_align_to_downloaded_TCAST	0.0000	49	no
+MC|DEL|2935699|323|0.0702|spacer	MC	DEL	2935699	323	0.0702	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2937597|376|0.0351|spacer	MC	INS	2937597	376	0.0351	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+MC|INS|2937715|2470|0.9828|spacer	MC	INS	2937715	2470	0.9828	spacer	INS_align_to_downloaded_TCAST	0.0000	49	no
+MC|DEL|2940543|369|0.0247|spacer	MC	DEL	2940543	369	0.0247	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2955937|279|0.0588|spacer	MC	INS	2955937	279	0.0588	spacer	INS_align_to_downloaded_TCAST	0.3333	6	no
+MC|INS|2956516|84|0.0566|spacer	MC	INS	2956516	84	0.0566	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MC|DEL|2960448|311|0.0370|spacer	MC	DEL	2960448	311	0.0370	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|2960917|238|0.0566|spacer	MC	DEL	2960917	238	0.0566	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|2962140|84|0.0417|spacer	MC	DEL	2962140	84	0.0417	spacer	DEL_annotation_overlap	0.0000		no
+MC|INS|2963786|59|0.0541|spacer	MC	INS	2963786	59	0.0541	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+MC|DEL|2974406|55|0.0274|spacer	MC	DEL	2974406	55	0.0274	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|2975084|114|0.0429|spacer	MC	DEL	2975084	114	0.0429	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|2975395|2336|0.0323|spacer	MC	INS	2975395	2336	0.0323	spacer	INS_align_to_downloaded_TCAST	0.9787	47	yes
+MC|INS|3005487|90|0.1053|spacer	MC	INS	3005487	90	0.1053	spacer	INS_align_to_downloaded_TCAST	0.0000	2	no
+MC|INS|3005775|1607|0.1081|spacer	MC	INS	3005775	1607	0.1081	spacer	INS_align_to_downloaded_TCAST	0.0000	32	no
+MC|DEL|3019603|1114|0.2162|spacer	MC	DEL	3019603	1114	0.2162	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|3126268|376|0.0270|spacer	MC	INS	3126268	376	0.0270	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+MC|INS|3126685|58|0.0385|spacer	MC	INS	3126685	58	0.0385	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+MC|DEL|3129058|328|0.0345|spacer	MC	DEL	3129058	328	0.0345	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|3129991|315|0.0250|spacer	MC	INS	3129991	315	0.0250	spacer	INS_align_to_downloaded_TCAST	1.0000	6	yes
+MC|INS|3130483|375|0.0256|spacer	MC	INS	3130483	375	0.0256	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+MC|DEL|3131850|1483|0.0222|spacer	MC	DEL	3131850	1483	0.0222	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|3132644|361|0.0533|spacer	MC	INS	3132644	361	0.0533	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|INS|3134497|786|0.0541|spacer	MC	INS	3134497	786	0.0541	spacer	INS_align_to_downloaded_TCAST	0.9375	16	yes
+MC|INS|3135036|239|0.0563|spacer	MC	INS	3135036	239	0.0563	spacer	INS_align_to_downloaded_TCAST	1.0000	5	yes
+MC|DEL|3136342|225|0.0526|spacer	MC	DEL	3136342	225	0.0526	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|3136897|232|0.0571|spacer	MC	DEL	3136897	232	0.0571	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|3139826|75|0.0656|spacer	MC	DEL	3139826	75	0.0656	spacer	DEL_annotation_overlap	0.0000		no
+MC|INS|3155462|111|0.1176|spacer	MC	INS	3155462	111	0.1176	spacer	INS_align_to_downloaded_TCAST	0.0000	2	no
+MC|INS|3156974|54|0.1000|spacer	MC	INS	3156974	54	0.1000	spacer	INS_align_to_downloaded_TCAST	0.0000	1	no
+MC|DEL|3157457|62|0.0860|spacer	MC	DEL	3157457	62	0.0860	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|3227136|1115|0.6000|spacer	MC	DEL	3227136	1115	0.6000	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|3281904|738|0.5691|spacer	MC	DEL	3281904	738	0.5691	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|3304169|214510|0.0183|spacer	MC	DEL	3304169	214510	0.0183	spacer	DEL_annotation_overlap	0.5220		yes
+MC|DEL|3391534|377|0.0449|spacer	MC	DEL	3391534	377	0.0449	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|3393728|739|0.0192|spacer	MC	DEL	3393728	739	0.0192	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|3395975|376|0.0227|spacer	MC	INS	3395975	376	0.0227	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+MC|INS|3397812|114|0.0562|spacer	MC	INS	3397812	114	0.0562	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MC|DEL|3398052|362|0.0485|spacer	MC	DEL	3398052	362	0.0485	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|3400310|362|0.0202|spacer	MC	DEL	3400310	362	0.0202	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|3401043|360|0.0680|spacer	MC	DEL	3401043	360	0.0680	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|3403454|159|0.0213|spacer	MC	DEL	3403454	159	0.0213	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|3403982|376|0.0396|spacer	MC	DEL	3403982	376	0.0396	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|3518623|359|0.0417|spacer	MC	INS	3518623	359	0.0417	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|INS|3518911|922|0.2394|spacer	MC	INS	3518911	922	0.2394	spacer	INS_align_to_downloaded_TCAST	0.0000	18	no
+MC|INS|3521228|362|0.0303|spacer	MC	INS	3521228	362	0.0303	spacer	INS_align_to_downloaded_TCAST	1.0000	7	yes
+MC|DEL|3544656|362|0.0215|spacer	MC	DEL	3544656	362	0.0215	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|3582019|362|0.1282|spacer	MC	DEL	3582019	362	0.1282	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|3582578|85|0.0609|spacer	MC	DEL	3582578	85	0.0609	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|3582820|2471|0.8396|spacer	MC	DEL	3582820	2471	0.8396	spacer	DEL_annotation_overlap	0.0004		no
+MC|INS|3582820|144|0.2202|spacer	MC	INS	3582820	144	0.2202	spacer	INS_align_to_downloaded_TCAST	0.6667	3	yes
+MC|INS|3585291|185|0.3250|spacer	MC	INS	3585291	185	0.3250	spacer	INS_align_to_downloaded_TCAST	1.0000	4	yes
+MC|INS|3586222|376|0.0741|spacer	MC	INS	3586222	376	0.0741	spacer	INS_align_to_downloaded_TCAST	1.0000	8	yes
+MC|DEL|3613430|334|0.0230|spacer	MC	DEL	3613430	334	0.0230	spacer	DEL_annotation_overlap	1.0000		yes
+MC|DEL|3625744|965|0.0800|spacer	MC	DEL	3625744	965	0.0800	spacer	DEL_annotation_overlap	0.0000		no
+MC|INS|3631964|210|0.0333|spacer	MC	INS	3631964	210	0.0333	spacer	INS_align_to_downloaded_TCAST	0.7500	4	yes
+MC|INS|3631964|80|0.0500|spacer	MC	INS	3631964	80	0.0500	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MC|INS|3632235|106|0.0333|spacer	MC	INS	3632235	106	0.0333	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MC|DEL|3637808|88|0.0351|spacer	MC	DEL	3637808	88	0.0351	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|3657949|361|0.0241|spacer	MC	DEL	3657949	361	0.0241	spacer	DEL_annotation_overlap	1.0000		yes
+MC|INS|3661130|85|0.0247|spacer	MC	INS	3661130	85	0.0247	spacer	INS_align_to_downloaded_TCAST	1.0000	2	yes
+MC|DEL|3741495|112|0.0211|spacer	MC	DEL	3741495	112	0.0211	spacer	DEL_annotation_overlap	0.0000		no
+MC|DEL|3954627|387|0.1818|arm	MC	DEL	3954627	387	0.1818	arm	DEL_annotation_overlap	0.0000		no
+MC|INS|4069473|922|0.1479|arm	MC	INS	4069473	922	0.1479	arm	INS_align_to_downloaded_TCAST	0.0000	18	no
+MC|INS|4076657|963|0.1856|arm	MC	INS	4076657	963	0.1856	arm	INS_align_to_downloaded_TCAST	0.0000	19	no
+MC|INS|4286655|55|0.5000|arm	MC	INS	4286655	55	0.5000	arm	INS_align_to_downloaded_TCAST	0.0000	1	no
+MC|DEL|5302065|2715|0.0326|arm	MC	DEL	5302065	2715	0.0326	arm	DEL_annotation_overlap	0.0000		no
+MC|DEL|5311040|6049|0.0179|arm	MC	DEL	5311040	6049	0.0179	arm	DEL_annotation_overlap	0.0000		no
+MC|DEL|5313922|91|0.2952|arm	MC	DEL	5313922	91	0.2952	arm	DEL_annotation_overlap	0.0000		no
+MC|DEL|5316633|2932|0.0192|arm	MC	DEL	5316633	2932	0.0192	arm	DEL_annotation_overlap	0.0000		no
+MC|DEL|5319914|50|0.0163|arm	MC	DEL	5319914	50	0.0163	arm	DEL_annotation_overlap	0.0000		no
+MC|INS|5319914|375|0.0226|arm	MC	INS	5319914	375	0.0226	arm	INS_align_to_downloaded_TCAST	0.0000	8	no
+MC|INS|5322593|98|0.0451|arm	MC	INS	5322593	98	0.0451	arm	INS_align_to_downloaded_TCAST	0.0000	2	no
+MC|INS|5322945|517|0.0472|arm	MC	INS	5322945	517	0.0472	arm	INS_align_to_downloaded_TCAST	0.0000	10	no
+MC|DEL|5329030|3982|0.0809|arm	MC	DEL	5329030	3982	0.0809	arm	DEL_annotation_overlap	0.0000		no
+MC|DEL|5329982|57|0.2890|arm	MC	DEL	5329982	57	0.2890	arm	DEL_annotation_overlap	0.0000		no
+MC|DEL|5330886|52|0.2862|arm	MC	DEL	5330886	52	0.2862	arm	DEL_annotation_overlap	0.0000		no
+MC|DEL|5335526|63|0.2118|arm	MC	DEL	5335526	63	0.2118	arm	DEL_annotation_overlap	0.0000		no

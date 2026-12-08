@@ -1,0 +1,6 @@
+block	gene1	gene2	ka_NG86	ks_NG86	ka_YN00	ks_YN00	source
+2	ourY_TcasY_000077	ncbi_LOC135265239	0.0	0.0	-0.0	0.0	collinear block
+2	ourY_TcasY_000099	ncbi_LOC107398808	0.0276	0.0509	0.0273	0.0531	collinear block
+2	ourY_TcasY_000133	ncbi_LOC103314239	0.0	0.0021	-0.0	0.0016	collinear block
+2	ourY_TcasY_000138	ncbi_LOC655395	0.0393	0.141	0.0363	0.2071	collinear block
+2	ourY_TcasY_000139	ncbi_LOC103312347	0.0	0.0	-0.0	0.0	collinear block

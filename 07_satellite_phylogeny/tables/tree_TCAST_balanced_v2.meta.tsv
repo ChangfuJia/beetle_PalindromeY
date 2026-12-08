@@ -1,0 +1,3608 @@
+tip	chrom	representative	group_size	y_location	in_random_300
+t00000	Y	Y_hap2_backbone_hap1:2322085-2322455	2	middle	True
+t00001	Y	Y_hap2_backbone_hap1:1835583-1835962	1	middle	True
+t00002	Y	Y_hap2_backbone_hap1:2522417-2522800	1	middle	True
+t00003	Y	Y_hap2_backbone_hap1:3264246-3264593	1	middle	True
+t00004	Y	Y_hap2_backbone_hap1:1573353-1573717	1	middle	True
+t00005	Y	Y_hap2_backbone_hap1:1640333-1640696	1	middle	True
+t00006	Y	Y_hap2_backbone_hap1:3829923-3830282	1	middle	True
+t00007	Y	Y_hap2_backbone_hap1:2906989-2907327	1	middle	True
+t00008	Y	Y_hap2_backbone_hap1:1686579-1686954	1	middle	True
+t00009	Y	Y_hap2_backbone_hap1:2410132-2410496	1	middle	True
+t00010	Y	Y_hap2_backbone_hap1:3058872-3059250	1	middle	True
+t00011	Y	Y_hap2_backbone_hap1:1593977-1594330	1	middle	True
+t00012	Y	Y_hap2_backbone_hap1:2832394-2832762	1	middle	True
+t00013	Y	Y_hap2_backbone_hap1:2008694-2009027	1	middle	True
+t00014	Y	Y_hap2_backbone_hap1:1528796-1529185	1	middle	True
+t00015	Y	Y_hap2_backbone_hap1:1669095-1669429	1	middle	True
+t00016	Y	Y_hap2_backbone_hap1:2608922-2609289	1	middle	True
+t00017	Y	Y_hap2_backbone_hap1:2578083-2578452	1	middle	True
+t00018	Y	Y_hap2_backbone_hap1:1622965-1623313	1	middle	True
+t00019	Y	Y_hap2_backbone_hap1:2055737-2056113	1	middle	True
+t00020	Y	Y_hap2_backbone_hap1:1681606-1681972	1	middle	True
+t00021	Y	Y_hap2_backbone_hap1:2938447-2938821	1	middle	True
+t00022	Y	Y_hap2_backbone_hap1:2593397-2593746	1	middle	True
+t00023	Y	Y_hap2_backbone_hap1:1595797-1596164	1	middle	True
+t00024	Y	Y_hap2_backbone_hap1:3842776-3843175	1	right	True
+t00025	Y	Y_hap2_backbone_hap1:2991328-2991645	1	middle	True
+t00026	Y	Y_hap2_backbone_hap1:1778796-1779130	1	middle	True
+t00027	Y	Y_hap2_backbone_hap1:2021461-2021829	4	middle	True
+t00028	Y	Y_hap2_backbone_hap1:3202785-3203161	1	middle	True
+t00029	Y	Y_hap2_backbone_hap1:3173783-3174111	1	middle	True
+t00030	Y	Y_hap2_backbone_hap1:1602270-1602646	1	left	True
+t00031	Y	Y_hap2_backbone_hap1:3025353-3025720	1	middle	True
+t00032	Y	Y_hap2_backbone_hap1:3063633-3063998	1	middle	True
+t00033	Y	Y_hap2_backbone_hap1:2525228-2525596	1	middle	True
+t00034	Y	Y_hap2_backbone_hap1:1575492-1575859	1	middle	True
+t00035	Y	Y_hap2_backbone_hap1:2018111-2018497	1	middle	True
+t00036	Y	Y_hap2_backbone_hap1:1570335-1570757	1	left	True
+t00037	Y	Y_hap2_backbone_hap1:2951032-2951401	1	middle	True
+t00038	Y	Y_hap2_backbone_hap1:1794813-1795201	1	middle	True
+t00039	Y	Y_hap2_backbone_hap1:2195888-2196251	1	middle	True
+t00040	Y	Y_hap2_backbone_hap1:2584766-2585113	1	middle	True
+t00041	Y	Y_hap2_backbone_hap1:1821015-1821353	1	middle	True
+t00042	Y	Y_hap2_backbone_hap1:2914566-2914936	1	middle	True
+t00043	Y	Y_hap2_backbone_hap1:1740512-1740859	1	middle	True
+t00044	Y	Y_hap2_backbone_hap1:3014507-3014867	1	middle	True
+t00045	Y	Y_hap2_backbone_hap1:2242170-2242559	1	middle	True
+t00046	Y	Y_hap2_backbone_hap1:2973827-2974151	1	middle	True
+t00047	Y	Y_hap2_backbone_hap1:3800239-3800612	1	right	True
+t00048	Y	Y_hap2_backbone_hap1:3389203-3389570	1	middle	True
+t00049	Y	Y_hap2_backbone_hap1:1909498-1909889	1	middle	True
+t00050	Y	Y_hap2_backbone_hap1:1701163-1701539	1	middle	True
+t00051	Y	Y_hap2_backbone_hap1:3057045-3057409	1	middle	True
+t00052	Y	Y_hap2_backbone_hap1:3014868-3015235	2	middle	True
+t00053	Y	Y_hap2_backbone_hap1:3216176-3216540	1	middle	True
+t00054	Y	Y_hap2_backbone_hap1:1927487-1927810	1	middle	True
+t00055	Y	Y_hap2_backbone_hap1:2421432-2421764	1	middle	True
+t00056	Y	Y_hap2_backbone_hap1:1691582-1691911	1	middle	True
+t00057	Y	Y_hap2_backbone_hap1:2932297-2932741	1	middle	True
+t00058	Y	Y_hap2_backbone_hap1:3468934-3469288	1	middle	True
+t00059	Y	Y_hap2_backbone_hap1:1603760-1604127	1	left	True
+t00060	Y	Y_hap2_backbone_hap1:2982319-2982669	1	middle	True
+t00061	Y	Y_hap2_backbone_hap1:1596528-1596892	1	middle	True
+t00062	Y	Y_hap2_backbone_hap1:3159264-3159640	1	middle	True
+t00063	Y	Y_hap2_backbone_hap1:1992802-1993190	2	middle	True
+t00064	Y	Y_hap2_backbone_hap1:2813523-2813969	1	middle	True
+t00065	Y	Y_hap2_backbone_hap1:3386696-3387057	1	middle	True
+t00066	Y	Y_hap2_backbone_hap1:2900636-2901012	1	middle	True
+t00067	Y	Y_hap2_backbone_hap1:2599025-2599371	1	middle	True
+t00068	Y	Y_hap2_backbone_hap1:3682813-3683185	1	middle	True
+t00069	Y	Y_hap2_backbone_hap1:2287157-2287587	1	middle	True
+t00070	Y	Y_hap2_backbone_hap1:2686091-2686458	1	middle	True
+t00071	Y	Y_hap2_backbone_hap1:2666804-2667180	1	middle	True
+t00072	Y	Y_hap2_backbone_hap1:2403208-2403577	1	middle	True
+t00073	Y	Y_hap2_backbone_hap1:2221918-2222288	1	middle	True
+t00074	Y	Y_hap2_backbone_hap1:2087394-2087773	1	middle	True
+t00075	Y	Y_hap2_backbone_hap1:3743919-3744287	1	right	True
+t00076	Y	Y_hap2_backbone_hap1:1908036-1908405	1	middle	True
+t00077	Y	Y_hap2_backbone_hap1:3421526-3421895	1	middle	True
+t00078	Y	Y_hap2_backbone_hap1:3688660-3689036	1	right	True
+t00079	Y	Y_hap2_backbone_hap1:2080796-2081163	1	middle	True
+t00080	Y	Y_hap2_backbone_hap1:1662943-1663288	1	middle	True
+t00081	Y	Y_hap2_backbone_hap1:3020619-3020940	1	middle	True
+t00082	Y	Y_hap2_backbone_hap1:2223395-2223764	1	middle	True
+t00083	Y	Y_hap2_backbone_hap1:2884914-2885322	1	middle	True
+t00084	Y	Y_hap2_backbone_hap1:2811081-2811448	1	middle	True
+t00085	Y	Y_hap2_backbone_hap1:2362938-2363285	1	middle	True
+t00086	Y	Y_hap2_backbone_hap1:3521131-3521464	1	middle	True
+t00087	Y	Y_hap2_backbone_hap1:2650832-2651204	1	middle	True
+t00088	Y	Y_hap2_backbone_hap1:2191592-2191911	1	middle	True
+t00089	Y	Y_hap2_backbone_hap1:3123106-3123493	1	middle	True
+t00090	Y	Y_hap2_backbone_hap1:1641448-1641815	1	middle	True
+t00091	Y	Y_hap2_backbone_hap1:1740860-1741222	1	middle	True
+t00092	Y	Y_hap2_backbone_hap1:2838942-2839311	1	middle	True
+t00093	Y	Y_hap2_backbone_hap1:1861193-1861563	2	middle	True
+t00094	Y	Y_hap2_backbone_hap1:3621172-3621538	1	middle	True
+t00095	Y	Y_hap2_backbone_hap1:2360932-2361278	1	middle	True
+t00096	Y	Y_hap2_backbone_hap1:1837655-1838039	1	middle	True
+t00097	Y	Y_hap2_backbone_hap1:2770971-2771302	1	middle	True
+t00098	Y	Y_hap2_backbone_hap1:2589409-2589771	1	middle	True
+t00099	Y	Y_hap2_backbone_hap1:1531360-1531749	1	middle	True
+t00100	Y	Y_hap2_backbone_hap1:3334874-3335206	1	middle	True
+t00101	Y	Y_hap2_backbone_hap1:1654518-1654894	1	middle	True
+t00102	Y	Y_hap2_backbone_hap1:3648392-3648771	1	middle	True
+t00103	Y	Y_hap2_backbone_hap1:2952752-2953121	1	middle	True
+t00104	Y	Y_hap2_backbone_hap1:3018809-3019134	1	middle	True
+t00105	Y	Y_hap2_backbone_hap1:3705047-3705353	1	right	True
+t00106	Y	Y_hap2_backbone_hap1:3804246-3804628	1	middle	True
+t00107	Y	Y_hap2_backbone_hap1:2286061-2286431	1	middle	True
+t00108	Y	Y_hap2_backbone_hap1:2357991-2358393	1	middle	True
+t00109	Y	Y_hap2_backbone_hap1:3414859-3415234	1	middle	True
+t00110	Y	Y_hap2_backbone_hap1:2376766-2377158	1	middle	True
+t00111	Y	Y_hap2_backbone_hap1:3077204-3077532	1	middle	True
+t00112	Y	Y_hap2_backbone_hap1:2813970-2814337	1	middle	True
+t00113	Y	Y_hap2_backbone_hap1:3053731-3054079	1	middle	True
+t00114	Y	Y_hap2_backbone_hap1:3748802-3749116	1	right	True
+t00115	Y	Y_hap2_backbone_hap1:2671390-2671767	1	middle	True
+t00116	Y	Y_hap2_backbone_hap1:1621117-1621504	1	middle	True
+t00117	Y	Y_hap2_backbone_hap1:1685882-1686244	1	middle	True
+t00118	Y	Y_hap2_backbone_hap1:2147268-2147594	1	middle	True
+t00119	Y	Y_hap2_backbone_hap1:2703267-2703630	1	middle	True
+t00120	Y	Y_hap2_backbone_hap1:3417828-3418195	1	middle	True
+t00121	Y	Y_hap2_backbone_hap1:3309934-3310303	1	middle	True
+t00122	Y	Y_hap2_backbone_hap1:1607117-1607482	2	left+right	True
+t00123	Y	Y_hap2_backbone_hap1:1600180-1600546	1	left	True
+t00124	Y	Y_hap2_backbone_hap1:3524353-3524722	1	middle	True
+t00125	Y	Y_hap2_backbone_hap1:3425230-3425589	1	middle	True
+t00126	Y	Y_hap2_backbone_hap1:2272374-2272701	1	middle	True
+t00127	Y	Y_hap2_backbone_hap1:3232167-3232532	1	middle	True
+t00128	Y	Y_hap2_backbone_hap1:3026831-3027193	1	middle	True
+t00129	Y	Y_hap2_backbone_hap1:3388139-3388514	1	middle	True
+t00130	Y	Y_hap2_backbone_hap1:3831051-3831415	1	middle	True
+t00131	Y	Y_hap2_backbone_hap1:2637864-2638230	1	middle	True
+t00132	Y	Y_hap2_backbone_hap1:2184140-2184439	1	middle	True
+t00133	Y	Y_hap2_backbone_hap1:3477575-3477962	1	middle	True
+t00134	Y	Y_hap2_backbone_hap1:2479742-2480108	1	middle	True
+t00135	Y	Y_hap2_backbone_hap1:3335207-3335596	1	middle	True
+t00136	Y	Y_hap2_backbone_hap1:2371710-2372030	1	middle	True
+t00137	Y	Y_hap2_backbone_hap1:1494882-1495239	1	middle	True
+t00138	Y	Y_hap2_backbone_hap1:2679907-2680283	1	middle	True
+t00139	Y	Y_hap2_backbone_hap1:2384752-2385141	1	middle	True
+t00140	Y	Y_hap2_backbone_hap1:1866738-1867105	1	middle	True
+t00141	Y	Y_hap2_backbone_hap1:3126039-3126408	1	middle	True
+t00142	Y	Y_hap2_backbone_hap1:1738578-1738923	1	middle	True
+t00143	Y	Y_hap2_backbone_hap1:2809240-2809607	1	middle	True
+t00144	Y	Y_hap2_backbone_hap1:1595428-1595796	1	middle	True
+t00145	Y	Y_hap2_backbone_hap1:2422497-2422873	2	middle	True
+t00146	Y	Y_hap2_backbone_hap1:3654385-3654756	1	middle	True
+t00147	Y	Y_hap2_backbone_hap1:2190922-2191270	1	middle	True
+t00148	Y	Y_hap2_backbone_hap1:1787975-1788309	1	middle	True
+t00149	Y	Y_hap2_backbone_hap1:3553082-3553444	1	middle	True
+t00150	Y	Y_hap2_backbone_hap1:2086279-2086654	1	middle	True
+t00151	Y	Y_hap2_backbone_hap1:2527359-2527760	1	middle	True
+t00152	Y	Y_hap2_backbone_hap1:2491949-2492318	1	middle	True
+t00153	Y	Y_hap2_backbone_hap1:1659976-1660321	1	middle	True
+t00154	Y	Y_hap2_backbone_hap1:1863724-1864156	2	middle	True
+t00155	Y	Y_hap2_backbone_hap1:2651205-2651552	1	middle	True
+t00156	Y	Y_hap2_backbone_hap1:2539002-2539418	1	middle	True
+t00157	Y	Y_hap2_backbone_hap1:2934876-2935241	2	middle	True
+t00158	Y	Y_hap2_backbone_hap1:2169211-2169571	1	middle	True
+t00159	Y	Y_hap2_backbone_hap1:1809291-1809686	1	middle	True
+t00160	Y	Y_hap2_backbone_hap1:3805723-3806053	1	right	True
+t00161	Y	Y_hap2_backbone_hap1:2603887-2604263	1	middle	True
+t00162	Y	Y_hap2_backbone_hap1:2936259-2936635	1	middle	True
+t00163	Y	Y_hap2_backbone_hap1:2169941-2170302	1	middle	True
+t00164	Y	Y_hap2_backbone_hap1:3432882-3433246	1	middle	True
+t00165	Y	Y_hap2_backbone_hap1:2574261-2574628	1	middle	True
+t00166	Y	Y_hap2_backbone_hap1:2397353-2397717	1	middle	True
+t00167	Y	Y_hap2_backbone_hap1:3390293-3390661	1	middle	True
+t00168	Y	Y_hap2_backbone_hap1:2434163-2434507	1	middle	True
+t00169	Y	Y_hap2_backbone_hap1:2040551-2040920	1	middle	True
+t00170	Y	Y_hap2_backbone_hap1:1835963-1836394	1	middle	True
+t00171	Y	Y_hap2_backbone_hap1:1664364-1664740	1	middle	True
+t00172	Y	Y_hap2_backbone_hap1:1901817-1902205	1	middle	True
+t00173	Y	Y_hap2_backbone_hap1:1836395-1836782	1	middle	True
+t00174	Y	Y_hap2_backbone_hap1:2042363-2042726	1	middle	True
+t00175	Y	Y_hap2_backbone_hap1:3278812-3279136	1	middle	True
+t00176	Y	Y_hap2_backbone_hap1:2044204-2044580	1	middle	True
+t00177	Y	Y_hap2_backbone_hap1:1449747-1450113	1	middle	True
+t00178	Y	Y_hap2_backbone_hap1:2763606-2763982	1	middle	True
+t00179	Y	Y_hap2_backbone_hap1:3862814-3863153	2	right	True
+t00180	Y	Y_hap2_backbone_hap1:3069134-3069502	1	middle	True
+t00181	Y	Y_hap2_backbone_hap1:1911982-1912317	2	middle	True
+t00182	Y	Y_hap2_backbone_hap1:2135287-2135694	1	middle	True
+t00183	Y	Y_hap2_backbone_hap1:2174916-2175282	1	middle	True
+t00184	Y	Y_hap2_backbone_hap1:1424289-1424693	1	left	True
+t00185	Y	Y_hap2_backbone_hap1:1823176-1823499	1	middle	True
+t00186	Y	Y_hap2_backbone_hap1:2905152-2905528	1	middle	True
+t00187	Y	Y_hap2_backbone_hap1:2415858-2416190	1	middle	True
+t00188	Y	Y_hap2_backbone_hap1:3124220-3124607	1	middle	True
+t00189	Y	Y_hap2_backbone_hap1:2992592-2992962	1	middle	True
+t00190	Y	Y_hap2_backbone_hap1:2298389-2298746	1	middle	True
+t00191	Y	Y_hap2_backbone_hap1:1781369-1781759	1	middle	True
+t00192	Y	Y_hap2_backbone_hap1:3404394-3404756	1	middle	True
+t00193	Y	Y_hap2_backbone_hap1:2844867-2845236	1	middle	True
+t00194	Y	Y_hap2_backbone_hap1:3142673-3143042	1	middle	True
+t00195	Y	Y_hap2_backbone_hap1:3270405-3270801	1	middle	True
+t00196	Y	Y_hap2_backbone_hap1:3372494-3372851	1	middle	True
+t00197	Y	Y_hap2_backbone_hap1:3555587-3555934	1	middle	True
+t00198	Y	Y_hap2_backbone_hap1:1588114-1588480	1	middle	True
+t00199	Y	Y_hap2_backbone_hap1:2672137-2672507	1	middle	True
+t00200	Y	Y_hap2_backbone_hap1:3387058-3387399	1	middle	True
+t00201	Y	Y_hap2_backbone_hap1:3751752-3752058	1	middle	True
+t00202	Y	Y_hap2_backbone_hap1:2972362-2972749	1	middle	True
+t00203	Y	Y_hap2_backbone_hap1:2494070-2494440	1	middle	True
+t00204	Y	Y_hap2_backbone_hap1:2527937-2528271	1	middle	True
+t00205	Y	Y_hap2_backbone_hap1:2529341-2529705	1	middle	True
+t00206	Y	Y_hap2_backbone_hap1:2496637-2497036	1	middle	True
+t00207	Y	Y_hap2_backbone_hap1:1701908-1702278	1	middle	True
+t00208	Y	Y_hap2_backbone_hap1:2757302-2757678	1	middle	True
+t00209	Y	Y_hap2_backbone_hap1:3208798-3209164	1	middle	True
+t00210	Y	Y_hap2_backbone_hap1:2536473-2536821	1	middle	True
+t00211	Y	Y_hap2_backbone_hap1:1602647-1603016	1	left	True
+t00212	Y	Y_hap2_backbone_hap1:1931655-1932024	2	middle	True
+t00213	Y	Y_hap2_backbone_hap1:1618927-1619287	1	middle	True
+t00214	Y	Y_hap2_backbone_hap1:1999497-1999844	1	middle	True
+t00215	Y	Y_hap2_backbone_hap1:2622380-2622728	1	middle	True
+t00216	Y	Y_hap2_backbone_hap1:1857022-1857444	1	middle	True
+t00217	Y	Y_hap2_backbone_hap1:1712935-1713305	1	middle	True
+t00218	Y	Y_hap2_backbone_hap1:2357655-2357990	1	middle	True
+t00219	Y	Y_hap2_backbone_hap1:3087262-3087587	1	middle	True
+t00220	Y	Y_hap2_backbone_hap1:1580070-1580446	1	middle	True
+t00221	Y	Y_hap2_backbone_hap1:1699294-1699628	1	middle	True
+t00222	Y	Y_hap2_backbone_hap1:264584-264920	1	arm	True
+t00223	Y	Y_hap2_backbone_hap1:3000615-3001008	1	middle	True
+t00224	Y	Y_hap2_backbone_hap1:2908082-2908402	1	middle	True
+t00225	Y	Y_hap2_backbone_hap1:1697913-1698289	1	middle	True
+t00226	Y	Y_hap2_backbone_hap1:2407165-2407537	1	middle	True
+t00227	Y	Y_hap2_backbone_hap1:3130006-3130378	1	middle	True
+t00228	Y	Y_hap2_backbone_hap1:1499331-1499700	1	left	True
+t00229	Y	Y_hap2_backbone_hap1:1629143-1629532	1	middle	True
+t00230	Y	Y_hap2_backbone_hap1:1997985-1998378	1	middle	True
+t00231	Y	Y_hap2_backbone_hap1:3130745-3131119	1	middle	True
+t00232	Y	Y_hap2_backbone_hap1:2429817-2430176	2	middle	True
+t00233	Y	Y_hap2_backbone_hap1:1827804-1828150	1	middle	True
+t00234	Y	Y_hap2_backbone_hap1:2093539-2093848	1	middle	True
+t00235	Y	Y_hap2_backbone_hap1:2372031-2372423	1	middle	True
+t00236	Y	Y_hap2_backbone_hap1:3089395-3089769	1	middle	True
+t00237	Y	Y_hap2_backbone_hap1:2407907-2408277	1	middle	True
+t00238	Y	Y_hap2_backbone_hap1:2703631-2704020	1	middle	True
+t00239	Y	Y_hap2_backbone_hap1:1777382-1777697	1	middle	True
+t00240	Y	Y_hap2_backbone_hap1:1735985-1736330	1	middle	True
+t00241	Y	Y_hap2_backbone_hap1:2769423-2769768	1	middle	True
+t00242	Y	Y_hap2_backbone_hap1:2686459-2686824	1	middle	True
+t00243	Y	Y_hap2_backbone_hap1:2755448-2755818	1	middle	True
+t00244	Y	Y_hap2_backbone_hap1:2760886-2761254	1	middle	True
+t00245	Y	Y_hap2_backbone_hap1:2277004-2277365	1	middle	True
+t00246	Y	Y_hap2_backbone_hap1:1668760-1669094	1	middle	True
+t00247	Y	Y_hap2_backbone_hap1:1698983-1699293	1	middle	True
+t00248	Y	Y_hap2_backbone_hap1:3586214-3586548	1	middle	True
+t00249	Y	Y_hap2_backbone_hap1:2361668-2361985	1	middle	True
+t00250	Y	Y_hap2_backbone_hap1:3556274-3556663	1	middle	True
+t00251	Y	Y_hap2_backbone_hap1:2138918-2139307	1	middle	True
+t00252	Y	Y_hap2_backbone_hap1:2752862-2753235	1	middle	True
+t00253	Y	Y_hap2_backbone_hap1:3857660-3858028	1	middle	True
+t00254	Y	Y_hap2_backbone_hap1:3406957-3407321	1	middle	True
+t00255	Y	Y_hap2_backbone_hap1:1855592-1856010	1	middle	True
+t00256	Y	Y_hap2_backbone_hap1:2845983-2846352	1	middle	True
+t00257	Y	Y_hap2_backbone_hap1:1495606-1495982	1	middle	True
+t00258	Y	Y_hap2_backbone_hap1:1991171-1991507	1	middle	True
+t00259	Y	Y_hap2_backbone_hap1:2889363-2889707	1	middle	True
+t00260	Y	Y_hap2_backbone_hap1:1824549-1824865	1	middle	True
+t00261	Y	Y_hap2_backbone_hap1:3403647-3404026	1	middle	True
+t00262	Y	Y_hap2_backbone_hap1:2918717-2919079	1	middle	True
+t00263	Y	Y_hap2_backbone_hap1:1501537-1501903	1	left	True
+t00264	Y	Y_hap2_backbone_hap1:3630226-3630563	1	middle	True
+t00265	Y	Y_hap2_backbone_hap1:2216313-2216733	1	middle	True
+t00266	Y	Y_hap2_backbone_hap1:3225557-3225920	1	middle	True
+t00267	Y	Y_hap2_backbone_hap1:1681973-1682342	1	middle	True
+t00268	Y	Y_hap2_backbone_hap1:3416342-3416711	1	middle	True
+t00269	Y	Y_hap2_backbone_hap1:2109338-2109684	1	middle	True
+t00270	Y	Y_hap2_backbone_hap1:2849313-2849681	1	middle	True
+t00271	Y	Y_hap2_backbone_hap1:2411984-2412351	1	middle	True
+t00272	Y	Y_hap2_backbone_hap1:1864873-1865234	1	middle	True
+t00273	Y	Y_hap2_backbone_hap1:2385142-2385472	1	middle	True
+t00274	Y	Y_hap2_backbone_hap1:3660884-3661197	1	middle	True
+t00275	Y	Y_hap2_backbone_hap1:2020724-2021094	1	middle	True
+t00276	Y	Y_hap2_backbone_hap1:2902305-2902637	1	middle	True
+t00277	Y	Y_hap2_backbone_hap1:2916031-2916393	1	middle	True
+t00278	Y	Y_hap2_backbone_hap1:3687179-3687546	1	right	True
+t00279	Y	Y_hap2_backbone_hap1:2823502-2823877	2	middle	True
+t00280	Y	Y_hap2_backbone_hap1:2331250-2331636	1	middle	True
+t00281	Y	Y_hap2_backbone_hap1:3211734-3212094	1	middle	True
+t00282	Y	Y_hap2_backbone_hap1:2021095-2021460	1	middle	True
+t00283	Y	Y_hap2_backbone_hap1:3129269-3129632	1	middle	True
+t00284	Y	Y_hap2_backbone_hap1:3784340-3784695	1	right	True
+t00285	Y	Y_hap2_backbone_hap1:3703619-3703985	1	right	True
+t00286	Y	Y_hap2_backbone_hap1:3630834-3631157	1	middle	True
+t00287	Y	Y_hap2_backbone_hap1:1944737-1945104	1	middle	True
+t00288	Y	Y_hap2_backbone_hap1:3775853-3776220	1	middle	True
+t00289	Y	Y_hap2_backbone_hap1:2053973-2054365	1	middle	True
+t00290	Y	Y_hap2_backbone_hap1:2536822-2537217	1	middle	True
+t00291	Y	Y_hap2_backbone_hap1:3770043-3770374	1	right	True
+t00292	Y	Y_hap2_backbone_hap1:2097193-2097570	2	middle	True
+t00293	Y	Y_hap2_backbone_hap1:1957477-1957853	1	middle	True
+t00294	Y	Y_hap2_backbone_hap1:2848208-2848574	1	middle	True
+t00295	Y	Y_hap2_backbone_hap1:2807790-2808157	1	middle	True
+t00296	Y	Y_hap2_backbone_hap1:1505009-1505378	1	left	True
+t00297	Y	Y_hap2_backbone_hap1:1503005-1503380	1	left	True
+t00298	Y	Y_hap2_backbone_hap1:3706393-3706761	1	right	True
+t00299	Y	Y_hap2_backbone_hap1:2171366-2171734	1	middle	True
+t00300	Y	Y_hap2_backbone_hap1:1419198-1419602	1	left	False
+t00301	Y	Y_hap2_backbone_hap1:1419603-1420007	1	left	False
+t00302	Y	Y_hap2_backbone_hap1:1420008-1420376	1	left	False
+t00303	Y	Y_hap2_backbone_hap1:1420377-1420745	1	left	False
+t00304	Y	Y_hap2_backbone_hap1:1420746-1421111	1	left	False
+t00305	Y	Y_hap2_backbone_hap1:1421112-1421476	1	left	False
+t00306	Y	Y_hap2_backbone_hap1:1421887-1422227	1	left	False
+t00307	Y	Y_hap2_backbone_hap1:1422228-1422567	1	left	False
+t00308	Y	Y_hap2_backbone_hap1:1422568-1422972	1	left	False
+t00309	Y	Y_hap2_backbone_hap1:1422973-1423377	1	left	False
+t00310	Y	Y_hap2_backbone_hap1:1423378-1423782	1	left	False
+t00311	Y	Y_hap2_backbone_hap1:1423783-1424187	1	left	False
+t00312	Y	Y_hap2_backbone_hap1:1424694-1425095	1	left	False
+t00313	Y	Y_hap2_backbone_hap1:1425096-1425497	1	left	False
+t00314	Y	Y_hap2_backbone_hap1:3862109-3862473	2	left+right	False
+t00315	Y	Y_hap2_backbone_hap1:1425863-1426227	1	left	False
+t00316	Y	Y_hap2_backbone_hap1:1426228-1426596	1	left	False
+t00317	Y	Y_hap2_backbone_hap1:1426597-1426964	1	left	False
+t00318	Y	Y_hap2_backbone_hap1:3860640-3861006	2	left+right	False
+t00319	Y	Y_hap2_backbone_hap1:1427333-1427699	1	left	False
+t00320	Y	Y_hap2_backbone_hap1:1428477-1428827	1	left	False
+t00321	Y	Y_hap2_backbone_hap1:1428828-1429202	1	left	False
+t00322	Y	Y_hap2_backbone_hap1:1429203-1429591	1	left	False
+t00323	Y	Y_hap2_backbone_hap1:1429592-1429942	1	left	False
+t00324	Y	Y_hap2_backbone_hap1:1441661-1442018	1	left	False
+t00325	Y	Y_hap2_backbone_hap1:1442019-1442399	1	left	False
+t00326	Y	Y_hap2_backbone_hap1:1442400-1442754	1	left	False
+t00327	Y	Y_hap2_backbone_hap1:1442755-1443133	1	left	False
+t00328	Y	Y_hap2_backbone_hap1:1443134-1443483	1	left	False
+t00329	Y	Y_hap2_backbone_hap1:1443484-1443796	1	left	False
+t00330	Y	Y_hap2_backbone_hap1:1443797-1444153	1	left	False
+t00331	Y	Y_hap2_backbone_hap1:1444154-1444532	1	left	False
+t00332	Y	Y_hap2_backbone_hap1:1444533-1444890	1	left	False
+t00333	Y	Y_hap2_backbone_hap1:1466374-1466701	1	left	False
+t00334	Y	Y_hap2_backbone_hap1:1466702-1467061	1	left	False
+t00335	Y	Y_hap2_backbone_hap1:1467062-1467421	1	left	False
+t00336	Y	Y_hap2_backbone_hap1:1467473-1467848	1	left	False
+t00337	Y	Y_hap2_backbone_hap1:1475172-1475532	1	left	False
+t00338	Y	Y_hap2_backbone_hap1:1476120-1476474	1	left	False
+t00339	Y	Y_hap2_backbone_hap1:1478314-1478694	1	left	False
+t00340	Y	Y_hap2_backbone_hap1:1478695-1479043	1	left	False
+t00341	Y	Y_hap2_backbone_hap1:1479044-1479430	1	left	False
+t00342	Y	Y_hap2_backbone_hap1:1479431-1479796	1	left	False
+t00343	Y	Y_hap2_backbone_hap1:1479797-1480161	1	left	False
+t00344	Y	Y_hap2_backbone_hap1:1480162-1480516	1	left	False
+t00345	Y	Y_hap2_backbone_hap1:1480517-1480887	1	left	False
+t00346	Y	Y_hap2_backbone_hap1:1480888-1481242	1	left	False
+t00347	Y	Y_hap2_backbone_hap1:1481243-1481617	1	left	False
+t00348	Y	Y_hap2_backbone_hap1:3800975-3801316	2	left+right	False
+t00349	Y	Y_hap2_backbone_hap1:1481960-1482321	2	left+right	False
+t00350	Y	Y_hap2_backbone_hap1:1482322-1482695	1	left	False
+t00351	Y	Y_hap2_backbone_hap1:1482696-1483041	1	left	False
+t00352	Y	Y_hap2_backbone_hap1:1485380-1485708	1	left	False
+t00353	Y	Y_hap2_backbone_hap1:1485709-1486039	2	left+right	False
+t00354	Y	Y_hap2_backbone_hap1:1486040-1486379	1	left	False
+t00355	Y	Y_hap2_backbone_hap1:1486380-1486756	1	left	False
+t00356	Y	Y_hap2_backbone_hap1:1486757-1487124	1	left	False
+t00357	Y	Y_hap2_backbone_hap1:1487125-1487493	1	left	False
+t00358	Y	Y_hap2_backbone_hap1:1487494-1487860	2	left+right	False
+t00359	Y	Y_hap2_backbone_hap1:1487861-1488230	1	left	False
+t00360	Y	Y_hap2_backbone_hap1:1497838-1498214	1	left	False
+t00361	Y	Y_hap2_backbone_hap1:1498215-1498592	1	left	False
+t00362	Y	Y_hap2_backbone_hap1:1498593-1498960	1	left	False
+t00363	Y	Y_hap2_backbone_hap1:1498961-1499330	1	left	False
+t00364	Y	Y_hap2_backbone_hap1:1499701-1500068	1	left	False
+t00365	Y	Y_hap2_backbone_hap1:1501169-1501536	1	left	False
+t00366	Y	Y_hap2_backbone_hap1:1501904-1502272	1	left	False
+t00367	Y	Y_hap2_backbone_hap1:1502273-1502641	1	left	False
+t00368	Y	Y_hap2_backbone_hap1:1503381-1503743	1	left	False
+t00369	Y	Y_hap2_backbone_hap1:1503744-1504120	1	left	False
+t00370	Y	Y_hap2_backbone_hap1:1504121-1504447	1	left	False
+t00371	Y	Y_hap2_backbone_hap1:1505379-1505745	1	left	False
+t00372	Y	Y_hap2_backbone_hap1:1505746-1506048	1	left	False
+t00373	Y	Y_hap2_backbone_hap1:1507837-1508198	1	left	False
+t00374	Y	Y_hap2_backbone_hap1:1508199-1508540	1	left	False
+t00375	Y	Y_hap2_backbone_hap1:1508541-1508866	1	left	False
+t00376	Y	Y_hap2_backbone_hap1:1509340-1509708	1	left	False
+t00377	Y	Y_hap2_backbone_hap1:1509709-1510077	1	left	False
+t00378	Y	Y_hap2_backbone_hap1:1510078-1510447	1	left	False
+t00379	Y	Y_hap2_backbone_hap1:1510448-1510816	1	left	False
+t00380	Y	Y_hap2_backbone_hap1:1510817-1511186	1	left	False
+t00381	Y	Y_hap2_backbone_hap1:1511187-1511555	1	left	False
+t00382	Y	Y_hap2_backbone_hap1:1511556-1511896	1	left	False
+t00383	Y	Y_hap2_backbone_hap1:1511897-1512237	1	left	False
+t00384	Y	Y_hap2_backbone_hap1:1512238-1512628	1	left	False
+t00385	Y	Y_hap2_backbone_hap1:1512629-1513018	1	left	False
+t00386	Y	Y_hap2_backbone_hap1:1513353-1513722	1	left	False
+t00387	Y	Y_hap2_backbone_hap1:1513723-1514092	1	left	False
+t00388	Y	Y_hap2_backbone_hap1:1522920-1523262	1	left	False
+t00389	Y	Y_hap2_backbone_hap1:1523263-1523618	1	left	False
+t00390	Y	Y_hap2_backbone_hap1:1523619-1524004	1	left	False
+t00391	Y	Y_hap2_backbone_hap1:1524005-1524355	1	left	False
+t00392	Y	Y_hap2_backbone_hap1:1525508-1525873	1	left	False
+t00393	Y	Y_hap2_backbone_hap1:1525874-1526222	1	left	False
+t00394	Y	Y_hap2_backbone_hap1:1526223-1526612	1	left	False
+t00395	Y	Y_hap2_backbone_hap1:1526613-1526960	1	left	False
+t00396	Y	Y_hap2_backbone_hap1:1526961-1527345	1	left	False
+t00397	Y	Y_hap2_backbone_hap1:1527707-1528050	1	left	False
+t00398	Y	Y_hap2_backbone_hap1:1528051-1528445	1	left	False
+t00399	Y	Y_hap2_backbone_hap1:1529895-1530284	1	left	False
+t00400	Y	Y_hap2_backbone_hap1:1530285-1530633	1	left	False
+t00401	Y	Y_hap2_backbone_hap1:1532098-1532487	1	left	False
+t00402	Y	Y_hap2_backbone_hap1:1532488-1532837	1	left	False
+t00403	Y	Y_hap2_backbone_hap1:1532838-1533227	1	left	False
+t00404	Y	Y_hap2_backbone_hap1:1533228-1533577	1	left	False
+t00405	Y	Y_hap2_backbone_hap1:1533578-1533957	1	left	False
+t00406	Y	Y_hap2_backbone_hap1:1537772-1538073	1	left	False
+t00407	Y	Y_hap2_backbone_hap1:1538074-1538435	1	left	False
+t00408	Y	Y_hap2_backbone_hap1:1538436-1538794	1	left	False
+t00409	Y	Y_hap2_backbone_hap1:1539142-1539504	1	left	False
+t00410	Y	Y_hap2_backbone_hap1:1539505-1539875	1	left	False
+t00411	Y	Y_hap2_backbone_hap1:1539876-1540244	1	left	False
+t00412	Y	Y_hap2_backbone_hap1:1540245-1540612	1	left	False
+t00413	Y	Y_hap2_backbone_hap1:1540613-1540980	1	left	False
+t00414	Y	Y_hap2_backbone_hap1:1540981-1541304	1	left	False
+t00415	Y	Y_hap2_backbone_hap1:1559143-1559501	1	left	False
+t00416	Y	Y_hap2_backbone_hap1:1559502-1559856	1	left	False
+t00417	Y	Y_hap2_backbone_hap1:1559857-1560211	1	left	False
+t00418	Y	Y_hap2_backbone_hap1:1560212-1560608	1	left	False
+t00419	Y	Y_hap2_backbone_hap1:1560609-1561004	1	left	False
+t00420	Y	Y_hap2_backbone_hap1:1568534-1568864	1	left	False
+t00421	Y	Y_hap2_backbone_hap1:1568865-1569236	1	left	False
+t00422	Y	Y_hap2_backbone_hap1:1569237-1569601	1	left	False
+t00423	Y	Y_hap2_backbone_hap1:1569602-1569973	1	left	False
+t00424	Y	Y_hap2_backbone_hap1:1569974-1570334	1	left	False
+t00425	Y	Y_hap2_backbone_hap1:1570946-1571271	1	left	False
+t00426	Y	Y_hap2_backbone_hap1:1571272-1571643	1	left	False
+t00427	Y	Y_hap2_backbone_hap1:1571644-1572008	1	left	False
+t00428	Y	Y_hap2_backbone_hap1:1572009-1572383	1	left	False
+t00429	Y	Y_hap2_backbone_hap1:1572384-1572742	1	left	False
+t00430	Y	Y_hap2_backbone_hap1:1572743-1573073	1	left	False
+t00431	Y	Y_hap2_backbone_hap1:1589960-1590317	1	left	False
+t00432	Y	Y_hap2_backbone_hap1:1590318-1590685	1	left	False
+t00433	Y	Y_hap2_backbone_hap1:1590686-1591025	1	left	False
+t00434	Y	Y_hap2_backbone_hap1:1591026-1591395	1	left	False
+t00435	Y	Y_hap2_backbone_hap1:1591396-1591759	1	left	False
+t00436	Y	Y_hap2_backbone_hap1:1591760-1592123	1	left	False
+t00437	Y	Y_hap2_backbone_hap1:1592124-1592490	1	left	False
+t00438	Y	Y_hap2_backbone_hap1:1592491-1592863	1	left	False
+t00439	Y	Y_hap2_backbone_hap1:1592864-1593235	1	left	False
+t00440	Y	Y_hap2_backbone_hap1:1593236-1593612	1	left	False
+t00441	Y	Y_hap2_backbone_hap1:1593613-1593976	1	left	False
+t00442	Y	Y_hap2_backbone_hap1:1599406-1599780	1	left	False
+t00443	Y	Y_hap2_backbone_hap1:1599781-1600179	1	left	False
+t00444	Y	Y_hap2_backbone_hap1:1600547-1600968	1	left	False
+t00445	Y	Y_hap2_backbone_hap1:1601153-1601531	1	left	False
+t00446	Y	Y_hap2_backbone_hap1:1601532-1601898	1	left	False
+t00447	Y	Y_hap2_backbone_hap1:1601899-1602269	1	left	False
+t00448	Y	Y_hap2_backbone_hap1:1603017-1603382	1	left	False
+t00449	Y	Y_hap2_backbone_hap1:1603383-1603759	1	left	False
+t00450	Y	Y_hap2_backbone_hap1:1604128-1604495	1	left	False
+t00451	Y	Y_hap2_backbone_hap1:3687547-3687923	2	left+right	False
+t00452	Y	Y_hap2_backbone_hap1:1604873-1605240	1	left	False
+t00453	Y	Y_hap2_backbone_hap1:1605241-1605611	2	left+right	False
+t00454	Y	Y_hap2_backbone_hap1:1605612-1605980	1	left	False
+t00455	Y	Y_hap2_backbone_hap1:1605981-1606405	1	left	False
+t00456	Y	Y_hap2_backbone_hap1:1606406-1606772	1	left	False
+t00457	Y	Y_hap2_backbone_hap1:1606773-1607116	1	left	False
+t00458	Y	Y_hap2_backbone_hap1:1609090-1609463	1	left	False
+t00459	Y	Y_hap2_backbone_hap1:1609603-1609956	1	left	False
+t00460	Y	Y_hap2_backbone_hap1:1632115-1632476	1	left	False
+t00461	Y	Y_hap2_backbone_hap1:3680884-3681205	1	right	False
+t00462	Y	Y_hap2_backbone_hap1:3683186-3683539	1	right	False
+t00463	Y	Y_hap2_backbone_hap1:3683680-3684050	1	right	False
+t00464	Y	Y_hap2_backbone_hap1:3685303-3685646	1	right	False
+t00465	Y	Y_hap2_backbone_hap1:3685647-3686013	1	right	False
+t00466	Y	Y_hap2_backbone_hap1:3686014-3686373	1	right	False
+t00467	Y	Y_hap2_backbone_hap1:3686374-3686807	1	right	False
+t00468	Y	Y_hap2_backbone_hap1:3687924-3688292	1	right	False
+t00469	Y	Y_hap2_backbone_hap1:3688293-3688659	1	right	False
+t00470	Y	Y_hap2_backbone_hap1:3689037-3689402	1	right	False
+t00471	Y	Y_hap2_backbone_hap1:3689403-3689772	1	right	False
+t00472	Y	Y_hap2_backbone_hap1:3689773-3690149	1	right	False
+t00473	Y	Y_hap2_backbone_hap1:3690150-3690520	1	right	False
+t00474	Y	Y_hap2_backbone_hap1:3690521-3690887	1	right	False
+t00475	Y	Y_hap2_backbone_hap1:3690888-3691266	1	right	False
+t00476	Y	Y_hap2_backbone_hap1:3691505-3691872	1	right	False
+t00477	Y	Y_hap2_backbone_hap1:3691873-3692239	1	right	False
+t00478	Y	Y_hap2_backbone_hap1:3692240-3692554	1	right	False
+t00479	Y	Y_hap2_backbone_hap1:3695896-3696231	1	right	False
+t00480	Y	Y_hap2_backbone_hap1:3696232-3696567	1	right	False
+t00481	Y	Y_hap2_backbone_hap1:3696916-3697348	1	right	False
+t00482	Y	Y_hap2_backbone_hap1:3697349-3697780	1	right	False
+t00483	Y	Y_hap2_backbone_hap1:3697781-3698144	1	right	False
+t00484	Y	Y_hap2_backbone_hap1:3698145-3698508	1	right	False
+t00485	Y	Y_hap2_backbone_hap1:3698509-3698863	1	right	False
+t00486	Y	Y_hap2_backbone_hap1:3698864-3699217	1	right	False
+t00487	Y	Y_hap2_backbone_hap1:3699218-3699566	1	right	False
+t00488	Y	Y_hap2_backbone_hap1:3699567-3699915	1	right	False
+t00489	Y	Y_hap2_backbone_hap1:3702883-3703251	1	right	False
+t00490	Y	Y_hap2_backbone_hap1:3703252-3703618	1	right	False
+t00491	Y	Y_hap2_backbone_hap1:3703986-3704354	1	right	False
+t00492	Y	Y_hap2_backbone_hap1:3704355-3704722	1	right	False
+t00493	Y	Y_hap2_backbone_hap1:3705354-3705659	1	right	False
+t00494	Y	Y_hap2_backbone_hap1:3705660-3706026	1	right	False
+t00495	Y	Y_hap2_backbone_hap1:3706027-3706392	1	right	False
+t00496	Y	Y_hap2_backbone_hap1:3706762-3707129	1	right	False
+t00497	Y	Y_hap2_backbone_hap1:3715676-3716072	1	right	False
+t00498	Y	Y_hap2_backbone_hap1:3716073-3716378	1	right	False
+t00499	Y	Y_hap2_backbone_hap1:3734881-3735187	1	right	False
+t00500	Y	Y_hap2_backbone_hap1:3735188-3735494	1	right	False
+t00501	Y	Y_hap2_backbone_hap1:3735495-3735862	1	right	False
+t00502	Y	Y_hap2_backbone_hap1:3735863-3736230	1	right	False
+t00503	Y	Y_hap2_backbone_hap1:3736231-3736600	1	right	False
+t00504	Y	Y_hap2_backbone_hap1:3736601-3736970	1	right	False
+t00505	Y	Y_hap2_backbone_hap1:3736971-3737340	1	right	False
+t00506	Y	Y_hap2_backbone_hap1:3738130-3738446	1	right	False
+t00507	Y	Y_hap2_backbone_hap1:3738447-3738762	1	right	False
+t00508	Y	Y_hap2_backbone_hap1:3742810-3743179	1	right	False
+t00509	Y	Y_hap2_backbone_hap1:3743180-3743549	1	right	False
+t00510	Y	Y_hap2_backbone_hap1:3743550-3743918	1	right	False
+t00511	Y	Y_hap2_backbone_hap1:3744288-3744656	1	right	False
+t00512	Y	Y_hap2_backbone_hap1:3744657-3745025	1	right	False
+t00513	Y	Y_hap2_backbone_hap1:3746134-3746503	1	right	False
+t00514	Y	Y_hap2_backbone_hap1:3749432-3749800	2	right	False
+t00515	Y	Y_hap2_backbone_hap1:3747968-3748336	2	right	False
+t00516	Y	Y_hap2_backbone_hap1:3749117-3749431	1	right	False
+t00517	Y	Y_hap2_backbone_hap1:3750637-3750951	1	right	False
+t00518	Y	Y_hap2_backbone_hap1:3752059-3752365	1	right	False
+t00519	Y	Y_hap2_backbone_hap1:3752780-3753129	1	right	False
+t00520	Y	Y_hap2_backbone_hap1:3753130-3753519	1	right	False
+t00521	Y	Y_hap2_backbone_hap1:3753520-3753870	1	right	False
+t00522	Y	Y_hap2_backbone_hap1:3753871-3754260	1	right	False
+t00523	Y	Y_hap2_backbone_hap1:3763049-3763418	1	right	False
+t00524	Y	Y_hap2_backbone_hap1:3763419-3763788	1	right	False
+t00525	Y	Y_hap2_backbone_hap1:3764120-3764511	1	right	False
+t00526	Y	Y_hap2_backbone_hap1:3764512-3764903	1	right	False
+t00527	Y	Y_hap2_backbone_hap1:3764904-3765244	1	right	False
+t00528	Y	Y_hap2_backbone_hap1:3765245-3765585	1	right	False
+t00529	Y	Y_hap2_backbone_hap1:3765586-3765955	1	right	False
+t00530	Y	Y_hap2_backbone_hap1:3765956-3766324	1	right	False
+t00531	Y	Y_hap2_backbone_hap1:3766325-3766694	1	right	False
+t00532	Y	Y_hap2_backbone_hap1:3766695-3767063	1	right	False
+t00533	Y	Y_hap2_backbone_hap1:3767064-3767432	1	right	False
+t00534	Y	Y_hap2_backbone_hap1:3767433-3767801	1	right	False
+t00535	Y	Y_hap2_backbone_hap1:3767802-3768203	1	right	False
+t00536	Y	Y_hap2_backbone_hap1:3768204-3768605	1	right	False
+t00537	Y	Y_hap2_backbone_hap1:3770375-3770706	1	right	False
+t00538	Y	Y_hap2_backbone_hap1:3770707-3771044	1	right	False
+t00539	Y	Y_hap2_backbone_hap1:3772810-3773144	1	right	False
+t00540	Y	Y_hap2_backbone_hap1:3773145-3773478	1	right	False
+t00541	Y	Y_hap2_backbone_hap1:3773479-3773811	1	right	False
+t00542	Y	Y_hap2_backbone_hap1:3773812-3774143	1	right	False
+t00543	Y	Y_hap2_backbone_hap1:3775065-3775458	1	right	False
+t00544	Y	Y_hap2_backbone_hap1:3775459-3775852	1	right	False
+t00545	Y	Y_hap2_backbone_hap1:3778074-3778442	1	right	False
+t00546	Y	Y_hap2_backbone_hap1:3778443-3778811	1	right	False
+t00547	Y	Y_hap2_backbone_hap1:3778812-3779180	1	right	False
+t00548	Y	Y_hap2_backbone_hap1:3779918-3780286	1	right	False
+t00549	Y	Y_hap2_backbone_hap1:3780287-3780654	1	right	False
+t00550	Y	Y_hap2_backbone_hap1:3780655-3781023	1	right	False
+t00551	Y	Y_hap2_backbone_hap1:3782123-3782493	1	right	False
+t00552	Y	Y_hap2_backbone_hap1:3782494-3782863	1	right	False
+t00553	Y	Y_hap2_backbone_hap1:3782864-3783232	1	right	False
+t00554	Y	Y_hap2_backbone_hap1:3783233-3783601	1	right	False
+t00555	Y	Y_hap2_backbone_hap1:3783602-3783970	1	right	False
+t00556	Y	Y_hap2_backbone_hap1:3783971-3784339	1	right	False
+t00557	Y	Y_hap2_backbone_hap1:3784696-3785051	1	right	False
+t00558	Y	Y_hap2_backbone_hap1:3792515-3792884	1	right	False
+t00559	Y	Y_hap2_backbone_hap1:3793252-3793623	1	right	False
+t00560	Y	Y_hap2_backbone_hap1:3793624-3793988	1	right	False
+t00561	Y	Y_hap2_backbone_hap1:3793989-3794365	1	right	False
+t00562	Y	Y_hap2_backbone_hap1:3794366-3794741	1	right	False
+t00563	Y	Y_hap2_backbone_hap1:3796939-3797266	1	right	False
+t00564	Y	Y_hap2_backbone_hap1:3797598-3797926	1	right	False
+t00565	Y	Y_hap2_backbone_hap1:3799872-3800238	1	right	False
+t00566	Y	Y_hap2_backbone_hap1:3801317-3801680	1	right	False
+t00567	Y	Y_hap2_backbone_hap1:3801681-3802037	1	right	False
+t00568	Y	Y_hap2_backbone_hap1:3802038-3802402	1	right	False
+t00569	Y	Y_hap2_backbone_hap1:3802403-3802768	1	right	False
+t00570	Y	Y_hap2_backbone_hap1:3802769-3803158	1	right	False
+t00571	Y	Y_hap2_backbone_hap1:3803159-3803507	1	right	False
+t00572	Y	Y_hap2_backbone_hap1:3803508-3803897	1	right	False
+t00573	Y	Y_hap2_backbone_hap1:3804985-3805375	1	right	False
+t00574	Y	Y_hap2_backbone_hap1:3805376-3805722	1	right	False
+t00575	Y	Y_hap2_backbone_hap1:3806054-3806416	1	right	False
+t00576	Y	Y_hap2_backbone_hap1:3814349-3814720	1	right	False
+t00577	Y	Y_hap2_backbone_hap1:3814721-3815062	1	right	False
+t00578	Y	Y_hap2_backbone_hap1:3815063-3815447	1	right	False
+t00579	Y	Y_hap2_backbone_hap1:3815448-3815796	1	right	False
+t00580	Y	Y_hap2_backbone_hap1:3839904-3840272	1	right	False
+t00581	Y	Y_hap2_backbone_hap1:3840273-3840640	1	right	False
+t00582	Y	Y_hap2_backbone_hap1:3840641-3840973	1	right	False
+t00583	Y	Y_hap2_backbone_hap1:3840974-3841306	1	right	False
+t00584	Y	Y_hap2_backbone_hap1:3841307-3841673	1	right	False
+t00585	Y	Y_hap2_backbone_hap1:3841674-3842039	1	right	False
+t00586	Y	Y_hap2_backbone_hap1:3842040-3842407	1	right	False
+t00587	Y	Y_hap2_backbone_hap1:3842408-3842775	1	right	False
+t00588	Y	Y_hap2_backbone_hap1:3858029-3858387	1	right	False
+t00589	Y	Y_hap2_backbone_hap1:3858388-3858756	1	right	False
+t00590	Y	Y_hap2_backbone_hap1:3858757-3859132	1	right	False
+t00591	Y	Y_hap2_backbone_hap1:3859133-3859537	1	right	False
+t00592	Y	Y_hap2_backbone_hap1:3860272-3860639	1	right	False
+t00593	Y	Y_hap2_backbone_hap1:3861007-3861375	1	right	False
+t00594	Y	Y_hap2_backbone_hap1:3861376-3861743	1	right	False
+t00595	Y	Y_hap2_backbone_hap1:3861744-3862108	1	right	False
+t00596	Y	Y_hap2_backbone_hap1:3866862-3867201	2	right	False
+t00597	Y	Y_hap2_backbone_hap1:3867956-3868322	2	right	False
+t00598	Y	Y_hap2_backbone_hap1:3863935-3864301	2	right	False
+t00599	Y	Y_hap2_backbone_hap1:3864302-3864640	2	right	False
+t00600	Y	Y_hap2_backbone_hap1:3869029-3869366	2	right	False
+t00601	Y	Y_hap2_backbone_hap1:3865393-3865758	2	right	False
+t00602	Y	Y_hap2_backbone_hap1:3870147-3870512	2	right	False
+t00603	Y	Y_hap2_backbone_hap1:3870513-3870881	2	right	False
+t00604	Y	Y_hap2_backbone_hap1:3870882-3871249	1	right	False
+t00605	Y	Y_hap2_backbone_hap1:3871250-3871596	1	right	False
+t00606	Y	Y_hap2_backbone_hap1:3871597-3871943	1	right	False
+t00607	chr1	ptg000097l:794557-794923	1		True
+t00608	chr1	ptg000116l:1135145-1135492	1		True
+t00609	chr1	ptg000029l:1682414-1682745	1		True
+t00610	chr1	ptg000117c:181186-181554	1		True
+t00611	chr1	ptg000126l:78554-78930	2		True
+t00612	chr1	ptg000074l:9575447-9575793	1		True
+t00613	chr1	ptg000074l:9723993-9724384	1		True
+t00614	chr1	ptg000074l:8690053-8690436	1		True
+t00615	chr1	ptg000097l:53661-54010	1		True
+t00616	chr1	ptg000123l:268225-268595	1		True
+t00617	chr1	ptg000097l:1740251-1740612	3		True
+t00618	chr1	ptg000116l:1290145-1290495	1		True
+t00619	chr1	ptg000074l:10342416-10342764	1		True
+t00620	chr1	ptg000120l:536745-537113	3		True
+t00621	chr1	ptg000116l:774270-774666	1		True
+t00622	chr1	ptg000097l:2165400-2165771	1		True
+t00623	chr1	ptg000123l:125467-125815	1		True
+t00624	chr1	ptg000116l:101832-102216	1		True
+t00625	chr1	ptg000074l:8125560-8125869	1		True
+t00626	chr1	ptg000074l:9571657-9572004	1		True
+t00627	chr1	ptg000116l:1210141-1210461	2		True
+t00628	chr1	ptg000039l:654472-654889	1		True
+t00629	chr1	ptg000097l:1659239-1659607	3		True
+t00630	chr1	ptg000116l:504259-504620	1		True
+t00631	chr1	ptg000120l:617078-617454	1		True
+t00632	chr1	ptg000074l:23582866-23583216	1		True
+t00633	chr1	ptg000123l:1105916-1106283	2		True
+t00634	chr1	ptg000097l:2399740-2400085	1		True
+t00635	chr1	ptg000074l:9446197-9446602	1		True
+t00636	chr1	ptg000123l:689179-689546	1		True
+t00637	chr1	ptg000116l:874367-874736	1		True
+t00638	chr1	ptg000133l:288281-288656	2		True
+t00639	chr1	ptg000123l:530957-531309	1		True
+t00640	chr1	ptg000116l:689821-690166	1		True
+t00641	chr1	ptg000074l:8838533-8838880	1		True
+t00642	chr1	ptg000133l:16512-16937	1		True
+t00643	chr1	ptg000074l:8821955-8822255	1		True
+t00644	chr1	ptg000097l:2637183-2637531	1		True
+t00645	chr1	ptg000097l:724930-725351	1		True
+t00646	chr1	ptg000097l:1324589-1324950	1		True
+t00647	chr1	ptg000097l:563614-563981	1		True
+t00648	chr1	ptg000120l:559591-559939	1		True
+t00649	chr1	ptg000074l:8265167-8265499	1		True
+t00650	chr1	ptg000097l:1241434-1241784	1		True
+t00651	chr1	ptg000074l:10254249-10254616	1		True
+t00652	chr1	ptg000074l:8664546-8664946	1		True
+t00653	chr1	ptg000097l:1734188-1734537	2		True
+t00654	chr1	ptg000074l:10429190-10429551	2		True
+t00655	chr1	ptg000132l:247059-247450	1		True
+t00656	chr1	ptg000074l:10037152-10037497	1		True
+t00657	chr1	ptg000074l:18988187-18988513	1		True
+t00658	chr1	ptg000097l:165757-166125	1		True
+t00659	chr1	ptg000116l:1364718-1365095	1		True
+t00660	chr1	ptg000116l:835313-835672	1		True
+t00661	chr1	ptg000097l:1152369-1152758	1		True
+t00662	chr1	ptg000126l:107735-108128	2		True
+t00663	chr1	ptg000097l:2261436-2261785	1		True
+t00664	chr1	ptg000116l:1394366-1394726	1		True
+t00665	chr1	ptg000097l:1880319-1880718	1		True
+t00666	chr1	ptg000116l:971405-971810	2		True
+t00667	chr1	ptg000126l:315522-315870	1		True
+t00668	chr1	ptg000123l:653408-653730	4		True
+t00669	chr1	ptg000132l:199582-199929	1		True
+t00670	chr1	ptg000116l:313015-313382	2		True
+t00671	chr1	ptg000074l:10349090-10349475	1		True
+t00672	chr1	ptg000097l:2047899-2048278	1		True
+t00673	chr1	ptg000097l:2288495-2288839	1		True
+t00674	chr1	ptg000120l:677705-678093	1		True
+t00675	chr1	ptg000116l:128001-128362	3		True
+t00676	chr1	ptg000074l:7962455-7962853	1		True
+t00677	chr1	ptg000097l:1984810-1985125	1		True
+t00678	chr1	ptg000097l:1513292-1513641	1		True
+t00679	chr1	ptg000074l:8616058-8616395	1		True
+t00680	chr1	ptg000074l:8107087-8107457	3		True
+t00681	chr1	ptg000074l:8796318-8796729	1		True
+t00682	chr1	ptg000120l:644872-645259	2		True
+t00683	chr1	ptg000127l:70078-70467	1		True
+t00684	chr1	ptg000097l:330419-330807	1		True
+t00685	chr1	ptg000116l:198664-199010	3		True
+t00686	chr1	ptg000074l:8862636-8863003	1		True
+t00687	chr1	ptg000116l:229608-229926	2		True
+t00688	chr1	ptg000074l:8198676-8199023	1		True
+t00689	chr1	ptg000097l:2101731-2102079	1		True
+t00690	chr1	ptg000097l:1190272-1190617	1		True
+t00691	chr1	ptg000116l:969343-969676	1		True
+t00692	chr1	ptg000074l:8561598-8561904	2		True
+t00693	chr1	ptg000074l:18595197-18595601	1		True
+t00694	chr1	ptg000116l:38261-38628	2		True
+t00695	chr1	ptg000123l:643440-643800	2		True
+t00696	chr1	ptg000097l:429198-429596	1		True
+t00697	chr1	ptg000074l:9791546-9791897	1		True
+t00698	chr1	ptg000074l:8236867-8237228	1		True
+t00699	chr1	ptg000074l:8263195-8263585	1		True
+t00700	chr1	ptg000097l:291667-292028	2		True
+t00701	chr1	ptg000097l:997862-998168	1		True
+t00702	chr1	ptg000097l:2078690-2079033	1		True
+t00703	chr1	ptg000074l:8883711-8884072	1		True
+t00704	chr1	ptg000097l:1635662-1635989	1		True
+t00705	chr1	ptg000074l:10274252-10274598	1		True
+t00706	chr1	ptg000126l:423590-423959	9		True
+t00707	chr1	ptg000097l:704353-704721	1		True
+t00708	chr1	ptg000123l:1138715-1139066	2		True
+t00709	chr1	ptg000097l:1747465-1747813	1		True
+t00710	chr1	ptg000097l:2297694-2298025	1		True
+t00711	chr1	ptg000132l:69629-70022	8		True
+t00712	chr1	ptg000117c:153234-153569	1		True
+t00713	chr1	ptg000116l:1001268-1001656	1		True
+t00714	chr1	ptg000123l:1080438-1080740	3		True
+t00715	chr1	ptg000097l:3315-3712	1		True
+t00716	chr1	ptg000097l:2418722-2419083	1		True
+t00717	chr1	ptg000074l:9255033-9255422	1		True
+t00718	chr1	ptg000074l:10081276-10081593	1		True
+t00719	chr1	ptg000097l:2024895-2025278	1		True
+t00720	chr1	ptg000074l:8508118-8508479	2		True
+t00721	chr1	ptg000120l:102119-102478	1		True
+t00722	chr1	ptg000116l:312654-313014	2		True
+t00723	chr1	ptg000074l:8049559-8049927	1		True
+t00724	chr1	ptg000116l:1326355-1326743	1		True
+t00725	chr1	ptg000123l:540175-540546	1		True
+t00726	chr1	ptg000097l:2439366-2439698	1		True
+t00727	chr1	ptg000074l:9713143-9713504	1		True
+t00728	chr1	ptg000123l:808358-808690	1		True
+t00729	chr1	ptg000097l:465453-465788	1		True
+t00730	chr1	ptg000097l:2347329-2347677	3		True
+t00731	chr1	ptg000116l:146198-146565	1		True
+t00732	chr1	ptg000097l:358823-359199	1		True
+t00733	chr1	ptg000097l:2446010-2446399	1		True
+t00734	chr1	ptg000074l:9511614-9511984	1		True
+t00735	chr1	ptg000123l:180307-180675	2		True
+t00736	chr1	ptg000120l:67668-68030	1		True
+t00737	chr1	ptg000116l:442689-443003	1		True
+t00738	chr1	ptg000097l:1760666-1761032	5		True
+t00739	chr1	ptg000074l:9442188-9442579	2		True
+t00740	chr1	ptg000097l:1059557-1059923	1		True
+t00741	chr1	ptg000117c:361313-361640	1		True
+t00742	chr1	ptg000123l:77731-78093	1		True
+t00743	chr1	ptg000116l:1153623-1153983	2		True
+t00744	chr1	ptg000116l:1346934-1347302	1		True
+t00745	chr1	ptg000123l:15559-15948	1		True
+t00746	chr1	ptg000074l:9466198-9466515	1		True
+t00747	chr1	ptg000097l:378001-378372	1		True
+t00748	chr1	ptg000120l:180039-180370	1		True
+t00749	chr1	ptg000074l:10494065-10494418	1		True
+t00750	chr1	ptg000123l:650106-650494	1		True
+t00751	chr1	ptg000074l:8359981-8360349	8		True
+t00752	chr1	ptg000097l:1624511-1624911	1		True
+t00753	chr1	ptg000097l:342514-342862	1		True
+t00754	chr1	ptg000126l:259335-259645	1		True
+t00755	chr1	ptg000132l:9402-9769	3		True
+t00756	chr1	ptg000097l:502881-503270	2		True
+t00757	chr1	ptg000123l:874818-875191	1		True
+t00758	chr1	ptg000133l:98380-98748	2		True
+t00759	chr1	ptg000074l:10131077-10131412	1		True
+t00760	chr1	ptg000074l:9722492-9722884	1		True
+t00761	chr1	ptg000097l:276462-276831	8		True
+t00762	chr1	ptg000074l:9307363-9307710	1		True
+t00763	chr1	ptg000116l:296337-296722	5		True
+t00764	chr1	ptg000074l:8233162-8233531	1		True
+t00765	chr1	ptg000074l:3018745-3019138	1		True
+t00766	chr1	ptg000133l:209119-209488	1		True
+t00767	chr1	ptg000116l:951599-951964	1		True
+t00768	chr1	ptg000116l:1460575-1460960	2		True
+t00769	chr1	ptg000074l:8615668-8616057	2		True
+t00770	chr1	ptg000116l:736877-737237	2		True
+t00771	chr1	ptg000097l:872015-872428	1		True
+t00772	chr1	ptg000116l:1245904-1246271	1		True
+t00773	chr1	ptg000097l:472103-472465	1		True
+t00774	chr1	ptg000074l:10218326-10218715	1		True
+t00775	chr1	ptg000120l:317449-317781	1		True
+t00776	chr1	ptg000074l:10381134-10381477	1		True
+t00777	chr1	ptg000117c:97817-98189	2		True
+t00778	chr1	ptg000120l:424328-424698	2		True
+t00779	chr1	ptg000074l:8832387-8832748	1		True
+t00780	chr1	ptg000116l:1430592-1430909	1		True
+t00781	chr1	ptg000120l:334429-334788	1		True
+t00782	chr1	ptg000123l:660735-661097	1		True
+t00783	chr1	ptg000074l:10455580-10455969	1		True
+t00784	chr1	ptg000116l:905240-905611	1		True
+t00785	chr1	ptg000132l:163689-164065	1		True
+t00786	chr1	ptg000116l:465473-465799	1		True
+t00787	chr1	ptg000074l:8361216-8361592	6		True
+t00788	chr1	ptg000097l:2422088-2422477	1		True
+t00789	chr1	ptg000120l:616708-617077	1		True
+t00790	chr1	ptg000116l:601512-601861	4		True
+t00791	chr1	ptg000116l:1164265-1164597	1		True
+t00792	chr1	ptg000097l:2444030-2444354	1		True
+t00793	chr1	ptg000126l:223185-223548	1		True
+t00794	chr1	ptg000123l:389605-389925	1		True
+t00795	chr1	ptg000097l:2190574-2190942	2		True
+t00796	chr1	ptg000116l:149416-149743	1		True
+t00797	chr1	ptg000117c:213666-214072	1		True
+t00798	chr1	ptg000116l:878721-879082	1		True
+t00799	chr1	ptg000120l:679567-679869	1		True
+t00800	chr1	ptg000097l:2684450-2684812	1		True
+t00801	chr1	ptg000097l:2504735-2505121	1		True
+t00802	chr1	ptg000074l:9966524-9966924	1		True
+t00803	chr1	ptg000097l:1844330-1844678	2		True
+t00804	chr1	ptg000097l:2292732-2293132	1		True
+t00805	chr1	ptg000123l:1201521-1201923	1		True
+t00806	chr1	ptg000120l:711089-711458	1		True
+t00807	chr1	ptg000074l:9370621-9370990	1		True
+t00808	chr1	ptg000117c:69101-69493	1		True
+t00809	chr1	ptg000097l:2793034-2793375	1		True
+t00810	chr1	ptg000123l:77033-77360	1		True
+t00811	chr1	ptg000102l:68708-69106	1		True
+t00812	chr1	ptg000074l:8359242-8359611	1		True
+t00813	chr1	ptg000097l:2543420-2543796	1		True
+t00814	chr1	ptg000097l:1662180-1662551	1		True
+t00815	chr1	ptg000116l:1131934-1132266	1		True
+t00816	chr1	ptg000074l:9612265-9612641	1		True
+t00817	chr1	ptg000097l:2734457-2734756	1		True
+t00818	chr1	ptg000074l:8108962-8109356	1		True
+t00819	chr1	ptg000116l:699569-699879	1		True
+t00820	chr1	ptg000074l:9791898-9792258	1		True
+t00821	chr1	ptg000074l:8035964-8036354	1		True
+t00822	chr1	ptg000097l:20634-21010	10		True
+t00823	chr1	ptg000097l:1789565-1789962	1		True
+t00824	chr1	ptg000123l:42447-42779	1		True
+t00825	chr1	ptg000074l:10268839-10269215	1		True
+t00826	chr1	ptg000116l:385820-386157	1		True
+t00827	chr1	ptg000123l:44713-45083	1		True
+t00828	chr1	ptg000117c:75493-75840	1		True
+t00829	chr1	ptg000029l:1493761-1494134	1		True
+t00830	chr1	ptg000123l:928173-928501	1		True
+t00831	chr1	ptg000097l:2758388-2758778	1		True
+t00832	chr1	ptg000097l:2668499-2668841	1		True
+t00833	chr1	ptg000123l:1187723-1188090	3		True
+t00834	chr1	ptg000074l:9385189-9385587	1		True
+t00835	chr1	ptg000123l:83062-83451	2		True
+t00836	chr1	ptg000097l:2266715-2267059	1		True
+t00837	chr1	ptg000074l:9374575-9374943	1		True
+t00838	chr1	ptg000074l:9079284-9079652	1		True
+t00839	chr1	ptg000029l:1493386-1493760	1		True
+t00840	chr1	ptg000074l:8970548-8970895	1		True
+t00841	chr1	ptg000074l:9647453-9647841	1		True
+t00842	chr1	ptg000117c:236697-237011	1		True
+t00843	chr1	ptg000126l:352693-353085	1		True
+t00844	chr1	ptg000097l:667696-668068	1		True
+t00845	chr1	ptg000117c:366473-366843	1		True
+t00846	chr1	ptg000074l:8689701-8690052	1		True
+t00847	chr1	ptg000097l:1203887-1204227	1		True
+t00848	chr1	ptg000074l:8366571-8366878	1		True
+t00849	chr1	ptg000097l:2624625-2625011	1		True
+t00850	chr1	ptg000116l:682396-682793	1		True
+t00851	chr1	ptg000123l:751101-751469	1		True
+t00852	chr1	ptg000116l:798384-798799	1		True
+t00853	chr1	ptg000097l:1782079-1782440	1		True
+t00854	chr1	ptg000074l:10079130-10079542	1		True
+t00855	chr1	ptg000132l:261065-261434	3		True
+t00856	chr1	ptg000097l:724166-724538	1		True
+t00857	chr1	ptg000120l:660825-661214	1		True
+t00858	chr1	ptg000117c:169699-170069	2		True
+t00859	chr1	ptg000074l:21696850-21697206	1		True
+t00860	chr1	ptg000074l:9576156-9576518	1		True
+t00861	chr1	ptg000116l:1568043-1568404	11		True
+t00862	chr1	ptg000116l:1344087-1344455	1		True
+t00863	chr1	ptg000097l:2775002-2775369	1		True
+t00864	chr1	ptg000097l:447996-448389	5		True
+t00865	chr1	ptg000116l:216170-216510	2		True
+t00866	chr1	ptg000097l:63061-63422	1		True
+t00867	chr1	ptg000120l:337877-338245	1		True
+t00868	chr1	ptg000097l:2257086-2257435	1		True
+t00869	chr1	ptg000097l:1097627-1098003	2		True
+t00870	chr1	ptg000117c:315265-315611	1		True
+t00871	chr1	ptg000097l:874357-874697	1		True
+t00872	chr1	ptg000117c:240444-240759	1		True
+t00873	chr1	ptg000029l:1010924-1011321	1		True
+t00874	chr1	ptg000074l:7956508-7956887	1		True
+t00875	chr1	ptg000074l:9126106-9126489	1		True
+t00876	chr1	ptg000126l:208977-209318	1		True
+t00877	chr1	ptg000074l:9098861-9099209	1		True
+t00878	chr1	ptg000097l:2423916-2424236	1		True
+t00879	chr1	ptg000116l:1270809-1271170	1		True
+t00880	chr1	ptg000074l:10365912-10366256	1		True
+t00881	chr1	ptg000097l:1376343-1376715	1		True
+t00882	chr1	ptg000097l:2205618-2205959	1		True
+t00883	chr1	ptg000116l:890783-891129	1		True
+t00884	chr1	ptg000074l:7955402-7955789	1		True
+t00885	chr1	ptg000116l:1560789-1561189	1		True
+t00886	chr1	ptg000117c:311718-312106	1		True
+t00887	chr1	ptg000097l:118970-119283	1		True
+t00888	chr1	ptg000097l:513492-513864	1		True
+t00889	chr1	ptg000123l:502782-503142	3		True
+t00890	chr1	ptg000097l:1637643-1638032	4		True
+t00891	chr1	ptg000117c:409277-409625	2		True
+t00892	chr1	ptg000097l:1998862-1999251	1		True
+t00893	chr1	ptg000074l:8017696-8018011	1		True
+t00894	chr1	ptg000074l:9801016-9801357	1		True
+t00895	chr1	ptg000097l:2658598-2658974	1		True
+t00896	chr1	ptg000074l:9441152-9441487	1		True
+t00897	chr1	ptg000116l:1536345-1536745	1		True
+t00898	chr1	ptg000116l:135666-136003	1		True
+t00899	chr1	ptg000116l:271829-272155	1		True
+t00900	chr1	ptg000074l:9194720-9195081	1		True
+t00901	chr1	ptg000074l:9023378-9023739	1		True
+t00902	chr1	ptg000123l:868570-868877	1		True
+t00903	chr1	ptg000074l:10212006-10212413	1		True
+t00904	chr1	ptg000120l:546177-546550	1		True
+t00905	chr1	ptg000074l:10288657-10289016	1		True
+t00906	chr1	ptg000123l:277508-277876	1		True
+t00907	chr2	ptg000089l:78803-79164	1		True
+t00908	chr2	ptg000089l:260397-260761	1		True
+t00909	chr2	ptg000033l:2679841-2680229	1		True
+t00910	chr2	ptg000131l:46600-47003	2		True
+t00911	chr2	ptg000033l:1179108-1179508	1		True
+t00912	chr2	ptg000033l:2682284-2682627	1		True
+t00913	chr2	ptg000033l:2737816-2738133	1		True
+t00914	chr2	ptg000067l:142671-143066	1		True
+t00915	chr2	ptg000037l:309252-309583	1		True
+t00916	chr2	ptg000124l:33358-33707	2		True
+t00917	chr2	ptg000037l:341128-341476	2		True
+t00918	chr2	ptg000067l:48197-48584	1		True
+t00919	chr2	ptg000128l:3531-3906	1		True
+t00920	chr2	ptg000033l:653572-653964	1		True
+t00921	chr2	ptg000089l:365411-365779	2		True
+t00922	chr2	ptg000033l:1852521-1852885	1		True
+t00923	chr2	ptg000033l:1285356-1285717	1		True
+t00924	chr2	ptg000089l:220708-221100	1		True
+t00925	chr2	ptg000037l:1216155-1216543	1		True
+t00926	chr2	ptg000037l:1278349-1278695	1		True
+t00927	chr2	ptg000033l:841167-841516	1		True
+t00928	chr2	ptg000128l:319999-320309	1		True
+t00929	chr2	ptg000089l:253048-253424	1		True
+t00930	chr2	ptg000124l:133707-134037	1		True
+t00931	chr2	ptg000089l:72197-72559	1		True
+t00932	chr2	ptg000033l:905690-906054	1		True
+t00933	chr2	ptg000033l:2100043-2100481	1		True
+t00934	chr2	ptg000033l:2161356-2161732	1		True
+t00935	chr2	ptg000067l:90297-90697	1		True
+t00936	chr2	ptg000125l:464915-465303	1		True
+t00937	chr2	ptg000033l:1336360-1336734	1		True
+t00938	chr2	ptg000037l:638287-638636	2		True
+t00939	chr2	ptg000328l:45464-45833	2		True
+t00940	chr2	ptg000125l:843964-844297	2		True
+t00941	chr2	ptg000037l:1587082-1587408	1		True
+t00942	chr2	ptg000089l:1040653-1040999	1		True
+t00943	chr2	ptg000124l:161511-161878	1		True
+t00944	chr2	ptg000089l:578749-579060	1		True
+t00945	chr2	ptg000128l:78004-78373	1		True
+t00946	chr2	ptg000089l:702901-703249	1		True
+t00947	chr2	ptg000033l:2523207-2523583	1		True
+t00948	chr2	ptg000037l:1511251-1511583	1		True
+t00949	chr2	ptg000131l:195545-195915	1		True
+t00950	chr2	ptg000125l:874249-874614	1		True
+t00951	chr2	ptg000033l:627203-627563	1		True
+t00952	chr2	ptg000125l:1024-1368	1		True
+t00953	chr2	ptg000037l:1059848-1060196	1		True
+t00954	chr2	ptg000089l:23477-23808	2		True
+t00955	chr2	ptg000037l:617310-617672	1		True
+t00956	chr2	ptg000089l:939922-940291	1		True
+t00957	chr2	ptg000033l:2495097-2495489	1		True
+t00958	chr2	ptg000125l:694839-695198	1		True
+t00959	chr2	ptg000037l:1311280-1311622	1		True
+t00960	chr2	ptg000033l:2640257-2640597	1		True
+t00961	chr2	ptg000125l:845417-845766	1		True
+t00962	chr2	ptg000037l:1066841-1067249	1		True
+t00963	chr2	ptg000089l:244507-244875	1		True
+t00964	chr2	ptg000037l:712140-712507	1		True
+t00965	chr2	ptg000124l:221244-221592	1		True
+t00966	chr2	ptg000067l:72624-73000	2		True
+t00967	chr2	ptg000124l:112438-112827	1		True
+t00968	chr2	ptg000037l:412773-413080	1		True
+t00969	chr2	ptg000067l:62315-62682	1		True
+t00970	chr2	ptg000128l:212131-212468	1		True
+t00971	chr2	ptg000037l:1542898-1543211	1		True
+t00972	chr2	ptg000089l:686487-686879	1		True
+t00973	chr2	ptg000131l:75807-76183	1		True
+t00974	chr2	ptg000125l:862848-863263	1		True
+t00975	chr2	ptg000125l:895133-895497	1		True
+t00976	chr2	ptg000125l:106065-106412	1		True
+t00977	chr2	ptg000089l:812479-812839	2		True
+t00978	chr2	ptg000089l:449108-449495	1		True
+t00979	chr2	ptg000125l:566894-567248	1		True
+t00980	chr2	ptg000037l:735595-735959	1		True
+t00981	chr2	ptg000089l:68370-68737	1		True
+t00982	chr2	ptg000033l:1529874-1530237	1		True
+t00983	chr2	ptg000131l:123703-124050	1		True
+t00984	chr2	ptg000033l:1491870-1492206	1		True
+t00985	chr2	ptg000089l:487111-487438	1		True
+t00986	chr2	ptg000037l:410971-411316	1		True
+t00987	chr2	ptg000124l:86877-87236	1		True
+t00988	chr2	ptg000033l:2701845-2702177	1		True
+t00989	chr2	ptg000033l:2295700-2296051	1		True
+t00990	chr2	ptg000037l:119140-119515	1		True
+t00991	chr2	ptg000037l:1062358-1062707	1		True
+t00992	chr2	ptg000033l:2935921-2936295	1		True
+t00993	chr2	ptg000033l:1738104-1738436	1		True
+t00994	chr2	ptg000124l:220854-221243	2		True
+t00995	chr2	ptg000037l:40124-40491	1		True
+t00996	chr2	ptg000328l:47296-47663	1		True
+t00997	chr2	ptg000033l:818693-819054	2		True
+t00998	chr2	ptg000037l:294032-294367	1		True
+t00999	chr2	ptg000033l:2220087-2220475	1		True
+t01000	chr2	ptg000037l:529849-530216	1		True
+t01001	chr2	ptg000115l:52728-53076	1		True
+t01002	chr2	ptg000089l:484268-484656	1		True
+t01003	chr2	ptg000089l:302430-302806	1		True
+t01004	chr2	ptg000033l:1768075-1768419	1		True
+t01005	chr2	ptg000033l:2239760-2240093	1		True
+t01006	chr2	ptg000037l:1411810-1412167	1		True
+t01007	chr2	ptg000033l:2681197-2681558	1		True
+t01008	chr2	ptg000033l:1707731-1708077	1		True
+t01009	chr2	ptg000131l:106958-107358	1		True
+t01010	chr2	ptg000033l:625478-625790	1		True
+t01011	chr2	ptg000033l:2822923-2823318	1		True
+t01012	chr2	ptg000037l:142759-143107	1		True
+t01013	chr2	ptg000089l:940817-941166	1		True
+t01014	chr2	ptg000033l:1197672-1198018	1		True
+t01015	chr2	ptg000033l:1041038-1041358	1		True
+t01016	chr2	ptg000033l:735995-736399	1		True
+t01017	chr2	ptg000033l:1554397-1554766	1		True
+t01018	chr2	ptg000033l:1868244-1868545	1		True
+t01019	chr2	ptg000037l:1115054-1115442	1		True
+t01020	chr2	ptg000089l:306750-307113	1		True
+t01021	chr2	ptg000037l:361430-361797	1		True
+t01022	chr2	ptg000128l:163771-164119	1		True
+t01023	chr2	ptg000037l:978950-979260	1		True
+t01024	chr2	ptg000089l:149272-149669	1		True
+t01025	chr2	ptg000033l:870692-871054	1		True
+t01026	chr2	ptg000125l:799014-799375	1		True
+t01027	chr2	ptg000033l:2221562-2221951	1		True
+t01028	chr2	ptg000037l:874885-875245	2		True
+t01029	chr2	ptg000033l:2889586-2889947	1		True
+t01030	chr2	ptg000033l:2047643-2047991	1		True
+t01031	chr2	ptg000089l:223095-223462	1		True
+t01032	chr2	ptg000125l:195287-195598	3		True
+t01033	chr2	ptg000037l:1475018-1475392	1		True
+t01034	chr2	ptg000033l:2980482-2980855	1		True
+t01035	chr2	ptg000033l:663447-663822	1		True
+t01036	chr2	ptg000033l:1870617-1871006	1		True
+t01037	chr2	ptg000013l:9487172-9487581	1		True
+t01038	chr2	ptg000037l:481227-481616	1		True
+t01039	chr2	ptg000067l:86736-87136	1		True
+t01040	chr2	ptg000033l:839864-840190	1		True
+t01041	chr2	ptg000124l:130698-131057	1		True
+t01042	chr2	ptg000124l:218948-219341	2		True
+t01043	chr2	ptg000033l:2249665-2250025	1		True
+t01044	chr2	ptg000033l:1814036-1814366	1		True
+t01045	chr2	ptg000125l:40065-40446	1		True
+t01046	chr2	ptg000033l:1505978-1506376	3		True
+t01047	chr2	ptg000115l:14069-14417	1		True
+t01048	chr2	ptg000033l:1650848-1651213	1		True
+t01049	chr2	ptg000033l:1746412-1746777	1		True
+t01050	chr2	ptg000033l:2787974-2788338	1		True
+t01051	chr2	ptg000089l:302076-302429	1		True
+t01052	chr2	ptg000037l:1583571-1584014	1		True
+t01053	chr2	ptg000033l:1554029-1554396	1		True
+t01054	chr2	ptg000033l:1592555-1592943	1		True
+t01055	chr2	ptg000067l:57805-58174	1		True
+t01056	chr2	ptg000033l:1792835-1793203	1		True
+t01057	chr2	ptg000037l:831974-832358	1		True
+t01058	chr2	ptg000131l:153451-153817	1		True
+t01059	chr2	ptg000125l:648755-649152	1		True
+t01060	chr2	ptg000033l:741210-741577	1		True
+t01061	chr2	ptg000089l:888591-888959	2		True
+t01062	chr2	ptg000125l:90770-91161	1		True
+t01063	chr2	ptg000089l:926036-926421	1		True
+t01064	chr2	ptg000033l:1461451-1461812	1		True
+t01065	chr2	ptg000013l:5084266-5084685	1		True
+t01066	chr2	ptg000131l:137895-138226	1		True
+t01067	chr2	ptg000125l:635258-635625	1		True
+t01068	chr2	ptg000033l:1778748-1779109	1		True
+t01069	chr2	ptg000131l:181511-181847	3		True
+t01070	chr2	ptg000089l:982648-983037	1		True
+t01071	chr2	ptg000033l:1755308-1755684	1		True
+t01072	chr2	ptg000128l:171681-172076	1		True
+t01073	chr2	ptg000033l:1464786-1465174	1		True
+t01074	chr2	ptg000131l:270891-271264	2		True
+t01075	chr2	ptg000131l:105830-106219	1		True
+t01076	chr2	ptg000124l:12743-13108	2		True
+t01077	chr2	ptg000033l:2674703-2675092	1		True
+t01078	chr2	ptg000033l:2792714-2793080	1		True
+t01079	chr2	ptg000033l:701785-702145	1		True
+t01080	chr2	ptg000115l:35097-35422	1		True
+t01081	chr2	ptg000131l:65425-65814	1		True
+t01082	chr2	ptg000089l:344998-345338	1		True
+t01083	chr2	ptg000124l:178276-178642	1		True
+t01084	chr2	ptg000037l:1425147-1425512	1		True
+t01085	chr2	ptg000033l:1460364-1460704	1		True
+t01086	chr2	ptg000089l:445485-445785	1		True
+t01087	chr2	ptg000033l:2293888-2294228	1		True
+t01088	chr2	ptg000125l:222053-222402	1		True
+t01089	chr2	ptg000037l:968408-968747	1		True
+t01090	chr2	ptg000033l:1497319-1497708	1		True
+t01091	chr2	ptg000033l:2154863-2155212	1		True
+t01092	chr2	ptg000037l:1396843-1397178	1		True
+t01093	chr2	ptg000037l:1214781-1215113	1		True
+t01094	chr2	ptg000033l:1245161-1245533	1		True
+t01095	chr2	ptg000033l:2103630-2104018	1		True
+t01096	chr2	ptg000125l:380864-381204	1		True
+t01097	chr2	ptg000033l:2112738-2113070	1		True
+t01098	chr2	ptg000125l:813116-813477	1		True
+t01099	chr2	ptg000089l:1080593-1080952	1		True
+t01100	chr2	ptg000125l:527587-527939	1		True
+t01101	chr2	ptg000125l:770961-771359	1		True
+t01102	chr2	ptg000037l:718450-718818	1		True
+t01103	chr2	ptg000033l:2248934-2249304	1		True
+t01104	chr2	ptg000037l:216932-217263	1		True
+t01105	chr2	ptg000124l:32984-33357	1		True
+t01106	chr2	ptg000089l:149670-150030	1		True
+t01107	chr2	ptg000033l:1330387-1330736	1		True
+t01108	chr2	ptg000037l:987414-987825	1		True
+t01109	chr2	ptg000033l:2013160-2013549	1		True
+t01110	chr2	ptg000131l:183317-183663	1		True
+t01111	chr2	ptg000037l:304597-304982	1		True
+t01112	chr2	ptg000033l:2089391-2089753	1		True
+t01113	chr2	ptg000128l:149267-149627	1		True
+t01114	chr2	ptg000128l:112920-113244	1		True
+t01115	chr2	ptg000125l:791473-791828	1		True
+t01116	chr2	ptg000125l:819322-819669	1		True
+t01117	chr2	ptg000033l:1033832-1034195	1		True
+t01118	chr2	ptg000033l:1920100-1920500	1		True
+t01119	chr2	ptg000033l:979198-979547	1		True
+t01120	chr2	ptg000125l:912119-912479	1		True
+t01121	chr2	ptg000033l:2729849-2730244	1		True
+t01122	chr2	ptg000089l:630136-630536	1		True
+t01123	chr2	ptg000067l:147114-147482	1		True
+t01124	chr2	ptg000033l:1621343-1621741	1		True
+t01125	chr2	ptg000033l:2050433-2050827	1		True
+t01126	chr2	ptg000125l:651867-652249	1		True
+t01127	chr2	ptg000124l:139054-139456	1		True
+t01128	chr2	ptg000037l:678692-679059	2		True
+t01129	chr2	ptg000089l:99967-100338	1		True
+t01130	chr2	ptg000033l:642914-643261	1		True
+t01131	chr2	ptg000037l:643741-644141	1		True
+t01132	chr2	ptg000033l:2351971-2352365	1		True
+t01133	chr2	ptg000033l:744849-745217	1		True
+t01134	chr2	ptg000033l:2166081-2166458	1		True
+t01135	chr2	ptg000128l:231224-231571	1		True
+t01136	chr2	ptg000037l:676921-677297	1		True
+t01137	chr2	ptg000037l:699065-699468	1		True
+t01138	chr2	ptg000124l:38215-38618	1		True
+t01139	chr2	ptg000037l:1348633-1349009	1		True
+t01140	chr2	ptg000037l:842548-842910	1		True
+t01141	chr2	ptg000037l:1196253-1196622	1		True
+t01142	chr2	ptg000089l:539861-540234	1		True
+t01143	chr2	ptg000033l:754563-754931	1		True
+t01144	chr2	ptg000037l:280998-281372	1		True
+t01145	chr2	ptg000131l:8220-8580	1		True
+t01146	chr2	ptg000033l:1304679-1305055	1		True
+t01147	chr2	ptg000033l:2594239-2594644	1		True
+t01148	chr2	ptg000037l:1232836-1233146	1		True
+t01149	chr2	ptg000033l:1474796-1475143	1		True
+t01150	chr2	ptg000124l:238063-238439	1		True
+t01151	chr2	ptg000037l:1319280-1319602	1		True
+t01152	chr2	ptg000033l:986235-986653	1		True
+t01153	chr2	ptg000033l:1028021-1028426	1		True
+t01154	chr2	ptg000089l:273993-274317	1		True
+t01155	chr2	ptg000089l:925660-926035	1		True
+t01156	chr2	ptg000089l:309480-309878	1		True
+t01157	chr2	ptg000124l:11621-11988	1		True
+t01158	chr2	ptg000125l:338270-338659	1		True
+t01159	chr2	ptg000033l:1555959-1556320	1		True
+t01160	chr2	ptg000089l:770421-770809	1		True
+t01161	chr2	ptg000037l:1429108-1429442	1		True
+t01162	chr2	ptg000089l:246455-246787	1		True
+t01163	chr2	ptg000328l:23469-23838	1		True
+t01164	chr2	ptg000033l:689642-690011	1		True
+t01165	chr2	ptg000033l:1968699-1969057	1		True
+t01166	chr2	ptg000033l:2725841-2726170	1		True
+t01167	chr2	ptg000033l:2087508-2087820	1		True
+t01168	chr2	ptg000125l:125263-125648	1		True
+t01169	chr2	ptg000037l:1561172-1561560	1		True
+t01170	chr2	ptg000037l:752251-752600	1		True
+t01171	chr2	ptg000089l:9922-10264	1		True
+t01172	chr2	ptg000033l:2661685-2662044	1		True
+t01173	chr2	ptg000089l:871870-872245	1		True
+t01174	chr2	ptg000037l:844548-844912	1		True
+t01175	chr2	ptg000033l:2781487-2781856	1		True
+t01176	chr2	ptg000037l:1472677-1473068	1		True
+t01177	chr2	ptg000033l:1827664-1828024	1		True
+t01178	chr2	ptg000037l:1477592-1477940	1		True
+t01179	chr2	ptg000089l:833553-833920	2		True
+t01180	chr2	ptg000115l:16718-17048	1		True
+t01181	chr2	ptg000089l:190239-190607	1		True
+t01182	chr2	ptg000089l:768178-768539	1		True
+t01183	chr2	ptg000033l:1279318-1279704	1		True
+t01184	chr2	ptg000037l:623445-623814	1		True
+t01185	chr2	ptg000037l:1359362-1359730	1		True
+t01186	chr2	ptg000037l:388816-389176	2		True
+t01187	chr2	ptg000037l:1573879-1574212	1		True
+t01188	chr2	ptg000033l:1963355-1963729	1		True
+t01189	chr2	ptg000067l:87505-87867	1		True
+t01190	chr2	ptg000033l:1599552-1599928	1		True
+t01191	chr2	ptg000089l:862524-862858	1		True
+t01192	chr2	ptg000089l:775910-776254	2		True
+t01193	chr2	ptg000037l:1258714-1259064	1		True
+t01194	chr2	ptg000067l:85547-85918	1		True
+t01195	chr2	ptg000033l:2537934-2538301	1		True
+t01196	chr2	ptg000125l:218508-218825	1		True
+t01197	chr2	ptg000089l:137487-137876	2		True
+t01198	chr2	ptg000124l:10772-11139	1		True
+t01199	chr2	ptg000033l:1336735-1337083	1		True
+t01200	chr2	ptg000037l:622317-622686	1		True
+t01201	chr2	ptg000125l:941700-942068	1		True
+t01202	chr2	ptg000037l:92180-92550	1		True
+t01203	chr2	ptg000089l:448368-448757	2		True
+t01204	chr2	ptg000089l:405548-405924	1		True
+t01205	chr2	ptg000089l:1082429-1082789	1		True
+t01206	chr2	ptg000033l:957176-957537	1		True
+t01207	chr3	ptg000022l:1279875-1280245	2		True
+t01208	chr3	ptg000041l:739414-739776	1		True
+t01209	chr3	ptg000086l:2398840-2399211	2		True
+t01210	chr3	ptg000022l:349114-349481	1		True
+t01211	chr3	ptg000086l:4161401-4161769	1		True
+t01212	chr3	ptg000022l:1499270-1499636	1		True
+t01213	chr3	ptg000086l:713593-714026	1		True
+t01214	chr3	ptg000022l:1451237-1451604	1		True
+t01215	chr3	ptg000022l:547015-547384	1		True
+t01216	chr3	ptg000086l:2429389-2429761	1		True
+t01217	chr3	ptg000022l:1157708-1158133	1		True
+t01218	chr3	ptg000086l:4095833-4096201	1		True
+t01219	chr3	ptg000022l:1384956-1385326	1		True
+t01220	chr3	ptg000086l:813020-813376	1		True
+t01221	chr3	ptg000086l:2746130-2746457	1		True
+t01222	chr3	ptg000022l:2700625-2700983	1		True
+t01223	chr3	ptg000086l:519154-519522	1		True
+t01224	chr3	ptg000086l:2702677-2703046	1		True
+t01225	chr3	ptg000086l:460905-461282	1		True
+t01226	chr3	ptg000041l:371671-372003	1		True
+t01227	chr3	ptg000086l:2571164-2571537	1		True
+t01228	chr3	ptg000022l:91336-91703	1		True
+t01229	chr3	ptg000086l:1919385-1919779	1		True
+t01230	chr3	ptg000041l:1022397-1022773	1		True
+t01231	chr3	ptg000041l:769791-770160	1		True
+t01232	chr3	ptg000086l:554251-554627	1		True
+t01233	chr3	ptg000086l:2542226-2542594	1		True
+t01234	chr3	ptg000022l:2260916-2261292	1		True
+t01235	chr3	ptg000022l:1726277-1726637	1		True
+t01236	chr3	ptg000086l:3601439-3601808	1		True
+t01237	chr3	ptg000086l:3718129-3718504	1		True
+t01238	chr3	ptg000086l:3873447-3873763	1		True
+t01239	chr3	ptg000022l:968074-968440	1		True
+t01240	chr3	ptg000041l:564128-564498	3		True
+t01241	chr3	ptg000086l:1134909-1135285	1		True
+t01242	chr3	ptg000237l:9286-9653	1		True
+t01243	chr3	ptg000022l:930167-930541	1		True
+t01244	chr3	ptg000019l:8122767-8123161	1		True
+t01245	chr3	ptg000086l:4053801-4054220	1		True
+t01246	chr3	ptg000237l:134906-135265	1		True
+t01247	chr3	ptg000086l:1030960-1031371	1		True
+t01248	chr3	ptg000086l:1154508-1154884	1		True
+t01249	chr3	ptg000041l:562361-562687	1		True
+t01250	chr3	ptg000022l:2139410-2139770	1		True
+t01251	chr3	ptg000086l:2338244-2338611	2		True
+t01252	chr3	ptg000086l:1282017-1282383	1		True
+t01253	chr3	ptg000086l:2632998-2633365	1		True
+t01254	chr3	ptg000022l:2362760-2363130	1		True
+t01255	chr3	ptg000022l:529245-529613	1		True
+t01256	chr3	ptg000086l:978084-978408	1		True
+t01257	chr3	ptg000086l:676247-676564	1		True
+t01258	chr3	ptg000041l:1070092-1070468	1		True
+t01259	chr3	ptg000086l:1871699-1872066	1		True
+t01260	chr3	ptg000086l:4115647-4116014	1		True
+t01261	chr3	ptg000086l:4249120-4249490	2		True
+t01262	chr3	ptg000086l:2935047-2935423	1		True
+t01263	chr3	ptg000041l:640178-640603	1		True
+t01264	chr3	ptg000086l:2584997-2585364	1		True
+t01265	chr3	ptg000041l:938091-938458	1		True
+t01266	chr3	ptg000022l:2561941-2562302	1		True
+t01267	chr3	ptg000022l:1647788-1648155	1		True
+t01268	chr3	ptg000022l:952486-952862	1		True
+t01269	chr3	ptg000022l:2520139-2520509	1		True
+t01270	chr3	ptg000086l:4248008-4248375	1		True
+t01271	chr3	ptg000022l:1289545-1289921	1		True
+t01272	chr3	ptg000022l:1163713-1164088	1		True
+t01273	chr3	ptg000022l:2170265-2170651	1		True
+t01274	chr3	ptg000022l:828606-828969	1		True
+t01275	chr3	ptg000041l:608261-608637	1		True
+t01276	chr3	ptg000041l:801688-802055	1		True
+t01277	chr3	ptg000086l:1138176-1138528	1		True
+t01278	chr3	ptg000086l:2943251-2943621	1		True
+t01279	chr3	ptg000086l:4309924-4310289	1		True
+t01280	chr3	ptg000086l:454441-454809	1		True
+t01281	chr3	ptg000022l:2373621-2373991	1		True
+t01282	chr3	ptg000022l:2694429-2694800	1		True
+t01283	chr3	ptg000041l:1056327-1056703	1		True
+t01284	chr3	ptg000086l:4196881-4197252	1		True
+t01285	chr3	ptg000022l:634472-634896	1		True
+t01286	chr3	ptg000022l:129384-129751	1		True
+t01287	chr3	ptg000086l:3765164-3765533	1		True
+t01288	chr3	ptg000022l:2226086-2226453	1		True
+t01289	chr3	ptg000041l:447369-447797	1		True
+t01290	chr3	ptg000041l:134462-134807	1		True
+t01291	chr3	ptg000086l:777074-777439	1		True
+t01292	chr3	ptg000022l:943219-943589	1		True
+t01293	chr3	ptg000086l:3258502-3258849	1		True
+t01294	chr3	ptg000086l:3573913-3574283	1		True
+t01295	chr3	ptg000086l:1149663-1150031	1		True
+t01296	chr3	ptg000086l:2414399-2414766	1		True
+t01297	chr3	ptg000041l:519693-520063	1		True
+t01298	chr3	ptg000041l:477189-477565	1		True
+t01299	chr3	ptg000022l:1976723-1977099	1		True
+t01300	chr3	ptg000086l:959463-959833	1		True
+t01301	chr3	ptg000086l:925284-925645	1		True
+t01302	chr3	ptg000022l:2545573-2545895	1		True
+t01303	chr3	ptg000022l:1247208-1247574	1		True
+t01304	chr3	ptg000022l:710907-711283	2		True
+t01305	chr3	ptg000086l:1438888-1439212	1		True
+t01306	chr3	ptg000022l:285709-286080	1		True
+t01307	chr3	ptg000022l:1154235-1154611	1		True
+t01308	chr3	ptg000086l:2315196-2315562	1		True
+t01309	chr3	ptg000086l:2155787-2156157	1		True
+t01310	chr3	ptg000086l:3421697-3422065	1		True
+t01311	chr3	ptg000086l:2172062-2172432	2		True
+t01312	chr3	ptg000086l:815705-816072	1		True
+t01313	chr3	ptg000022l:1995984-1996350	1		True
+t01314	chr3	ptg000086l:1915265-1915636	1		True
+t01315	chr3	ptg000041l:236752-237128	1		True
+t01316	chr3	ptg000086l:1651841-1652208	1		True
+t01317	chr3	ptg000022l:2277009-2277332	1		True
+t01318	chr3	ptg000022l:547385-547761	2		True
+t01319	chr3	ptg000086l:993925-994247	1		True
+t01320	chr3	ptg000022l:2794449-2794819	1		True
+t01321	chr3	ptg000022l:1426157-1426556	1		True
+t01322	chr3	ptg000022l:682973-683324	1		True
+t01323	chr3	ptg000041l:42623-42993	1		True
+t01324	chr3	ptg000086l:1137835-1138175	1		True
+t01325	chr3	ptg000086l:1599892-1600267	3		True
+t01326	chr3	ptg000086l:2714441-2714763	2		True
+t01327	chr3	ptg000041l:634385-634810	1		True
+t01328	chr3	ptg000022l:2094775-2095144	1		True
+t01329	chr3	ptg000022l:710170-710537	1		True
+t01330	chr3	ptg000022l:499344-499714	1		True
+t01331	chr3	ptg000022l:1167449-1167819	1		True
+t01332	chr3	ptg000041l:461584-461954	1		True
+t01333	chr3	ptg000022l:1452344-1452713	1		True
+t01334	chr3	ptg000086l:1788179-1788546	1		True
+t01335	chr3	ptg000086l:4398173-4398539	1		True
+t01336	chr3	ptg000086l:1710593-1710962	1		True
+t01337	chr3	ptg000086l:3751215-3751582	5		True
+t01338	chr3	ptg000086l:4208802-4209172	1		True
+t01339	chr3	ptg000086l:2291138-2291514	2		True
+t01340	chr3	ptg000022l:1900244-1900609	1		True
+t01341	chr3	ptg000086l:1200713-1201083	1		True
+t01342	chr3	ptg000022l:1028209-1028577	1		True
+t01343	chr3	ptg000022l:2106921-2107288	1		True
+t01344	chr3	ptg000041l:773136-773503	1		True
+t01345	chr3	ptg000086l:1886529-1886886	1		True
+t01346	chr3	ptg000022l:1778336-1778702	1		True
+t01347	chr3	ptg000022l:1183783-1184159	1		True
+t01348	chr3	ptg000022l:2342894-2343248	1		True
+t01349	chr3	ptg000086l:1302555-1302925	1		True
+t01350	chr3	ptg000086l:659108-659484	1		True
+t01351	chr3	ptg000086l:3223208-3223579	1		True
+t01352	chr3	ptg000086l:1268537-1268902	1		True
+t01353	chr3	ptg000041l:793279-793624	1		True
+t01354	chr3	ptg000086l:1829270-1829646	1		True
+t01355	chr3	ptg000086l:698749-699119	1		True
+t01356	chr3	ptg000041l:759954-760324	3		True
+t01357	chr3	ptg000041l:738247-738669	1		True
+t01358	chr3	ptg000022l:1961578-1961945	1		True
+t01359	chr3	ptg000022l:1293995-1294363	1		True
+t01360	chr3	ptg000022l:1435435-1435811	1		True
+t01361	chr3	ptg000086l:2068576-2068943	1		True
+t01362	chr3	ptg000086l:2044901-2045277	1		True
+t01363	chr3	ptg000041l:518205-518613	1		True
+t01364	chr3	ptg000022l:1598766-1599134	1		True
+t01365	chr3	ptg000022l:1297326-1297694	1		True
+t01366	chr3	ptg000022l:961389-961757	1		True
+t01367	chr3	ptg000022l:206432-206771	2		True
+t01368	chr3	ptg000086l:1546233-1546602	1		True
+t01369	chr3	ptg000086l:618500-618866	1		True
+t01370	chr3	ptg000086l:1151163-1151531	1		True
+t01371	chr3	ptg000022l:1755324-1755694	1		True
+t01372	chr3	ptg000022l:345679-346046	1		True
+t01373	chr3	ptg000086l:620894-621270	1		True
+t01374	chr3	ptg000324l:41942-42309	1		True
+t01375	chr3	ptg000022l:2746642-2747002	1		True
+t01376	chr3	ptg000022l:2535551-2535921	1		True
+t01377	chr3	ptg000086l:4015585-4015954	1		True
+t01378	chr3	ptg000022l:861276-861630	1		True
+t01379	chr3	ptg000086l:2132854-2133221	1		True
+t01380	chr3	ptg000086l:2256139-2256461	1		True
+t01381	chr3	ptg000041l:243480-243846	1		True
+t01382	chr3	ptg000086l:4006425-4006791	1		True
+t01383	chr3	ptg000041l:232675-233044	1		True
+t01384	chr3	ptg000022l:2328350-2328726	1		True
+t01385	chr3	ptg000086l:2958311-2958687	1		True
+t01386	chr3	ptg000041l:612353-612722	1		True
+t01387	chr3	ptg000086l:1885497-1885833	1		True
+t01388	chr3	ptg000022l:432306-432673	1		True
+t01389	chr3	ptg000022l:2369273-2369649	1		True
+t01390	chr3	ptg000022l:1678585-1678953	1		True
+t01391	chr3	ptg000022l:308657-309027	3		True
+t01392	chr3	ptg000086l:3575761-3576127	1		True
+t01393	chr3	ptg000086l:1343240-1343616	1		True
+t01394	chr3	ptg000086l:726891-727203	1		True
+t01395	chr3	ptg000041l:655485-655855	2		True
+t01396	chr3	ptg000022l:1646664-1647040	1		True
+t01397	chr3	ptg000022l:1865697-1866073	1		True
+t01398	chr3	ptg000022l:1014762-1015091	1		True
+t01399	chr3	ptg000086l:2942883-2943250	1		True
+t01400	chr3	ptg000086l:2087584-2087954	1		True
+t01401	chr3	ptg000086l:1480928-1481298	1		True
+t01402	chr3	ptg000086l:1700208-1700576	1		True
+t01403	chr3	ptg000041l:844414-844790	1		True
+t01404	chr3	ptg000237l:163232-163599	1		True
+t01405	chr3	ptg000086l:4117491-4117867	1		True
+t01406	chr3	ptg000022l:477028-477398	1		True
+t01407	chr3	ptg000022l:322798-323165	1		True
+t01408	chr3	ptg000022l:61243-61570	1		True
+t01409	chr3	ptg000022l:1465966-1466361	1		True
+t01410	chr3	ptg000005l:3794973-3795319	1		True
+t01411	chr3	ptg000086l:4382105-4382523	1		True
+t01412	chr3	ptg000022l:1573654-1574021	1		True
+t01413	chr3	ptg000237l:176984-177351	1		True
+t01414	chr3	ptg000022l:2085585-2085960	1		True
+t01415	chr3	ptg000086l:2072763-2073132	1		True
+t01416	chr3	ptg000086l:703133-703501	1		True
+t01417	chr3	ptg000086l:3401967-3402336	1		True
+t01418	chr3	ptg000022l:2217873-2218240	1		True
+t01419	chr3	ptg000086l:1050145-1050521	1		True
+t01420	chr3	ptg000022l:178508-178932	1		True
+t01421	chr3	ptg000041l:995452-995805	2		True
+t01422	chr3	ptg000086l:2485808-2486174	1		True
+t01423	chr3	ptg000022l:940998-941364	1		True
+t01424	chr3	ptg000086l:3337016-3337363	1		True
+t01425	chr3	ptg000086l:1208868-1209243	1		True
+t01426	chr3	ptg000041l:233045-233421	3		True
+t01427	chr3	ptg000086l:2673421-2673790	2		True
+t01428	chr3	ptg000022l:1507162-1507532	1		True
+t01429	chr3	ptg000041l:139975-140343	2		True
+t01430	chr3	ptg000086l:1076153-1076519	1		True
+t01431	chr3	ptg000086l:2405821-2406187	1		True
+t01432	chr3	ptg000086l:3458401-3458769	1		True
+t01433	chr3	ptg000086l:3133890-3134257	1		True
+t01434	chr3	ptg000086l:1653996-1654348	1		True
+t01435	chr3	ptg000022l:972513-972836	1		True
+t01436	chr3	ptg000022l:515165-515534	1		True
+t01437	chr3	ptg000041l:458241-458611	1		True
+t01438	chr3	ptg000086l:818295-818671	1		True
+t01439	chr3	ptg000022l:1399809-1400179	1		True
+t01440	chr3	ptg000041l:117977-118401	1		True
+t01441	chr3	ptg000086l:3288939-3289308	1		True
+t01442	chr3	ptg000086l:1169926-1170293	1		True
+t01443	chr3	ptg000324l:49363-49730	1		True
+t01444	chr3	ptg000237l:53334-53702	1		True
+t01445	chr3	ptg000086l:2697667-2698034	1		True
+t01446	chr3	ptg000041l:538328-538699	1		True
+t01447	chr3	ptg000022l:2847159-2847520	1		True
+t01448	chr3	ptg000041l:358337-358705	1		True
+t01449	chr3	ptg000022l:2592934-2593322	1		True
+t01450	chr3	ptg000086l:3550368-3550744	1		True
+t01451	chr3	ptg000022l:1311146-1311513	1		True
+t01452	chr3	ptg000022l:1293201-1293625	1		True
+t01453	chr3	ptg000022l:1240528-1240898	2		True
+t01454	chr3	ptg000086l:2182318-2182694	2		True
+t01455	chr3	ptg000086l:3629521-3629897	1		True
+t01456	chr3	ptg000086l:876757-877127	1		True
+t01457	chr3	ptg000022l:1723153-1723515	1		True
+t01458	chr3	ptg000086l:3571695-3572065	1		True
+t01459	chr3	ptg000086l:4290184-4290553	1		True
+t01460	chr3	ptg000022l:226819-227195	1		True
+t01461	chr3	ptg000086l:1892450-1892823	1		True
+t01462	chr3	ptg000041l:830299-830666	1		True
+t01463	chr3	ptg000086l:2208289-2208713	1		True
+t01464	chr3	ptg000022l:1078894-1079261	2		True
+t01465	chr3	ptg000022l:1898375-1898751	1		True
+t01466	chr3	ptg000022l:1915972-1916282	1		True
+t01467	chr3	ptg000041l:1069404-1069720	1		True
+t01468	chr3	ptg000086l:470544-470913	1		True
+t01469	chr3	ptg000086l:2134341-2134707	1		True
+t01470	chr3	ptg000022l:1699252-1699619	1		True
+t01471	chr3	ptg000086l:1129177-1129547	1		True
+t01472	chr3	ptg000041l:437095-437464	1		True
+t01473	chr3	ptg000086l:2423851-2424217	1		True
+t01474	chr3	ptg000086l:3838625-3838991	2		True
+t01475	chr3	ptg000041l:207160-207529	1		True
+t01476	chr3	ptg000086l:4073885-4074252	3		True
+t01477	chr3	ptg000086l:1113369-1113745	1		True
+t01478	chr3	ptg000022l:1612334-1612707	1		True
+t01479	chr3	ptg000041l:1052621-1052997	1		True
+t01480	chr3	ptg000086l:2205322-2205688	1		True
+t01481	chr3	ptg000086l:1299170-1299519	1		True
+t01482	chr3	ptg000041l:558861-559219	2		True
+t01483	chr3	ptg000041l:1077441-1077834	1		True
+t01484	chr3	ptg000086l:2434427-2434803	2		True
+t01485	chr3	ptg000022l:2832515-2832886	1		True
+t01486	chr3	ptg000086l:2324536-2324862	1		True
+t01487	chr3	ptg000041l:535550-535926	1		True
+t01488	chr3	ptg000041l:114648-115016	2		True
+t01489	chr3	ptg000086l:753691-754066	1		True
+t01490	chr3	ptg000086l:1012351-1012717	1		True
+t01491	chr3	ptg000022l:739202-739568	2		True
+t01492	chr3	ptg000237l:8177-8549	1		True
+t01493	chr3	ptg000086l:3789454-3789842	1		True
+t01494	chr3	ptg000086l:3286545-3286915	2		True
+t01495	chr3	ptg000041l:89593-90015	1		True
+t01496	chr3	ptg000086l:3192687-3193034	1		True
+t01497	chr3	ptg000086l:3978746-3979116	1		True
+t01498	chr3	ptg000086l:2515694-2516070	1		True
+t01499	chr3	ptg000022l:333257-333627	1		True
+t01500	chr3	ptg000086l:1835664-1836034	1		True
+t01501	chr3	ptg000022l:2225024-2225391	1		True
+t01502	chr3	ptg000086l:4244657-4245027	1		True
+t01503	chr3	ptg000041l:71448-71818	1		True
+t01504	chr3	ptg000086l:3098719-3099089	1		True
+t01505	chr3	ptg000041l:757864-758240	1		True
+t01506	chr3	ptg000086l:2459214-2459536	1		True
+t01507	chr4	ptg000140l:1871841-1872164	1		True
+t01508	chr4	ptg000004l:14144980-14145323	1		True
+t01509	chr4	ptg000004l:14795181-14795574	1		True
+t01510	chr4	ptg000240l:12234-12624	1		True
+t01511	chr4	ptg000004l:13955856-13956245	1		True
+t01512	chr4	ptg000020l:4804633-4805001	1		True
+t01513	chr4	ptg000140l:497518-497850	1		True
+t01514	chr4	ptg000004l:13459066-13459438	1		True
+t01515	chr4	ptg000140l:366568-366950	1		True
+t01516	chr4	ptg000020l:4011750-4012097	1		True
+t01517	chr4	ptg000004l:16186313-16186663	1		True
+t01518	chr4	ptg000004l:13620888-13621266	1		True
+t01519	chr4	ptg000004l:17101616-17101953	1		True
+t01520	chr4	ptg000020l:4841979-4842348	1		True
+t01521	chr4	ptg000020l:3248756-3249124	1		True
+t01522	chr4	ptg000004l:15894646-15895000	1		True
+t01523	chr4	ptg000020l:6262988-6263364	1		True
+t01524	chr4	ptg000004l:18043186-18043579	1		True
+t01525	chr4	ptg000004l:15069214-15069563	1		True
+t01526	chr4	ptg000020l:5576595-5576962	1		True
+t01527	chr4	ptg000004l:15201431-15201790	1		True
+t01528	chr4	ptg000020l:5698974-5699343	1		True
+t01529	chr4	ptg000004l:15210014-15210347	1		True
+t01530	chr4	ptg000020l:6323776-6324165	1		True
+t01531	chr4	ptg000020l:4871671-4871973	1		True
+t01532	chr4	ptg000020l:5700789-5701157	1		True
+t01533	chr4	ptg000004l:14965590-14965978	1		True
+t01534	chr4	ptg000020l:3572266-3572615	1		True
+t01535	chr4	ptg000020l:4274753-4275102	1		True
+t01536	chr4	ptg000004l:13471365-13471742	1		True
+t01537	chr4	ptg000020l:4743284-4743659	1		True
+t01538	chr4	ptg000140l:730774-731144	1		True
+t01539	chr4	ptg000004l:16471810-16472186	3		True
+t01540	chr4	ptg000020l:7110536-7110903	1		True
+t01541	chr4	ptg000020l:6845259-6845635	1		True
+t01542	chr4	ptg000020l:5334888-5335247	1		True
+t01543	chr4	ptg000004l:15355985-15356333	1		True
+t01544	chr4	ptg000020l:5580386-5580701	1		True
+t01545	chr4	ptg000004l:15112173-15112548	1		True
+t01546	chr4	ptg000004l:17466463-17466831	1		True
+t01547	chr4	ptg000004l:17840333-17840702	1		True
+t01548	chr4	ptg000140l:1795740-1796131	1		True
+t01549	chr4	ptg000020l:5068671-5069006	1		True
+t01550	chr4	ptg000140l:1121048-1121417	1		True
+t01551	chr4	ptg000004l:17213778-17214142	1		True
+t01552	chr4	ptg000004l:15341136-15341575	1		True
+t01553	chr4	ptg000020l:7083752-7084144	1		True
+t01554	chr4	ptg000020l:5096132-5096551	1		True
+t01555	chr4	ptg000004l:15095037-15095426	1		True
+t01556	chr4	ptg000140l:608546-608876	1		True
+t01557	chr4	ptg000140l:963297-963614	1		True
+t01558	chr4	ptg000004l:16366746-16367135	1		True
+t01559	chr4	ptg000004l:16220362-16220694	1		True
+t01560	chr4	ptg000004l:14906074-14906447	1		True
+t01561	chr4	ptg000004l:16081515-16081883	1		True
+t01562	chr4	ptg000004l:18028643-18028970	1		True
+t01563	chr4	ptg000004l:16217821-16218153	2		True
+t01564	chr4	ptg000004l:16418860-16419192	3		True
+t01565	chr4	ptg000020l:4774105-4774481	1		True
+t01566	chr4	ptg000020l:4776882-4777301	1		True
+t01567	chr4	ptg000140l:1647154-1647486	1		True
+t01568	chr4	ptg000140l:93405-93704	1		True
+t01569	chr4	ptg000004l:16696117-16696432	1		True
+t01570	chr4	ptg000020l:6105692-6106059	1		True
+t01571	chr4	ptg000020l:6276669-6277008	1		True
+t01572	chr4	ptg000004l:15284454-15284802	1		True
+t01573	chr4	ptg000020l:5513184-5513553	1		True
+t01574	chr4	ptg000020l:3355811-3356178	1		True
+t01575	chr4	ptg000004l:15198246-15198593	1		True
+t01576	chr4	ptg000004l:17354465-17354840	2		True
+t01577	chr4	ptg000004l:15678668-15679029	1		True
+t01578	chr4	ptg000020l:6399055-6399431	1		True
+t01579	chr4	ptg000140l:953754-954124	1		True
+t01580	chr4	ptg000004l:14071990-14072354	1		True
+t01581	chr4	ptg000140l:1343509-1343856	1		True
+t01582	chr4	ptg000140l:368415-368780	1		True
+t01583	chr4	ptg000140l:1387210-1387559	1		True
+t01584	chr4	ptg000004l:15375594-15375982	1		True
+t01585	chr4	ptg000020l:5023823-5024192	1		True
+t01586	chr4	ptg000004l:14837098-14837474	1		True
+t01587	chr4	ptg000004l:14326911-14327272	1		True
+t01588	chr4	ptg000004l:14905708-14906073	1		True
+t01589	chr4	ptg000004l:13998044-13998408	1		True
+t01590	chr4	ptg000004l:16564394-16564782	1		True
+t01591	chr4	ptg000004l:14981382-14981702	1		True
+t01592	chr4	ptg000020l:5095759-5096131	1		True
+t01593	chr4	ptg000004l:16371487-16371835	1		True
+t01594	chr4	ptg000004l:15374487-15374875	1		True
+t01595	chr4	ptg000020l:2811983-2812359	1		True
+t01596	chr4	ptg000140l:1032021-1032389	1		True
+t01597	chr4	ptg000004l:14370021-14370326	1		True
+t01598	chr4	ptg000020l:3978862-3979210	1		True
+t01599	chr4	ptg000020l:5956986-5957354	1		True
+t01600	chr4	ptg000020l:7128111-7128500	1		True
+t01601	chr4	ptg000020l:7142396-7142778	1		True
+t01602	chr4	ptg000020l:4595430-4595785	1		True
+t01603	chr4	ptg000004l:16874568-16874944	1		True
+t01604	chr4	ptg000140l:1839961-1840330	1		True
+t01605	chr4	ptg000140l:1713051-1713419	1		True
+t01606	chr4	ptg000004l:17604971-17605317	1		True
+t01607	chr4	ptg000020l:7065288-7065677	1		True
+t01608	chr4	ptg000004l:17627825-17628218	1		True
+t01609	chr4	ptg000004l:17345499-17345865	1		True
+t01610	chr4	ptg000020l:6227772-6228139	1		True
+t01611	chr4	ptg000004l:15748263-15748630	1		True
+t01612	chr4	ptg000004l:16446308-16446646	1		True
+t01613	chr4	ptg000004l:15936802-15937138	1		True
+t01614	chr4	ptg000004l:16588793-16589161	1		True
+t01615	chr4	ptg000020l:6896361-6896692	1		True
+t01616	chr4	ptg000020l:2807632-2807999	1		True
+t01617	chr4	ptg000020l:3499740-3500075	1		True
+t01618	chr4	ptg000004l:15167586-15167956	1		True
+t01619	chr4	ptg000140l:1859733-1860098	1		True
+t01620	chr4	ptg000004l:13140689-13141056	1		True
+t01621	chr4	ptg000004l:17745289-17745656	1		True
+t01622	chr4	ptg000020l:3499301-3499739	1		True
+t01623	chr4	ptg000004l:16401900-16402232	1		True
+t01624	chr4	ptg000004l:16830442-16830811	1		True
+t01625	chr4	ptg000020l:6797834-6798180	1		True
+t01626	chr4	ptg000140l:1524913-1525258	1		True
+t01627	chr4	ptg000020l:3126178-3126572	1		True
+t01628	chr4	ptg000004l:17222341-17222706	1		True
+t01629	chr4	ptg000020l:5726909-5727243	1		True
+t01630	chr4	ptg000243l:5882-6287	1		True
+t01631	chr4	ptg000004l:15149426-15149795	1		True
+t01632	chr4	ptg000004l:14374379-14374721	1		True
+t01633	chr4	ptg000020l:6000571-6000914	1		True
+t01634	chr4	ptg000004l:14460221-14460588	1		True
+t01635	chr4	ptg000140l:344958-345282	1		True
+t01636	chr4	ptg000004l:17769336-17769705	1		True
+t01637	chr4	ptg000020l:6977284-6977651	1		True
+t01638	chr4	ptg000020l:3054708-3055075	1		True
+t01639	chr4	ptg000243l:18452-18819	1		True
+t01640	chr4	ptg000020l:3210343-3210676	1		True
+t01641	chr4	ptg000020l:6410715-6411092	1		True
+t01642	chr4	ptg000004l:14071290-14071657	1		True
+t01643	chr4	ptg000020l:6665607-6665975	1		True
+t01644	chr4	ptg000004l:15206142-15206531	1		True
+t01645	chr4	ptg000020l:3784963-3785331	1		True
+t01646	chr4	ptg000020l:4136032-4136405	1		True
+t01647	chr4	ptg000020l:5520277-5520645	1		True
+t01648	chr4	ptg000020l:6619457-6619839	1		True
+t01649	chr4	ptg000004l:17756440-17756809	1		True
+t01650	chr4	ptg000004l:17092331-17092677	1		True
+t01651	chr4	ptg000004l:15220875-15221278	1		True
+t01652	chr4	ptg000004l:17409844-17410237	1		True
+t01653	chr4	ptg000020l:4189917-4190293	1		True
+t01654	chr4	ptg000020l:3785332-3785675	1		True
+t01655	chr4	ptg000020l:6501604-6501964	1		True
+t01656	chr4	ptg000020l:4012098-4012485	1		True
+t01657	chr4	ptg000020l:4751545-4751848	1		True
+t01658	chr4	ptg000020l:4013887-4014274	2		True
+t01659	chr4	ptg000020l:5609016-5609383	1		True
+t01660	chr4	ptg000020l:5560396-5560765	1		True
+t01661	chr4	ptg000004l:17963712-17964080	1		True
+t01662	chr4	ptg000020l:4975048-4975347	1		True
+t01663	chr4	ptg000020l:3607039-3607348	1		True
+t01664	chr4	ptg000004l:15445652-15446020	1		True
+t01665	chr4	ptg000140l:462663-463040	1		True
+t01666	chr4	ptg000004l:18092593-18092956	1		True
+t01667	chr4	ptg000004l:16844501-16844877	1		True
+t01668	chr4	ptg000020l:6532380-6532769	1		True
+t01669	chr4	ptg000020l:3946908-3947296	1		True
+t01670	chr4	ptg000004l:16422965-16423341	1		True
+t01671	chr4	ptg000004l:15004015-15004433	1		True
+t01672	chr4	ptg000020l:3892432-3892795	1		True
+t01673	chr4	ptg000140l:134847-135179	1		True
+t01674	chr4	ptg000020l:5940889-5941283	1		True
+t01675	chr4	ptg000004l:15366819-15367208	1		True
+t01676	chr4	ptg000020l:3238845-3239220	1		True
+t01677	chr4	ptg000004l:15200742-15201083	1		True
+t01678	chr4	ptg000004l:13562932-13563294	1		True
+t01679	chr4	ptg000020l:2933292-2933660	1		True
+t01680	chr4	ptg000020l:5733855-5734244	1		True
+t01681	chr4	ptg000004l:14108262-14108629	1		True
+t01682	chr4	ptg000020l:3371586-3371953	1		True
+t01683	chr4	ptg000004l:14991096-14991526	1		True
+t01684	chr4	ptg000004l:16437515-16437875	1		True
+t01685	chr4	ptg000140l:467083-467449	1		True
+t01686	chr4	ptg000004l:15669865-15670207	1		True
+t01687	chr4	ptg000004l:17329911-17330243	1		True
+t01688	chr4	ptg000004l:16231699-16232063	1		True
+t01689	chr4	ptg000004l:14307110-14307478	1		True
+t01690	chr4	ptg000020l:6683457-6683837	1		True
+t01691	chr4	ptg000004l:14055147-14055515	2		True
+t01692	chr4	ptg000004l:14452479-14452855	1		True
+t01693	chr4	ptg000140l:1178051-1178432	1		True
+t01694	chr4	ptg000020l:3426761-3427071	1		True
+t01695	chr4	ptg000020l:3756616-3756978	1		True
+t01696	chr4	ptg000020l:5750631-5750948	1		True
+t01697	chr4	ptg000020l:2735460-2735828	1		True
+t01698	chr4	ptg000140l:633587-633963	1		True
+t01699	chr4	ptg000020l:5676578-5676971	1		True
+t01700	chr4	ptg000004l:16974412-16974787	1		True
+t01701	chr4	ptg000020l:4888114-4888448	1		True
+t01702	chr4	ptg000004l:18229878-18230245	1		True
+t01703	chr4	ptg000020l:6108515-6108884	1		True
+t01704	chr4	ptg000020l:7093064-7093397	1		True
+t01705	chr4	ptg000004l:14698394-14698762	1		True
+t01706	chr4	ptg000004l:16242926-16243248	1		True
+t01707	chr4	ptg000004l:17708549-17708917	1		True
+t01708	chr4	ptg000020l:4525546-4525922	1		True
+t01709	chr4	ptg000004l:14571989-14572358	2		True
+t01710	chr4	ptg000004l:15885486-15885834	1		True
+t01711	chr4	ptg000140l:3756-4080	1		True
+t01712	chr4	ptg000020l:4358730-4359064	1		True
+t01713	chr4	ptg000020l:4200053-4200399	1		True
+t01714	chr4	ptg000020l:4973719-4974078	1		True
+t01715	chr4	ptg000004l:15771106-15771470	1		True
+t01716	chr4	ptg000004l:17737430-17737797	1		True
+t01717	chr4	ptg000020l:5681727-5682062	1		True
+t01718	chr4	ptg000140l:1544766-1545133	1		True
+t01719	chr4	ptg000004l:17283507-17283854	1		True
+t01720	chr4	ptg000140l:702058-702405	1		True
+t01721	chr4	ptg000020l:6922292-6922661	1		True
+t01722	chr4	ptg000140l:242971-243354	1		True
+t01723	chr4	ptg000004l:15253749-15254115	1		True
+t01724	chr4	ptg000004l:17583424-17583785	1		True
+t01725	chr4	ptg000140l:561803-562173	1		True
+t01726	chr4	ptg000140l:13354-13697	1		True
+t01727	chr4	ptg000004l:15617191-15617572	1		True
+t01728	chr4	ptg000140l:552498-552863	1		True
+t01729	chr4	ptg000004l:16202382-16202748	1		True
+t01730	chr4	ptg000020l:6630574-6630947	1		True
+t01731	chr4	ptg000020l:5417034-5417409	1		True
+t01732	chr4	ptg000020l:3170442-3170817	1		True
+t01733	chr4	ptg000020l:5898748-5899118	1		True
+t01734	chr4	ptg000004l:17967777-17968144	1		True
+t01735	chr4	ptg000020l:3335556-3335907	1		True
+t01736	chr4	ptg000020l:6823536-6823878	1		True
+t01737	chr4	ptg000004l:14230536-14230881	1		True
+t01738	chr4	ptg000020l:3859925-3860314	1		True
+t01739	chr4	ptg000140l:113499-113831	1		True
+t01740	chr4	ptg000020l:5338713-5339061	1		True
+t01741	chr4	ptg000020l:7021215-7021585	1		True
+t01742	chr4	ptg000004l:15580957-15581321	1		True
+t01743	chr4	ptg000020l:6755988-6756332	1		True
+t01744	chr4	ptg000004l:14877515-14877904	1		True
+t01745	chr4	ptg000140l:1318956-1319322	1		True
+t01746	chr4	ptg000020l:5080015-5080382	1		True
+t01747	chr4	ptg000004l:16890540-16890875	1		True
+t01748	chr4	ptg000004l:17652172-17652546	1		True
+t01749	chr4	ptg000004l:14359046-14359390	1		True
+t01750	chr4	ptg000004l:13611436-13611815	1		True
+t01751	chr4	ptg000140l:405346-405713	1		True
+t01752	chr4	ptg000004l:14561355-14561696	1		True
+t01753	chr4	ptg000020l:2739816-2740185	1		True
+t01754	chr4	ptg000020l:3139696-3140057	1		True
+t01755	chr4	ptg000020l:3642093-3642468	1		True
+t01756	chr4	ptg000004l:16899982-16900332	1		True
+t01757	chr4	ptg000140l:514149-514525	1		True
+t01758	chr4	ptg000020l:6568370-6568719	1		True
+t01759	chr4	ptg000140l:1144053-1144429	1		True
+t01760	chr4	ptg000140l:328738-329103	1		True
+t01761	chr4	ptg000004l:14838944-14839334	1		True
+t01762	chr4	ptg000020l:7129537-7129926	1		True
+t01763	chr4	ptg000020l:4641092-4641437	1		True
+t01764	chr4	ptg000140l:1589975-1590343	1		True
+t01765	chr4	ptg000004l:17503598-17503968	1		True
+t01766	chr4	ptg000004l:13396711-13397046	1		True
+t01767	chr4	ptg000140l:744349-744713	1		True
+t01768	chr4	ptg000004l:14892285-14892631	1		True
+t01769	chr4	ptg000140l:934119-934488	1		True
+t01770	chr4	ptg000004l:17922860-17923236	1		True
+t01771	chr4	ptg000004l:13176734-13177123	1		True
+t01772	chr4	ptg000020l:6306376-6306743	1		True
+t01773	chr4	ptg000020l:3371218-3371585	1		True
+t01774	chr4	ptg000004l:15521999-15522331	1		True
+t01775	chr4	ptg000004l:14431763-14432133	1		True
+t01776	chr4	ptg000004l:16558531-16558876	1		True
+t01777	chr4	ptg000020l:4774816-4775146	1		True
+t01778	chr4	ptg000240l:12975-13351	1		True
+t01779	chr4	ptg000020l:3545202-3545577	1		True
+t01780	chr4	ptg000020l:4944920-4945266	1		True
+t01781	chr4	ptg000020l:7008277-7008610	1		True
+t01782	chr4	ptg000004l:18088876-18089265	1		True
+t01783	chr4	ptg000004l:17600671-17601063	1		True
+t01784	chr4	ptg000020l:6454281-6454670	1		True
+t01785	chr4	ptg000020l:3653728-3654090	1		True
+t01786	chr4	ptg000020l:5735299-5735646	1		True
+t01787	chr4	ptg000020l:5671836-5672196	1		True
+t01788	chr4	ptg000140l:1203256-1203645	1		True
+t01789	chr4	ptg000004l:15798551-15798893	1		True
+t01790	chr4	ptg000004l:16054614-16054983	1		True
+t01791	chr4	ptg000004l:16306389-16306757	1		True
+t01792	chr4	ptg000140l:142625-142993	1		True
+t01793	chr4	ptg000004l:2196295-2196678	1		True
+t01794	chr4	ptg000004l:17588692-17589025	1		True
+t01795	chr4	ptg000004l:13752638-13753006	1		True
+t01796	chr4	ptg000004l:14373991-14374378	1		True
+t01797	chr4	ptg000004l:13387923-13388273	1		True
+t01798	chr4	ptg000020l:2951087-2951475	1		True
+t01799	chr4	ptg000140l:1804953-1805342	1		True
+t01800	chr4	ptg000004l:13794503-13794854	1		True
+t01801	chr4	ptg000020l:4513142-4513483	1		True
+t01802	chr4	ptg000020l:6072411-6072771	1		True
+t01803	chr4	ptg000020l:2731843-2732211	1		True
+t01804	chr4	ptg000140l:1841786-1842130	1		True
+t01805	chr4	ptg000004l:13480104-13480476	1		True
+t01806	chr4	ptg000020l:4328677-4329025	1		True
+t01807	chr5	ptg000043l:1058383-1058777	1		True
+t01808	chr5	ptg000043l:1646913-1647282	1		True
+t01809	chr5	ptg000045l:183792-184168	5		True
+t01810	chr5	ptg000043l:464796-465163	2		True
+t01811	chr5	ptg000045l:407715-408085	2		True
+t01812	chr5	ptg000006l:467884-468231	1		True
+t01813	chr5	ptg000042l:500009-500377	1		True
+t01814	chr5	ptg000006l:732285-732655	1		True
+t01815	chr5	ptg000137l:1317623-1317993	1		True
+t01816	chr5	ptg000006l:538000-538366	1		True
+t01817	chr5	ptg000043l:1418522-1418892	1		True
+t01818	chr5	ptg000045l:25550-25917	2		True
+t01819	chr5	ptg000137l:1446808-1447178	1		True
+t01820	chr5	ptg000042l:1137459-1137829	1		True
+t01821	chr5	ptg000043l:2139585-2139950	1		True
+t01822	chr5	ptg000006l:468232-468632	1		True
+t01823	chr5	ptg000006l:839989-840364	1		True
+t01824	chr5	ptg000137l:527678-528046	1		True
+t01825	chr5	ptg000042l:259283-259647	1		True
+t01826	chr5	ptg000137l:324513-324886	1		True
+t01827	chr5	ptg000043l:297828-298194	1		True
+t01828	chr5	ptg000137l:1278271-1278641	1		True
+t01829	chr5	ptg000043l:2129319-2129689	1		True
+t01830	chr5	ptg000006l:426827-427203	1		True
+t01831	chr5	ptg000006l:1569842-1570208	1		True
+t01832	chr5	ptg000042l:861778-862148	1		True
+t01833	chr5	ptg000042l:1327315-1327685	1		True
+t01834	chr5	ptg000043l:215533-215888	1		True
+t01835	chr5	ptg000247l:21966-22336	1		True
+t01836	chr5	ptg000043l:721864-722234	1		True
+t01837	chr5	ptg000043l:2167700-2168025	1		True
+t01838	chr5	ptg000042l:439479-439911	1		True
+t01839	chr5	ptg000042l:942719-943089	2		True
+t01840	chr5	ptg000043l:1661163-1661538	1		True
+t01841	chr5	ptg000006l:532427-532803	1		True
+t01842	chr5	ptg000043l:145688-146056	1		True
+t01843	chr5	ptg000043l:1495595-1495968	1		True
+t01844	chr5	ptg000045l:319685-320031	1		True
+t01845	chr5	ptg000043l:1190329-1190696	1		True
+t01846	chr5	ptg000043l:1783928-1784289	1		True
+t01847	chr5	ptg000137l:16542-16912	1		True
+t01848	chr5	ptg000006l:483247-483616	1		True
+t01849	chr5	ptg000043l:2206308-2206678	1		True
+t01850	chr5	ptg000006l:2062207-2062542	1		True
+t01851	chr5	ptg000043l:560096-560466	1		True
+t01852	chr5	ptg000043l:2184548-2184967	1		True
+t01853	chr5	ptg000042l:895851-896231	3		True
+t01854	chr5	ptg000137l:1182177-1182544	1		True
+t01855	chr5	ptg000042l:763445-763812	1		True
+t01856	chr5	ptg000043l:1823421-1823788	1		True
+t01857	chr5	ptg000043l:278166-278542	1		True
+t01858	chr5	ptg000137l:924869-925236	1		True
+t01859	chr5	ptg000006l:714937-715243	1		True
+t01860	chr5	ptg000042l:642560-642931	1		True
+t01861	chr5	ptg000137l:456936-457306	2		True
+t01862	chr5	ptg000043l:687946-688342	1		True
+t01863	chr5	ptg000006l:271773-272140	1		True
+t01864	chr5	ptg000042l:68918-69294	3		True
+t01865	chr5	ptg000043l:2031488-2031855	2		True
+t01866	chr5	ptg000042l:165996-166366	1		True
+t01867	chr5	ptg000043l:1182459-1182835	1		True
+t01868	chr5	ptg000248l:5418-5784	1		True
+t01869	chr5	ptg000045l:94279-94655	1		True
+t01870	chr5	ptg000006l:1841135-1841484	1		True
+t01871	chr5	ptg000045l:189526-189893	2		True
+t01872	chr5	ptg000043l:553397-553765	1		True
+t01873	chr5	ptg000043l:915023-915392	2		True
+t01874	chr5	ptg000043l:1217063-1217433	1		True
+t01875	chr5	ptg000137l:507926-508296	1		True
+t01876	chr5	ptg000043l:2168026-2168397	1		True
+t01877	chr5	ptg000137l:85895-86222	1		True
+t01878	chr5	ptg000042l:126035-126394	1		True
+t01879	chr5	ptg000006l:13308-13647	1		True
+t01880	chr5	ptg000006l:1502826-1503196	1		True
+t01881	chr5	ptg000006l:4899963-4900334	1		True
+t01882	chr5	ptg000043l:2032972-2033387	1		True
+t01883	chr5	ptg000137l:827294-827665	1		True
+t01884	chr5	ptg000006l:797389-797765	1		True
+t01885	chr5	ptg000043l:1216315-1216685	1		True
+t01886	chr5	ptg000006l:1489803-1490170	1		True
+t01887	chr5	ptg000006l:2018580-2018926	1		True
+t01888	chr5	ptg000042l:356695-357062	1		True
+t01889	chr5	ptg000043l:1449705-1450092	1		True
+t01890	chr5	ptg000137l:1087658-1088028	1		True
+t01891	chr5	ptg000137l:547176-547552	1		True
+t01892	chr5	ptg000043l:594531-594898	1		True
+t01893	chr5	ptg000137l:393739-394105	1		True
+t01894	chr5	ptg000137l:204506-204882	2		True
+t01895	chr5	ptg000137l:1111494-1111860	1		True
+t01896	chr5	ptg000137l:1463209-1463577	1		True
+t01897	chr5	ptg000006l:1408881-1409186	1		True
+t01898	chr5	ptg000006l:1055835-1056211	1		True
+t01899	chr5	ptg000043l:1446813-1447206	1		True
+t01900	chr5	ptg000137l:353301-353667	2		True
+t01901	chr5	ptg000248l:13800-14176	1		True
+t01902	chr5	ptg000042l:848742-849111	2		True
+t01903	chr5	ptg000006l:1684773-1685142	1		True
+t01904	chr5	ptg000006l:741197-741566	1		True
+t01905	chr5	ptg000042l:1082941-1083301	1		True
+t01906	chr5	ptg000006l:1275273-1275632	1		True
+t01907	chr5	ptg000006l:98944-99319	1		True
+t01908	chr5	ptg000042l:321808-322178	1		True
+t01909	chr5	ptg000043l:140709-141087	1		True
+t01910	chr5	ptg000045l:379082-379448	1		True
+t01911	chr5	ptg000006l:495004-495375	1		True
+t01912	chr5	ptg000137l:257567-257937	1		True
+t01913	chr5	ptg000042l:1101018-1101388	1		True
+t01914	chr5	ptg000043l:349054-349422	1		True
+t01915	chr5	ptg000045l:214470-214829	1		True
+t01916	chr5	ptg000043l:866845-867215	2		True
+t01917	chr5	ptg000137l:716363-716739	1		True
+t01918	chr5	ptg000043l:1098580-1098947	1		True
+t01919	chr5	ptg000043l:1323417-1323752	1		True
+t01920	chr5	ptg000042l:807928-808294	2		True
+t01921	chr5	ptg000045l:128109-128485	1		True
+t01922	chr5	ptg000043l:1560722-1561089	1		True
+t01923	chr5	ptg000043l:2198924-2199293	1		True
+t01924	chr5	ptg000042l:328671-329039	1		True
+t01925	chr5	ptg000006l:37693-38062	1		True
+t01926	chr5	ptg000043l:159024-159345	1		True
+t01927	chr5	ptg000043l:1082957-1083327	1		True
+t01928	chr5	ptg000043l:66483-66805	1		True
+t01929	chr5	ptg000006l:1351732-1352101	1		True
+t01930	chr5	ptg000045l:441124-441500	4		True
+t01931	chr5	ptg000137l:1430973-1431340	1		True
+t01932	chr5	ptg000006l:2138928-2139304	1		True
+t01933	chr5	ptg000137l:431418-431784	2		True
+t01934	chr5	ptg000042l:127888-128255	1		True
+t01935	chr5	ptg000045l:61129-61511	2		True
+t01936	chr5	ptg000042l:188210-188580	1		True
+t01937	chr5	ptg000043l:1468968-1469334	1		True
+t01938	chr5	ptg000042l:332010-332379	1		True
+t01939	chr5	ptg000042l:375512-375879	1		True
+t01940	chr5	ptg000006l:903684-904008	1		True
+t01941	chr5	ptg000137l:1061281-1061657	1		True
+t01942	chr5	ptg000006l:1136484-1136851	1		True
+t01943	chr5	ptg000043l:1217801-1218180	1		True
+t01944	chr5	ptg000043l:524656-525029	1		True
+t01945	chr5	ptg000137l:1218458-1218824	1		True
+t01946	chr5	ptg000043l:1189958-1190328	1		True
+t01947	chr5	ptg000042l:697819-698186	2		True
+t01948	chr5	ptg000006l:1148398-1148767	1		True
+t01949	chr5	ptg000043l:1775696-1776056	1		True
+t01950	chr5	ptg000043l:84932-85257	1		True
+t01951	chr5	ptg000042l:331636-332009	1		True
+t01952	chr5	ptg000006l:2024857-2025199	1		True
+t01953	chr5	ptg000043l:1269327-1269639	1		True
+t01954	chr5	ptg000042l:131682-132052	1		True
+t01955	chr5	ptg000137l:363706-364073	2		True
+t01956	chr5	ptg000137l:701421-701775	1		True
+t01957	chr5	ptg000006l:266588-266893	1		True
+t01958	chr5	ptg000043l:1634653-1635022	1		True
+t01959	chr5	ptg000137l:1055715-1056090	2		True
+t01960	chr5	ptg000043l:2200401-2200777	1		True
+t01961	chr5	ptg000006l:484364-484731	1		True
+t01962	chr5	ptg000006l:822470-822840	1		True
+t01963	chr5	ptg000006l:334967-335336	1		True
+t01964	chr5	ptg000137l:173133-173499	1		True
+t01965	chr5	ptg000006l:1084401-1084769	1		True
+t01966	chr5	ptg000043l:1073624-1074000	1		True
+t01967	chr5	ptg000137l:483566-483935	1		True
+t01968	chr5	ptg000006l:1144304-1144674	1		True
+t01969	chr5	ptg000006l:379639-380009	1		True
+t01970	chr5	ptg000043l:1726625-1726995	1		True
+t01971	chr5	ptg000042l:1159381-1159751	1		True
+t01972	chr5	ptg000042l:759834-760217	1		True
+t01973	chr5	ptg000137l:766912-767282	1		True
+t01974	chr5	ptg000137l:1050086-1050461	2		True
+t01975	chr5	ptg000043l:1704519-1704888	1		True
+t01976	chr5	ptg000043l:2028508-2028884	1		True
+t01977	chr5	ptg000006l:1661299-1661667	1		True
+t01978	chr5	ptg000006l:1260555-1260921	1		True
+t01979	chr5	ptg000006l:1209106-1209476	1		True
+t01980	chr5	ptg000006l:88573-88939	2		True
+t01981	chr5	ptg000137l:1509341-1509770	1		True
+t01982	chr5	ptg000006l:1573841-1574217	1		True
+t01983	chr5	ptg000042l:805718-806084	2		True
+t01984	chr5	ptg000006l:1815273-1815616	1		True
+t01985	chr5	ptg000006l:1315576-1315943	1		True
+t01986	chr5	ptg000043l:1723658-1724028	1		True
+t01987	chr5	ptg000045l:355163-355530	1		True
+t01988	chr5	ptg000042l:1176732-1177108	1		True
+t01989	chr5	ptg000006l:402347-402726	1		True
+t01990	chr5	ptg000137l:766176-766543	1		True
+t01991	chr5	ptg000043l:2022366-2022733	1		True
+t01992	chr5	ptg000006l:1146529-1146905	1		True
+t01993	chr5	ptg000137l:228232-228602	2		True
+t01994	chr5	ptg000137l:318208-318577	1		True
+t01995	chr5	ptg000006l:901922-902249	1		True
+t01996	chr5	ptg000043l:1367603-1367970	1		True
+t01997	chr5	ptg000043l:1083704-1084098	1		True
+t01998	chr5	ptg000006l:734142-734508	1		True
+t01999	chr5	ptg000006l:1667858-1668190	1		True
+t02000	chr5	ptg000006l:1329864-1330234	1		True
+t02001	chr5	ptg000042l:883413-883765	1		True
+t02002	chr5	ptg000042l:891920-892279	1		True
+t02003	chr5	ptg000043l:518329-518693	1		True
+t02004	chr5	ptg000042l:60758-61128	1		True
+t02005	chr5	ptg000137l:765059-765429	1		True
+t02006	chr5	ptg000137l:244537-244914	2		True
+t02007	chr5	ptg000137l:1425001-1425372	1		True
+t02008	chr5	ptg000137l:546805-547175	1		True
+t02009	chr5	ptg000042l:618036-618415	1		True
+t02010	chr5	ptg000006l:1059309-1059675	1		True
+t02011	chr5	ptg000006l:820616-820986	1		True
+t02012	chr5	ptg000043l:1005687-1006057	1		True
+t02013	chr5	ptg000006l:1320787-1321153	1		True
+t02014	chr5	ptg000043l:840264-840630	1		True
+t02015	chr5	ptg000043l:1302963-1303328	1		True
+t02016	chr5	ptg000043l:475554-475920	1		True
+t02017	chr5	ptg000137l:755397-755767	1		True
+t02018	chr5	ptg000006l:566516-566861	1		True
+t02019	chr5	ptg000006l:34360-34736	1		True
+t02020	chr5	ptg000042l:1257319-1257685	1		True
+t02021	chr5	ptg000042l:598110-598456	3		True
+t02022	chr5	ptg000043l:945898-946263	1		True
+t02023	chr5	ptg000006l:1150615-1150991	9		True
+t02024	chr5	ptg000042l:997425-997795	2		True
+t02025	chr5	ptg000043l:603204-603571	1		True
+t02026	chr5	ptg000043l:1884037-1884404	1		True
+t02027	chr5	ptg000006l:1231166-1231535	1		True
+t02028	chr5	ptg000006l:1182911-1183281	1		True
+t02029	chr5	ptg000043l:3357-3724	2		True
+t02030	chr5	ptg000006l:394564-394932	1		True
+t02031	chr5	ptg000043l:956594-956968	1		True
+t02032	chr5	ptg000006l:1392490-1392858	1		True
+t02033	chr5	ptg000006l:1055090-1055457	1		True
+t02034	chr5	ptg000137l:44030-44400	1		True
+t02035	chr5	ptg000006l:964828-965182	1		True
+t02036	chr5	ptg000006l:615386-615756	1		True
+t02037	chr5	ptg000006l:441121-441486	1		True
+t02038	chr5	ptg000043l:1009782-1010149	1		True
+t02039	chr5	ptg000043l:425735-426163	1		True
+t02040	chr5	ptg000042l:1047166-1047469	1		True
+t02041	chr5	ptg000043l:1952806-1953173	1		True
+t02042	chr5	ptg000043l:1967461-1967831	1		True
+t02043	chr5	ptg000042l:736194-736560	1		True
+t02044	chr5	ptg000043l:1802523-1802893	2		True
+t02045	chr5	ptg000042l:563796-564166	12		True
+t02046	chr5	ptg000137l:148601-148977	1		True
+t02047	chr5	ptg000137l:71138-71514	1		True
+t02048	chr5	ptg000043l:1218917-1219287	1		True
+t02049	chr5	ptg000045l:78002-78374	1		True
+t02050	chr5	ptg000006l:1110976-1111346	1		True
+t02051	chr5	ptg000043l:1031448-1031815	3		True
+t02052	chr5	ptg000043l:1333898-1334287	1		True
+t02053	chr5	ptg000042l:1013708-1014083	2		True
+t02054	chr5	ptg000006l:686098-686464	1		True
+t02055	chr5	ptg000042l:1262728-1263104	1		True
+t02056	chr5	ptg000137l:765806-766175	1		True
+t02057	chr5	ptg000042l:1208354-1208730	1		True
+t02058	chr5	ptg000137l:1439519-1439884	1		True
+t02059	chr5	ptg000006l:188693-189063	1		True
+t02060	chr5	ptg000043l:1691006-1691382	1		True
+t02061	chr5	ptg000006l:338308-338674	1		True
+t02062	chr5	ptg000043l:919108-919477	1		True
+t02063	chr5	ptg000042l:321069-321417	1		True
+t02064	chr5	ptg000042l:107401-107767	3		True
+t02065	chr5	ptg000043l:1081850-1082220	1		True
+t02066	chr5	ptg000137l:830535-830860	1		True
+t02067	chr5	ptg000006l:1849344-1849693	1		True
+t02068	chr5	ptg000006l:1488688-1489057	1		True
+t02069	chr5	ptg000043l:1797609-1797985	3		True
+t02070	chr5	ptg000043l:102035-102424	1		True
+t02071	chr5	ptg000006l:952266-952636	1		True
+t02072	chr5	ptg000042l:923033-923403	1		True
+t02073	chr5	ptg000043l:1375198-1375568	1		True
+t02074	chr5	ptg000006l:1464666-1465042	2		True
+t02075	chr5	ptg000006l:459048-459422	1		True
+t02076	chr5	ptg000137l:911481-911847	1		True
+t02077	chr5	ptg000006l:2078411-2078795	1		True
+t02078	chr5	ptg000043l:1003076-1003446	1		True
+t02079	chr5	ptg000006l:1584164-1584533	1		True
+t02080	chr5	ptg000006l:1215138-1215514	1		True
+t02081	chr5	ptg000006l:1856489-1856793	1		True
+t02082	chr5	ptg000006l:1245384-1245760	1		True
+t02083	chr5	ptg000137l:921889-922265	1		True
+t02084	chr5	ptg000042l:1023661-1024036	1		True
+t02085	chr5	ptg000043l:1493732-1494102	2		True
+t02086	chr5	ptg000006l:1382031-1382396	1		True
+t02087	chr5	ptg000043l:1934014-1934327	1		True
+t02088	chr5	ptg000043l:674663-675030	1		True
+t02089	chr5	ptg000006l:1991936-1992303	1		True
+t02090	chr5	ptg000006l:120191-120567	2		True
+t02091	chr5	ptg000137l:933178-933534	1		True
+t02092	chr5	ptg000043l:349423-349791	1		True
+t02093	chr5	ptg000043l:1539190-1539560	1		True
+t02094	chr5	ptg000137l:1256389-1256755	1		True
+t02095	chr5	ptg000006l:1656854-1657222	1		True
+t02096	chr5	ptg000137l:1095440-1095870	1		True
+t02097	chr5	ptg000043l:1767922-1768282	1		True
+t02098	chr5	ptg000042l:1150431-1150820	1		True
+t02099	chr5	ptg000006l:2018218-2018579	1		True
+t02100	chr5	ptg000006l:1112082-1112446	1		True
+t02101	chr5	ptg000043l:354092-354439	1		True
+t02102	chr5	ptg000137l:901457-901824	2		True
+t02103	chr5	ptg000042l:754562-754956	1		True
+t02104	chr5	ptg000043l:1283059-1283435	1		True
+t02105	chr5	ptg000042l:549072-549449	1		True
+t02106	chr5	ptg000006l:1154234-1154601	1		True
+t02107	chr6	ptg000027l:6681090-6681427	1		True
+t02108	chr6	ptg000027l:54267-54614	1		True
+t02109	chr6	ptg000027l:3065815-3066185	1		True
+t02110	chr6	ptg000027l:1595765-1596131	1		True
+t02111	chr6	ptg000027l:4684708-4685077	1		True
+t02112	chr6	ptg000027l:2500844-2501216	1		True
+t02113	chr6	ptg000027l:6357859-6358181	1		True
+t02114	chr6	ptg000027l:4424739-4425109	1		True
+t02115	chr6	ptg000027l:4736909-4737279	2		True
+t02116	chr6	ptg000027l:3480979-3481355	1		True
+t02117	chr6	ptg000027l:5540211-5540573	1		True
+t02118	chr6	ptg000027l:4989848-4990229	1		True
+t02119	chr6	ptg000027l:535814-536183	1		True
+t02120	chr6	ptg000027l:2623460-2623823	1		True
+t02121	chr6	ptg000027l:6873680-6874069	1		True
+t02122	chr6	ptg000027l:4842220-4842590	1		True
+t02123	chr6	ptg000027l:2240088-2240463	1		True
+t02124	chr6	ptg000027l:1555727-1556103	1		True
+t02125	chr6	ptg000027l:5488786-5489161	1		True
+t02126	chr6	ptg000027l:4169110-4169486	1		True
+t02127	chr6	ptg000027l:6159127-6159503	1		True
+t02128	chr6	ptg000027l:2707740-2708110	1		True
+t02129	chr6	ptg000027l:597748-598116	1		True
+t02130	chr6	ptg000027l:1308740-1309109	1		True
+t02131	chr6	ptg000027l:4617692-4618057	1		True
+t02132	chr6	ptg000027l:3314222-3314592	1		True
+t02133	chr6	ptg000027l:874840-875206	1		True
+t02134	chr6	ptg000027l:3206630-3207006	1		True
+t02135	chr6	ptg000027l:2942109-2942501	1		True
+t02136	chr6	ptg000027l:5484720-5485085	1		True
+t02137	chr6	ptg000027l:3818520-3818898	1		True
+t02138	chr6	ptg000027l:1536951-1537319	1		True
+t02139	chr6	ptg000027l:3052056-3052427	1		True
+t02140	chr6	ptg000027l:4462003-4462370	1		True
+t02141	chr6	ptg000027l:5687532-5687907	1		True
+t02142	chr6	ptg000027l:4698851-4699218	1		True
+t02143	chr6	ptg000027l:608492-608860	1		True
+t02144	chr6	ptg000027l:4885724-4886074	1		True
+t02145	chr6	ptg000027l:4171708-4172078	3		True
+t02146	chr6	ptg000027l:1936142-1936492	1		True
+t02147	chr6	ptg000027l:7028480-7028828	1		True
+t02148	chr6	ptg000027l:2526591-2527011	1		True
+t02149	chr6	ptg000027l:290688-291085	1		True
+t02150	chr6	ptg000027l:6485596-6485965	1		True
+t02151	chr6	ptg000027l:4303796-4304162	2		True
+t02152	chr6	ptg000027l:1003705-1004074	1		True
+t02153	chr6	ptg000027l:2638614-2638983	1		True
+t02154	chr6	ptg000027l:1955309-1955754	1		True
+t02155	chr6	ptg000027l:1089528-1089878	1		True
+t02156	chr6	ptg000027l:2019067-2019495	1		True
+t02157	chr6	ptg000027l:5230143-5230513	1		True
+t02158	chr6	ptg000027l:3789559-3789929	1		True
+t02159	chr6	ptg000027l:375167-375536	1		True
+t02160	chr6	ptg000027l:872982-873352	1		True
+t02161	chr6	ptg000027l:6398924-6399300	1		True
+t02162	chr6	ptg000027l:3538890-3539257	1		True
+t02163	chr6	ptg000027l:1642315-1642685	6		True
+t02164	chr6	ptg000027l:6365137-6365513	1		True
+t02165	chr6	ptg000027l:630939-631308	1		True
+t02166	chr6	ptg000027l:5998155-5998525	1		True
+t02167	chr6	ptg000027l:3067292-3067668	1		True
+t02168	chr6	ptg000027l:4080788-4081152	1		True
+t02169	chr6	ptg000027l:2768688-2769059	1		True
+t02170	chr6	ptg000027l:4055198-4055568	1		True
+t02171	chr6	ptg000027l:1552435-1552846	1		True
+t02172	chr6	ptg000027l:4753094-4753461	3		True
+t02173	chr6	ptg000027l:75553-75929	1		True
+t02174	chr6	ptg000027l:6300700-6301048	1		True
+t02175	chr6	ptg000027l:2791871-2792237	1		True
+t02176	chr6	ptg000027l:1814499-1814813	1		True
+t02177	chr6	ptg000027l:4575824-4576192	1		True
+t02178	chr6	ptg000027l:1740805-1741152	1		True
+t02179	chr6	ptg000027l:3505629-3506050	1		True
+t02180	chr6	ptg000027l:6361162-6361486	1		True
+t02181	chr6	ptg000027l:4181396-4181766	1		True
+t02182	chr6	ptg000027l:2218557-2218923	1		True
+t02183	chr6	ptg000027l:6332872-6333234	1		True
+t02184	chr6	ptg000027l:2813234-2813639	1		True
+t02185	chr6	ptg000027l:788550-788944	1		True
+t02186	chr6	ptg000027l:6930621-6930978	1		True
+t02187	chr6	ptg000027l:4431443-4431819	1		True
+t02188	chr6	ptg000027l:931804-932172	1		True
+t02189	chr6	ptg000027l:4656138-4656500	1		True
+t02190	chr6	ptg000027l:4195240-4195607	1		True
+t02191	chr6	ptg000027l:6723794-6724150	1		True
+t02192	chr6	ptg000027l:3407187-3407553	1		True
+t02193	chr6	ptg000027l:842052-842429	1		True
+t02194	chr6	ptg000027l:5762545-5762911	1		True
+t02195	chr6	ptg000027l:4448854-4449221	1		True
+t02196	chr6	ptg000027l:293442-293832	1		True
+t02197	chr6	ptg000027l:574885-575251	1		True
+t02198	chr6	ptg000027l:1868910-1869286	1		True
+t02199	chr6	ptg000027l:3910053-3910423	1		True
+t02200	chr6	ptg000027l:6254800-6255169	1		True
+t02201	chr6	ptg000027l:6034777-6035147	1		True
+t02202	chr6	ptg000027l:6896376-6896744	1		True
+t02203	chr6	ptg000027l:3820752-3821128	1		True
+t02204	chr6	ptg000027l:6233625-6234062	1		True
+t02205	chr6	ptg000027l:6531082-6531446	1		True
+t02206	chr6	ptg000027l:1689275-1689644	1		True
+t02207	chr6	ptg000027l:100727-101103	1		True
+t02208	chr6	ptg000027l:1200416-1200786	1		True
+t02209	chr6	ptg000027l:1883655-1884025	1		True
+t02210	chr6	ptg000027l:3347213-3347602	1		True
+t02211	chr6	ptg000027l:4698412-4698850	1		True
+t02212	chr6	ptg000027l:1013384-1013708	3		True
+t02213	chr6	ptg000027l:5561011-5561387	1		True
+t02214	chr6	ptg000027l:5925603-5925972	1		True
+t02215	chr6	ptg000027l:1181746-1182111	1		True
+t02216	chr6	ptg000027l:3479152-3479491	1		True
+t02217	chr6	ptg000027l:1170040-1170416	1		True
+t02218	chr6	ptg000027l:2946576-2946942	1		True
+t02219	chr6	ptg000027l:6009349-6009725	5		True
+t02220	chr6	ptg000027l:70851-71230	1		True
+t02221	chr6	ptg000027l:4406247-4406617	1		True
+t02222	chr6	ptg000027l:3770595-3770960	1		True
+t02223	chr6	ptg000027l:5040094-5040417	1		True
+t02224	chr6	ptg000027l:1795678-1796047	1		True
+t02225	chr6	ptg000027l:1035012-1035388	1		True
+t02226	chr6	ptg000027l:4557621-4557990	1		True
+t02227	chr6	ptg000027l:1489955-1490324	1		True
+t02228	chr6	ptg000027l:4467917-4468293	1		True
+t02229	chr6	ptg000027l:3328382-3328758	2		True
+t02230	chr6	ptg000027l:5584800-5585176	1		True
+t02231	chr6	ptg000027l:1971082-1971466	1		True
+t02232	chr6	ptg000027l:2252694-2253060	1		True
+t02233	chr6	ptg000027l:3362789-3363165	1		True
+t02234	chr6	ptg000027l:2904486-2904853	1		True
+t02235	chr6	ptg000027l:3560452-3560822	1		True
+t02236	chr6	ptg000027l:5382264-5382631	1		True
+t02237	chr6	ptg000027l:5874653-5875029	1		True
+t02238	chr6	ptg000027l:6457932-6458299	1		True
+t02239	chr6	ptg000027l:4727240-4727615	1		True
+t02240	chr6	ptg000027l:97029-97399	1		True
+t02241	chr6	ptg000027l:5985164-5985530	1		True
+t02242	chr6	ptg000027l:1025808-1026168	1		True
+t02243	chr6	ptg000027l:5955902-5956278	1		True
+t02244	chr6	ptg000027l:2616797-2617236	1		True
+t02245	chr6	ptg000027l:5431864-5432234	1		True
+t02246	chr6	ptg000027l:2754340-2754717	1		True
+t02247	chr6	ptg000027l:2750498-2750831	1		True
+t02248	chr6	ptg000027l:4913578-4913945	1		True
+t02249	chr6	ptg000027l:719943-720313	1		True
+t02250	chr6	ptg000027l:6173546-6173913	1		True
+t02251	chr6	ptg000027l:5682717-5683085	1		True
+t02252	chr6	ptg000027l:5890305-5890681	1		True
+t02253	chr6	ptg000027l:6811202-6811547	1		True
+t02254	chr6	ptg000027l:6459039-6459415	9		True
+t02255	chr6	ptg000027l:5881720-5882087	1		True
+t02256	chr6	ptg000027l:532103-532479	1		True
+t02257	chr6	ptg000027l:1228681-1229048	1		True
+t02258	chr6	ptg000027l:3335535-3335902	1		True
+t02259	chr6	ptg000027l:413499-413817	1		True
+t02260	chr6	ptg000027l:3999893-4000263	1		True
+t02261	chr6	ptg000027l:2427039-2427406	1		True
+t02262	chr6	ptg000027l:1275613-1275998	1		True
+t02263	chr6	ptg000027l:2651453-2651829	2		True
+t02264	chr6	ptg000027l:1778952-1779328	1		True
+t02265	chr6	ptg000027l:6467220-6467590	1		True
+t02266	chr6	ptg000027l:332363-332739	1		True
+t02267	chr6	ptg000027l:6101174-6101544	1		True
+t02268	chr6	ptg000027l:5064218-5064588	1		True
+t02269	chr6	ptg000027l:5201361-5201727	1		True
+t02270	chr6	ptg000027l:4443652-4444019	1		True
+t02271	chr6	ptg000027l:4075958-4076328	1		True
+t02272	chr6	ptg000027l:6038841-6039209	1		True
+t02273	chr6	ptg000027l:3820381-3820751	1		True
+t02274	chr6	ptg000027l:5279179-5279539	1		True
+t02275	chr6	ptg000027l:3262979-3263403	1		True
+t02276	chr6	ptg000027l:5831282-5831652	1		True
+t02277	chr6	ptg000027l:5990354-5990721	1		True
+t02278	chr6	ptg000027l:4223674-4224041	1		True
+t02279	chr6	ptg000027l:4250825-4251201	1		True
+t02280	chr6	ptg000027l:6941239-6941600	1		True
+t02281	chr6	ptg000027l:6202233-6202600	1		True
+t02282	chr6	ptg000027l:3354361-3354728	1		True
+t02283	chr6	ptg000027l:1149286-1149654	1		True
+t02284	chr6	ptg000027l:1402037-1402407	1		True
+t02285	chr6	ptg000027l:602609-602937	1		True
+t02286	chr6	ptg000027l:1232778-1233154	1		True
+t02287	chr6	ptg000027l:474042-474409	1		True
+t02288	chr6	ptg000027l:247331-247697	1		True
+t02289	chr6	ptg000027l:2609690-2610061	1		True
+t02290	chr6	ptg000027l:5950368-5950733	1		True
+t02291	chr6	ptg000027l:6337401-6337771	1		True
+t02292	chr6	ptg000027l:3557853-3558223	1		True
+t02293	chr6	ptg000027l:4017734-4018100	3		True
+t02294	chr6	ptg000027l:1131500-1131874	1		True
+t02295	chr6	ptg000027l:702684-703060	1		True
+t02296	chr6	ptg000027l:5097217-5097582	1		True
+t02297	chr6	ptg000027l:6059585-6059955	1		True
+t02298	chr6	ptg000027l:987496-987863	1		True
+t02299	chr6	ptg000027l:239882-240252	1		True
+t02300	chr6	ptg000027l:1547392-1547765	1		True
+t02301	chr6	ptg000027l:2400485-2400854	1		True
+t02302	chr6	ptg000027l:378779-379148	1		True
+t02303	chr6	ptg000027l:297975-298350	1		True
+t02304	chr6	ptg000027l:1615340-1615711	1		True
+t02305	chr6	ptg000027l:6824179-6824524	1		True
+t02306	chr6	ptg000027l:111113-111483	1		True
+t02307	chr6	ptg000027l:5882088-5882464	1		True
+t02308	chr6	ptg000027l:865202-865579	1		True
+t02309	chr6	ptg000027l:804677-805044	1		True
+t02310	chr6	ptg000027l:2561145-2561555	1		True
+t02311	chr6	ptg000027l:1723906-1724299	1		True
+t02312	chr6	ptg000027l:3559709-3560085	1		True
+t02313	chr6	ptg000027l:5875379-5875772	1		True
+t02314	chr6	ptg000027l:6064388-6064757	1		True
+t02315	chr6	ptg000027l:6479653-6480020	1		True
+t02316	chr6	ptg000027l:3878069-3878436	1		True
+t02317	chr6	ptg000027l:4914699-4915075	1		True
+t02318	chr6	ptg000027l:704922-705288	1		True
+t02319	chr6	ptg000027l:1322794-1323120	1		True
+t02320	chr6	ptg000027l:3931781-3932151	1		True
+t02321	chr6	ptg000027l:2033593-2033963	1		True
+t02322	chr6	ptg000027l:1789748-1790124	1		True
+t02323	chr6	ptg000027l:2075703-2076073	1		True
+t02324	chr6	ptg000027l:1019652-1020023	1		True
+t02325	chr6	ptg000027l:4520221-4520590	1		True
+t02326	chr6	ptg000027l:5143599-5143966	1		True
+t02327	chr6	ptg000027l:4732097-4732472	1		True
+t02328	chr6	ptg000027l:3897504-3897874	1		True
+t02329	chr6	ptg000027l:2766581-2766927	1		True
+t02330	chr6	ptg000027l:526555-526925	1		True
+t02331	chr6	ptg000027l:450831-451207	1		True
+t02332	chr6	ptg000027l:225986-226356	1		True
+t02333	chr6	ptg000027l:3814816-3815192	1		True
+t02334	chr6	ptg000027l:2157578-2157912	1		True
+t02335	chr6	ptg000027l:2054035-2054411	1		True
+t02336	chr6	ptg000027l:3005164-3005531	1		True
+t02337	chr6	ptg000027l:3047590-3047957	2		True
+t02338	chr6	ptg000027l:3107388-3107765	1		True
+t02339	chr6	ptg000027l:6244562-6244938	1		True
+t02340	chr6	ptg000027l:5708084-5708501	1		True
+t02341	chr6	ptg000027l:1937983-1938307	2		True
+t02342	chr6	ptg000027l:6825640-6826028	1		True
+t02343	chr6	ptg000027l:3864267-3864634	1		True
+t02344	chr6	ptg000027l:6762647-6762970	1		True
+t02345	chr6	ptg000027l:5367664-5367985	1		True
+t02346	chr6	ptg000027l:3318125-3318487	1		True
+t02347	chr6	ptg000027l:3196529-3196961	1		True
+t02348	chr6	ptg000027l:2620440-2620790	1		True
+t02349	chr6	ptg000027l:5733902-5734269	1		True
+t02350	chr6	ptg000027l:6443837-6444207	1		True
+t02351	chr6	ptg000027l:4224042-4224411	1		True
+t02352	chr6	ptg000027l:5383003-5383379	1		True
+t02353	chr6	ptg000027l:3915133-3915498	1		True
+t02354	chr6	ptg000027l:1232038-1232405	1		True
+t02355	chr6	ptg000027l:3846690-3847055	1		True
+t02356	chr6	ptg000027l:4615461-4615828	1		True
+t02357	chr6	ptg000027l:5146937-5147307	1		True
+t02358	chr6	ptg000027l:5585177-5585547	1		True
+t02359	chr6	ptg000027l:2424812-2425179	1		True
+t02360	chr6	ptg000027l:4531386-4531752	1		True
+t02361	chr6	ptg000027l:4542132-4542500	1		True
+t02362	chr6	ptg000027l:6654952-6655282	1		True
+t02363	chr6	ptg000027l:4474217-4474584	1		True
+t02364	chr6	ptg000027l:3545971-3546337	2		True
+t02365	chr6	ptg000027l:1296030-1296399	2		True
+t02366	chr6	ptg000027l:1086171-1086560	1		True
+t02367	chr6	ptg000027l:3546706-3547076	1		True
+t02368	chr6	ptg000027l:1002584-1002951	2		True
+t02369	chr6	ptg000027l:6202601-6203009	1		True
+t02370	chr6	ptg000027l:718839-719209	1		True
+t02371	chr6	ptg000027l:3118662-3119030	1		True
+t02372	chr6	ptg000027l:4457393-4457769	2		True
+t02373	chr6	ptg000027l:2876651-2877078	1		True
+t02374	chr6	ptg000027l:1717781-1718098	1		True
+t02375	chr6	ptg000027l:3742476-3742863	1		True
+t02376	chr6	ptg000027l:3261865-3262240	1		True
+t02377	chr6	ptg000027l:1255285-1255674	1		True
+t02378	chr6	ptg000027l:6556312-6556644	1		True
+t02379	chr6	ptg000027l:4457027-4457392	1		True
+t02380	chr6	ptg000027l:2423411-2423750	1		True
+t02381	chr6	ptg000027l:704175-704550	1		True
+t02382	chr6	ptg000027l:2712198-2712574	2		True
+t02383	chr6	ptg000027l:1447294-1447672	1		True
+t02384	chr6	ptg000027l:6254423-6254799	1		True
+t02385	chr6	ptg000027l:634190-634560	1		True
+t02386	chr6	ptg000027l:1278669-1279045	1		True
+t02387	chr6	ptg000027l:1996924-1997295	1		True
+t02388	chr6	ptg000027l:1669642-1670006	1		True
+t02389	chr6	ptg000027l:1878082-1878452	1		True
+t02390	chr6	ptg000027l:1545353-1545729	1		True
+t02391	chr6	ptg000027l:1468971-1469337	1		True
+t02392	chr6	ptg000027l:1304190-1304558	1		True
+t02393	chr6	ptg000027l:1012322-1012646	2		True
+t02394	chr6	ptg000027l:5408949-5409314	1		True
+t02395	chr6	ptg000027l:75930-76322	1		True
+t02396	chr6	ptg000027l:1994407-1994783	1		True
+t02397	chr6	ptg000027l:4009166-4009536	1		True
+t02398	chr6	ptg000027l:6160242-6160609	1		True
+t02399	chr6	ptg000027l:487339-487663	1		True
+t02400	chr6	ptg000027l:5369099-5369468	1		True
+t02401	chr6	ptg000027l:6613481-6613849	1		True
+t02402	chr6	ptg000027l:6173170-6173545	1		True
+t02403	chr6	ptg000027l:2316363-2316730	1		True
+t02404	chr6	ptg000027l:9062-9422	1		True
+t02405	chr6	ptg000027l:1546107-1546476	1		True
+t02406	chr6	ptg000027l:3294699-3295066	1		True
+t02407	chr7	ptg000016l:1422296-1422682	1		True
+t02408	chr7	ptg000016l:835589-835914	1		True
+t02409	chr7	ptg000015l:9398685-9399058	1		True
+t02410	chr7	ptg000015l:8294612-8294988	1		True
+t02411	chr7	ptg000016l:1580641-1581023	1		True
+t02412	chr7	ptg000016l:1302544-1302875	1		True
+t02413	chr7	ptg000016l:42280-42608	1		True
+t02414	chr7	ptg000016l:1199872-1200217	1		True
+t02415	chr7	ptg000016l:1352345-1352713	1		True
+t02416	chr7	ptg000015l:8435723-8436068	1		True
+t02417	chr7	ptg000015l:9380369-9380733	1		True
+t02418	chr7	ptg000015l:8619018-8619394	1		True
+t02419	chr7	ptg000015l:8927036-8927439	1		True
+t02420	chr7	ptg000016l:1608668-1609036	1		True
+t02421	chr7	ptg000016l:1730813-1731136	1		True
+t02422	chr7	ptg000015l:8786399-8786809	1		True
+t02423	chr7	ptg000015l:8791966-8792332	1		True
+t02424	chr7	ptg000016l:546802-547191	2		True
+t02425	chr7	ptg000016l:1421254-1421560	1		True
+t02426	chr7	ptg000015l:10142163-10142533	1		True
+t02427	chr7	ptg000015l:9266160-9266531	1		True
+t02428	chr7	ptg000016l:560760-561096	1		True
+t02429	chr7	ptg000016l:725602-725977	1		True
+t02430	chr7	ptg000016l:1347287-1347617	1		True
+t02431	chr7	ptg000015l:8341252-8341641	1		True
+t02432	chr7	ptg000015l:8734508-8734875	1		True
+t02433	chr7	ptg000016l:441616-441989	1		True
+t02434	chr7	ptg000016l:1964987-1965361	1		True
+t02435	chr7	ptg000015l:9751585-9751929	1		True
+t02436	chr7	ptg000016l:253103-253472	1		True
+t02437	chr7	ptg000015l:8895388-8895756	1		True
+t02438	chr7	ptg000015l:9447359-9447750	1		True
+t02439	chr7	ptg000015l:8388254-8388570	1		True
+t02440	chr7	ptg000016l:1500090-1500390	1		True
+t02441	chr7	ptg000015l:404119-404480	1		True
+t02442	chr7	ptg000015l:1609616-1609969	1		True
+t02443	chr7	ptg000016l:1120289-1120658	1		True
+t02444	chr7	ptg000016l:2338540-2338887	1		True
+t02445	chr7	ptg000015l:9188967-9189343	2		True
+t02446	chr7	ptg000015l:9392401-9392762	1		True
+t02447	chr7	ptg000015l:10062231-10062597	1		True
+t02448	chr7	ptg000016l:42609-42991	1		True
+t02449	chr7	ptg000015l:9225882-9226249	1		True
+t02450	chr7	ptg000015l:8676484-8676815	1		True
+t02451	chr7	ptg000015l:9756137-9756443	1		True
+t02452	chr7	ptg000015l:9609308-9609672	1		True
+t02453	chr7	ptg000015l:9508188-9508526	1		True
+t02454	chr7	ptg000016l:1658417-1658784	1		True
+t02455	chr7	ptg000016l:718259-718628	1		True
+t02456	chr7	ptg000016l:593729-594099	1		True
+t02457	chr7	ptg000016l:2018012-2018381	1		True
+t02458	chr7	ptg000015l:8628197-8628566	1		True
+t02459	chr7	ptg000016l:1001532-1001897	1		True
+t02460	chr7	ptg000016l:1285542-1285863	1		True
+t02461	chr7	ptg000015l:9384078-9384456	2		True
+t02462	chr7	ptg000016l:1884356-1884677	1		True
+t02463	chr7	ptg000015l:8504527-8504881	1		True
+t02464	chr7	ptg000016l:1112031-1112400	1		True
+t02465	chr7	ptg000016l:1777276-1777635	1		True
+t02466	chr7	ptg000015l:9646768-9647097	1		True
+t02467	chr7	ptg000015l:9134836-9135226	1		True
+t02468	chr7	ptg000015l:10035553-10035919	2		True
+t02469	chr7	ptg000016l:515995-516384	1		True
+t02470	chr7	ptg000015l:9978378-9978753	1		True
+t02471	chr7	ptg000016l:806353-806675	1		True
+t02472	chr7	ptg000016l:1054376-1054700	1		True
+t02473	chr7	ptg000016l:2019242-2019615	1		True
+t02474	chr7	ptg000016l:124927-125293	1		True
+t02475	chr7	ptg000023l:2175768-2176143	1		True
+t02476	chr7	ptg000015l:10136253-10136620	1		True
+t02477	chr7	ptg000016l:819036-819406	1		True
+t02478	chr7	ptg000016l:609787-610115	1		True
+t02479	chr7	ptg000016l:1951095-1951469	1		True
+t02480	chr7	ptg000015l:9419969-9420369	1		True
+t02481	chr7	ptg000015l:9081080-9081468	1		True
+t02482	chr7	ptg000016l:997837-998167	1		True
+t02483	chr7	ptg000016l:1564760-1565131	1		True
+t02484	chr7	ptg000016l:1248799-1249146	1		True
+t02485	chr7	ptg000015l:8545553-8545920	1		True
+t02486	chr7	ptg000015l:8815395-8815701	1		True
+t02487	chr7	ptg000015l:8968157-8968527	1		True
+t02488	chr7	ptg000016l:1122663-1123031	1		True
+t02489	chr7	ptg000015l:8518740-8519107	1		True
+t02490	chr7	ptg000016l:1048736-1049126	1		True
+t02491	chr7	ptg000015l:8871824-8872200	1		True
+t02492	chr7	ptg000015l:9595241-9595616	1		True
+t02493	chr7	ptg000015l:8690624-8690962	1		True
+t02494	chr7	ptg000016l:1823284-1823672	1		True
+t02495	chr7	ptg000016l:246077-246407	1		True
+t02496	chr7	ptg000015l:9077398-9077786	1		True
+t02497	chr7	ptg000016l:805327-805720	1		True
+t02498	chr7	ptg000015l:9187859-9188228	1		True
+t02499	chr7	ptg000016l:1184442-1184813	1		True
+t02500	chr7	ptg000016l:164399-164766	1		True
+t02501	chr7	ptg000015l:8622766-8623112	1		True
+t02502	chr7	ptg000016l:2295437-2295813	1		True
+t02503	chr7	ptg000016l:1110315-1110682	1		True
+t02504	chr7	ptg000015l:9958274-9958605	1		True
+t02505	chr7	ptg000016l:750514-750838	1		True
+t02506	chr7	ptg000016l:1789893-1790219	1		True
+t02507	chr7	ptg000016l:2062209-2062579	1		True
+t02508	chr7	ptg000015l:9149911-9150274	1		True
+t02509	chr7	ptg000015l:9174066-9174457	2		True
+t02510	chr7	ptg000015l:9940341-9940708	1		True
+t02511	chr7	ptg000016l:235767-236140	1		True
+t02512	chr7	ptg000016l:1628742-1629132	1		True
+t02513	chr7	ptg000016l:1376228-1376588	1		True
+t02514	chr7	ptg000015l:9684640-9685016	1		True
+t02515	chr7	ptg000016l:1671576-1671905	1		True
+t02516	chr7	ptg000016l:1890967-1891311	1		True
+t02517	chr7	ptg000016l:2030625-2030994	1		True
+t02518	chr7	ptg000016l:809508-809884	3		True
+t02519	chr7	ptg000016l:716449-716817	1		True
+t02520	chr7	ptg000015l:9928496-9928863	1		True
+t02521	chr7	ptg000016l:1403578-1403955	1		True
+t02522	chr7	ptg000016l:8526-8900	1		True
+t02523	chr7	ptg000016l:999559-999889	1		True
+t02524	chr7	ptg000016l:341243-341611	2		True
+t02525	chr7	ptg000016l:1912748-1913136	1		True
+t02526	chr7	ptg000015l:10116393-10116733	1		True
+t02527	chr7	ptg000015l:9519689-9520082	1		True
+t02528	chr7	ptg000016l:808769-809135	1		True
+t02529	chr7	ptg000016l:2254529-2254851	1		True
+t02530	chr7	ptg000016l:2147819-2148143	1		True
+t02531	chr7	ptg000015l:9624121-9624491	1		True
+t02532	chr7	ptg000015l:9899682-9900048	1		True
+t02533	chr7	ptg000016l:1965728-1966103	1		True
+t02534	chr7	ptg000015l:9878198-9878579	1		True
+t02535	chr7	ptg000015l:10121178-10121538	1		True
+t02536	chr7	ptg000016l:1600586-1600954	1		True
+t02537	chr7	ptg000015l:10036291-10036613	1		True
+t02538	chr7	ptg000015l:9783729-9784060	1		True
+t02539	chr7	ptg000016l:108154-108519	1		True
+t02540	chr7	ptg000015l:9098123-9098468	1		True
+t02541	chr7	ptg000016l:1564383-1564759	4		True
+t02542	chr7	ptg000016l:733174-733540	1		True
+t02543	chr7	ptg000016l:2181753-2182129	1		True
+t02544	chr7	ptg000016l:1124172-1124541	1		True
+t02545	chr7	ptg000015l:9878951-9879339	1		True
+t02546	chr7	ptg000016l:840081-840451	1		True
+t02547	chr7	ptg000015l:8853223-8853570	2		True
+t02548	chr7	ptg000015l:8903658-8904029	1		True
+t02549	chr7	ptg000016l:1258359-1258774	1		True
+t02550	chr7	ptg000016l:817728-818088	1		True
+t02551	chr7	ptg000015l:9260520-9260848	1		True
+t02552	chr7	ptg000016l:806676-807007	1		True
+t02553	chr7	ptg000016l:779208-779595	1		True
+t02554	chr7	ptg000016l:132608-132975	1		True
+t02555	chr7	ptg000016l:1983414-1983790	1		True
+t02556	chr7	ptg000016l:1106483-1106851	1		True
+t02557	chr7	ptg000016l:1891312-1891687	1		True
+t02558	chr7	ptg000016l:1982313-1982675	1		True
+t02559	chr7	ptg000015l:9808675-9809044	1		True
+t02560	chr7	ptg000016l:2219573-2219949	1		True
+t02561	chr7	ptg000016l:1586535-1586923	1		True
+t02562	chr7	ptg000015l:8963839-8964162	1		True
+t02563	chr7	ptg000015l:8979685-8980056	1		True
+t02564	chr7	ptg000015l:3062121-3062495	1		True
+t02565	chr7	ptg000016l:958-1282	1		True
+t02566	chr7	ptg000015l:8673436-8673739	1		True
+t02567	chr7	ptg000015l:8861660-8862050	1		True
+t02568	chr7	ptg000016l:1558980-1559349	1		True
+t02569	chr7	ptg000016l:134091-134467	1		True
+t02570	chr7	ptg000016l:1834834-1835225	1		True
+t02571	chr7	ptg000016l:1051195-1051519	1		True
+t02572	chr7	ptg000016l:1762119-1762484	1		True
+t02573	chr7	ptg000015l:9529415-9529785	1		True
+t02574	chr7	ptg000016l:1455841-1456174	1		True
+t02575	chr7	ptg000015l:9748902-9749278	1		True
+t02576	chr7	ptg000015l:8763857-8764180	1		True
+t02577	chr7	ptg000016l:1368126-1368479	1		True
+t02578	chr7	ptg000016l:1019234-1019591	1		True
+t02579	chr7	ptg000016l:66018-66369	1		True
+t02580	chr7	ptg000016l:123283-123649	1		True
+t02581	chr7	ptg000016l:137015-137387	1		True
+t02582	chr7	ptg000015l:9612893-9613223	1		True
+t02583	chr7	ptg000016l:1988780-1989129	1		True
+t02584	chr7	ptg000015l:8855600-8855989	1		True
+t02585	chr7	ptg000015l:8561179-8561548	1		True
+t02586	chr7	ptg000016l:888650-889039	1		True
+t02587	chr7	ptg000016l:2036168-2036499	1		True
+t02588	chr7	ptg000015l:9158898-9159287	1		True
+t02589	chr7	ptg000016l:2048838-2049157	1		True
+t02590	chr7	ptg000015l:9265791-9266159	1		True
+t02591	chr7	ptg000015l:9915889-9916262	1		True
+t02592	chr7	ptg000016l:1318416-1318759	1		True
+t02593	chr7	ptg000015l:9853257-9853587	1		True
+t02594	chr7	ptg000016l:1565501-1565877	1		True
+t02595	chr7	ptg000015l:8982246-8982561	1		True
+t02596	chr7	ptg000016l:1792591-1792952	1		True
+t02597	chr7	ptg000015l:8711844-8712220	1		True
+t02598	chr7	ptg000015l:8217186-8217560	1		True
+t02599	chr7	ptg000016l:1782917-1783241	1		True
+t02600	chr7	ptg000016l:1691774-1692141	1		True
+t02601	chr7	ptg000016l:1585903-1586272	1		True
+t02602	chr7	ptg000016l:1215608-1215967	2		True
+t02603	chr7	ptg000015l:8926659-8927035	1		True
+t02604	chr7	ptg000016l:612349-612717	1		True
+t02605	chr7	ptg000015l:9987350-9987673	1		True
+t02606	chr7	ptg000016l:2298384-2298754	1		True
+t02607	chr7	ptg000016l:1180258-1180608	1		True
+t02608	chr7	ptg000016l:607734-608062	1		True
+t02609	chr7	ptg000015l:8732686-8733051	1		True
+t02610	chr7	ptg000015l:9953606-9953976	1		True
+t02611	chr7	ptg000016l:2132711-2133080	1		True
+t02612	chr7	ptg000015l:9100253-9100629	2		True
+t02613	chr7	ptg000016l:1811015-1811390	1		True
+t02614	chr7	ptg000016l:340574-340874	1		True
+t02615	chr7	ptg000016l:531131-531495	2		True
+t02616	chr7	ptg000015l:8794872-8795248	1		True
+t02617	chr7	ptg000015l:9023576-9023990	1		True
+t02618	chr7	ptg000015l:9854649-9854980	1		True
+t02619	chr7	ptg000016l:326902-327222	1		True
+t02620	chr7	ptg000015l:10139557-10139875	1		True
+t02621	chr7	ptg000015l:9655392-9655765	1		True
+t02622	chr7	ptg000016l:415081-415413	1		True
+t02623	chr7	ptg000016l:1999840-2000232	1		True
+t02624	chr7	ptg000016l:1260080-1260445	1		True
+t02625	chr7	ptg000023l:2024850-2025288	1		True
+t02626	chr7	ptg000016l:367054-367448	1		True
+t02627	chr7	ptg000016l:557297-557664	1		True
+t02628	chr7	ptg000015l:9391353-9391720	1		True
+t02629	chr7	ptg000015l:9749905-9750257	1		True
+t02630	chr7	ptg000016l:1788502-1788831	1		True
+t02631	chr7	ptg000015l:8699931-8700297	1		True
+t02632	chr7	ptg000016l:2100025-2100396	1		True
+t02633	chr7	ptg000016l:43345-43722	2		True
+t02634	chr7	ptg000016l:1590759-1591125	1		True
+t02635	chr7	ptg000015l:9442366-9442760	1		True
+t02636	chr7	ptg000023l:2025289-2025726	1		True
+t02637	chr7	ptg000015l:9055008-9055373	1		True
+t02638	chr7	ptg000016l:1493269-1493628	1		True
+t02639	chr7	ptg000015l:9219434-9219803	1		True
+t02640	chr7	ptg000016l:921363-921739	1		True
+t02641	chr7	ptg000016l:691658-691984	1		True
+t02642	chr7	ptg000016l:688024-688357	1		True
+t02643	chr7	ptg000015l:9169397-9169741	1		True
+t02644	chr7	ptg000016l:944522-944895	1		True
+t02645	chr7	ptg000016l:1760764-1761086	1		True
+t02646	chr7	ptg000015l:8696613-8696984	1		True
+t02647	chr7	ptg000016l:1076572-1076915	2		True
+t02648	chr7	ptg000016l:1089989-1090414	1		True
+t02649	chr7	ptg000016l:1451083-1451455	1		True
+t02650	chr7	ptg000016l:626590-626973	1		True
+t02651	chr7	ptg000016l:730763-731133	1		True
+t02652	chr7	ptg000015l:9406979-9407290	1		True
+t02653	chr7	ptg000016l:1562893-1563264	1		True
+t02654	chr7	ptg000016l:2134698-2135041	1		True
+t02655	chr7	ptg000015l:8417009-8417358	1		True
+t02656	chr7	ptg000015l:10074667-10075043	1		True
+t02657	chr7	ptg000015l:9431427-9431817	1		True
+t02658	chr7	ptg000016l:2088742-2089112	1		True
+t02659	chr7	ptg000016l:301034-301398	1		True
+t02660	chr7	ptg000016l:1922582-1922917	1		True
+t02661	chr7	ptg000016l:1484771-1485146	1		True
+t02662	chr7	ptg000016l:61899-62238	1		True
+t02663	chr7	ptg000015l:10052364-10052745	1		True
+t02664	chr7	ptg000016l:86913-87288	1		True
+t02665	chr7	ptg000016l:1565132-1565500	1		True
+t02666	chr7	ptg000016l:1037547-1037937	1		True
+t02667	chr7	ptg000016l:717935-718258	1		True
+t02668	chr7	ptg000016l:2329591-2329967	1		True
+t02669	chr7	ptg000015l:9023991-9024309	1		True
+t02670	chr7	ptg000015l:8698644-8699009	1		True
+t02671	chr7	ptg000016l:2103017-2103386	1		True
+t02672	chr7	ptg000015l:9072332-9072719	1		True
+t02673	chr7	ptg000016l:1286556-1286886	1		True
+t02674	chr7	ptg000015l:8281761-8282203	1		True
+t02675	chr7	ptg000016l:1565878-1566202	1		True
+t02676	chr7	ptg000015l:9166163-9166530	1		True
+t02677	chr7	ptg000015l:8731584-8731953	1		True
+t02678	chr7	ptg000016l:1814309-1814685	1		True
+t02679	chr7	ptg000016l:2303069-2303442	1		True
+t02680	chr7	ptg000015l:10023990-10024356	1		True
+t02681	chr7	ptg000016l:856231-856596	1		True
+t02682	chr7	ptg000015l:9470013-9470383	1		True
+t02683	chr7	ptg000016l:890101-890448	1		True
+t02684	chr7	ptg000015l:9925925-9926266	1		True
+t02685	chr7	ptg000016l:1624892-1625222	1		True
+t02686	chr7	ptg000016l:50199-50550	1		True
+t02687	chr7	ptg000016l:1742047-1742414	2		True
+t02688	chr7	ptg000016l:1729388-1729755	1		True
+t02689	chr7	ptg000016l:63868-64239	1		True
+t02690	chr7	ptg000016l:1589291-1589654	1		True
+t02691	chr7	ptg000016l:189900-190274	1		True
+t02692	chr7	ptg000015l:8857752-8858070	1		True
+t02693	chr7	ptg000016l:1607572-1607938	1		True
+t02694	chr7	ptg000015l:8874023-8874389	1		True
+t02695	chr7	ptg000015l:9283196-9283526	1		True
+t02696	chr7	ptg000016l:475237-475580	2		True
+t02697	chr7	ptg000016l:1790220-1790583	1		True
+t02698	chr7	ptg000016l:578258-578557	1		True
+t02699	chr7	ptg000015l:9656829-9657198	1		True
+t02700	chr7	ptg000016l:596108-596407	1		True
+t02701	chr7	ptg000016l:1125975-1126301	1		True
+t02702	chr7	ptg000015l:9707910-9708286	1		True
+t02703	chr7	ptg000015l:9637495-9637860	1		True
+t02704	chr7	ptg000015l:8928897-8929267	1		True
+t02705	chr7	ptg000016l:1886478-1886809	1		True
+t02706	chr7	ptg000016l:794373-794743	1		True
+t02707	chr8	ptg000011l:1833601-1833975	1		True
+t02708	chr8	ptg000046l:1546998-1547343	1		True
+t02709	chr8	ptg000011l:1588046-1588435	1		True
+t02710	chr8	ptg000130l:223319-223690	1		True
+t02711	chr8	ptg000130l:369704-370074	1		True
+t02712	chr8	ptg000046l:420520-420889	1		True
+t02713	chr8	ptg000046l:319339-319715	1		True
+t02714	chr8	ptg000136l:227041-227411	1		True
+t02715	chr8	ptg000011l:598883-599281	1		True
+t02716	chr8	ptg000011l:8666251-8666582	1		True
+t02717	chr8	ptg000130l:59206-59550	1		True
+t02718	chr8	ptg000129l:130594-130970	1		True
+t02719	chr8	ptg000136l:861270-861655	1		True
+t02720	chr8	ptg000130l:479058-479431	1		True
+t02721	chr8	ptg000046l:1254578-1254954	1		True
+t02722	chr8	ptg000136l:979267-979636	1		True
+t02723	chr8	ptg000011l:1326638-1327008	1		True
+t02724	chr8	ptg000136l:1151543-1151919	1		True
+t02725	chr8	ptg000046l:972484-972870	1		True
+t02726	chr8	ptg000011l:1608159-1608469	1		True
+t02727	chr8	ptg000011l:608056-608393	1		True
+t02728	chr8	ptg000046l:67594-67970	1		True
+t02729	chr8	ptg000136l:678275-678651	1		True
+t02730	chr8	ptg000011l:2128952-2129296	1		True
+t02731	chr8	ptg000130l:205950-206338	1		True
+t02732	chr8	ptg000011l:1954586-1955005	1		True
+t02733	chr8	ptg000011l:1551566-1551933	1		True
+t02734	chr8	ptg000130l:269033-269422	1		True
+t02735	chr8	ptg000011l:1368888-1369254	1		True
+t02736	chr8	ptg000011l:2020102-2020438	1		True
+t02737	chr8	ptg000011l:881977-882313	1		True
+t02738	chr8	ptg000136l:350649-350978	1		True
+t02739	chr8	ptg000011l:858955-859343	1		True
+t02740	chr8	ptg000011l:2033040-2033428	1		True
+t02741	chr8	ptg000011l:1066457-1066823	1		True
+t02742	chr8	ptg000011l:1148216-1148584	1		True
+t02743	chr8	ptg000136l:518911-519280	1		True
+t02744	chr8	ptg000136l:46829-47196	1		True
+t02745	chr8	ptg000136l:1009047-1009423	1		True
+t02746	chr8	ptg000136l:841132-841457	1		True
+t02747	chr8	ptg000136l:1150804-1151171	1		True
+t02748	chr8	ptg000011l:433386-433745	1		True
+t02749	chr8	ptg000129l:195688-196077	1		True
+t02750	chr8	ptg000046l:403513-403854	1		True
+t02751	chr8	ptg000011l:30993-31319	1		True
+t02752	chr8	ptg000136l:284690-285059	1		True
+t02753	chr8	ptg000129l:406653-407018	1		True
+t02754	chr8	ptg000011l:1174567-1174924	1		True
+t02755	chr8	ptg000046l:215751-216127	1		True
+t02756	chr8	ptg000130l:417141-417510	1		True
+t02757	chr8	ptg000046l:271898-272268	1		True
+t02758	chr8	ptg000136l:819653-820020	1		True
+t02759	chr8	ptg000129l:183559-183929	1		True
+t02760	chr8	ptg000046l:1081446-1081815	1		True
+t02761	chr8	ptg000011l:1114229-1114605	1		True
+t02762	chr8	ptg000046l:397125-397516	1		True
+t02763	chr8	ptg000011l:1886842-1887196	1		True
+t02764	chr8	ptg000046l:394671-395015	1		True
+t02765	chr8	ptg000011l:831004-831382	1		True
+t02766	chr8	ptg000011l:1263335-1263730	1		True
+t02767	chr8	ptg000046l:671032-671401	1		True
+t02768	chr8	ptg000011l:1210822-1211190	1		True
+t02769	chr8	ptg000011l:299043-299395	1		True
+t02770	chr8	ptg000046l:657585-657974	1		True
+t02771	chr8	ptg000011l:1606305-1606678	1		True
+t02772	chr8	ptg000046l:1635744-1636092	1		True
+t02773	chr8	ptg000136l:538798-539118	1		True
+t02774	chr8	ptg000136l:104279-104655	1		True
+t02775	chr8	ptg000136l:723281-723657	1		True
+t02776	chr8	ptg000011l:1408292-1408636	1		True
+t02777	chr8	ptg000011l:797844-798182	1		True
+t02778	chr8	ptg000136l:201880-202251	1		True
+t02779	chr8	ptg000011l:1328862-1329227	1		True
+t02780	chr8	ptg000011l:901269-901635	1		True
+t02781	chr8	ptg000011l:1605196-1605564	1		True
+t02782	chr8	ptg000011l:112974-113311	1		True
+t02783	chr8	ptg000046l:1601257-1601626	1		True
+t02784	chr8	ptg000011l:1535917-1536293	1		True
+t02785	chr8	ptg000046l:1319553-1319929	1		True
+t02786	chr8	ptg000011l:234665-235035	1		True
+t02787	chr8	ptg000011l:1859866-1860236	1		True
+t02788	chr8	ptg000011l:1867917-1868348	1		True
+t02789	chr8	ptg000136l:311280-311587	1		True
+t02790	chr8	ptg000130l:284580-284904	1		True
+t02791	chr8	ptg000046l:297250-297626	1		True
+t02792	chr8	ptg000011l:1894154-1894523	1		True
+t02793	chr8	ptg000136l:1132344-1132733	1		True
+t02794	chr8	ptg000046l:70563-70931	1		True
+t02795	chr8	ptg000046l:1597844-1598212	1		True
+t02796	chr8	ptg000046l:791453-791823	1		True
+t02797	chr8	ptg000046l:479670-480028	1		True
+t02798	chr8	ptg000011l:816904-817279	1		True
+t02799	chr8	ptg000046l:1376752-1377113	1		True
+t02800	chr8	ptg000011l:638011-638377	1		True
+t02801	chr8	ptg000011l:1870594-1870931	1		True
+t02802	chr8	ptg000046l:1055874-1056248	1		True
+t02803	chr8	ptg000136l:202252-202619	1		True
+t02804	chr8	ptg000011l:365101-365460	1		True
+t02805	chr8	ptg000011l:2027090-2027482	1		True
+t02806	chr8	ptg000046l:1383329-1383675	1		True
+t02807	chr8	ptg000136l:123725-124078	1		True
+t02808	chr8	ptg000011l:1341456-1341776	1		True
+t02809	chr8	ptg000046l:1506163-1506487	1		True
+t02810	chr8	ptg000136l:293376-293743	1		True
+t02811	chr8	ptg000129l:241716-242051	1		True
+t02812	chr8	ptg000011l:309892-310259	2		True
+t02813	chr8	ptg000011l:325899-326269	1		True
+t02814	chr8	ptg000046l:1374182-1374531	1		True
+t02815	chr8	ptg000136l:262872-263313	1		True
+t02816	chr8	ptg000046l:1718290-1718662	1		True
+t02817	chr8	ptg000046l:1348032-1348401	1		True
+t02818	chr8	ptg000136l:997229-997603	1		True
+t02819	chr8	ptg000046l:37981-38357	1		True
+t02820	chr8	ptg000011l:1234295-1234666	1		True
+t02821	chr8	ptg000136l:787096-787463	1		True
+t02822	chr8	ptg000130l:501045-501444	1		True
+t02823	chr8	ptg000011l:1474147-1474514	1		True
+t02824	chr8	ptg000011l:671691-672058	1		True
+t02825	chr8	ptg000129l:492846-493215	1		True
+t02826	chr8	ptg000046l:970629-971014	1		True
+t02827	chr8	ptg000011l:200204-200574	1		True
+t02828	chr8	ptg000011l:1511758-1512119	1		True
+t02829	chr8	ptg000046l:1034128-1034497	1		True
+t02830	chr8	ptg000011l:392450-392817	1		True
+t02831	chr8	ptg000046l:1520874-1521242	1		True
+t02832	chr8	ptg000046l:1684525-1684893	1		True
+t02833	chr8	ptg000011l:858592-858954	1		True
+t02834	chr8	ptg000129l:150795-151175	1		True
+t02835	chr8	ptg000011l:1536294-1536664	1		True
+t02836	chr8	ptg000011l:1516408-1516804	1		True
+t02837	chr8	ptg000011l:1625457-1625831	1		True
+t02838	chr8	ptg000011l:663597-663960	1		True
+t02839	chr8	ptg000011l:2077568-2077936	1		True
+t02840	chr8	ptg000136l:798067-798425	1		True
+t02841	chr8	ptg000136l:911809-912160	1		True
+t02842	chr8	ptg000046l:1246748-1247115	1		True
+t02843	chr8	ptg000046l:974711-975062	1		True
+t02844	chr8	ptg000046l:1084415-1084782	1		True
+t02845	chr8	ptg000046l:185412-185773	1		True
+t02846	chr8	ptg000011l:90023-90397	1		True
+t02847	chr8	ptg000011l:1875113-1875511	1		True
+t02848	chr8	ptg000046l:486109-486475	1		True
+t02849	chr8	ptg000130l:22862-23227	1		True
+t02850	chr8	ptg000011l:1047312-1047679	1		True
+t02851	chr8	ptg000011l:1347833-1348182	1		True
+t02852	chr8	ptg000129l:290304-290634	1		True
+t02853	chr8	ptg000136l:352750-353117	1		True
+t02854	chr8	ptg000046l:626902-627269	1		True
+t02855	chr8	ptg000046l:14079-14426	1		True
+t02856	chr8	ptg000011l:24774-25160	1		True
+t02857	chr8	ptg000129l:32354-32725	1		True
+t02858	chr8	ptg000011l:1724438-1724804	1		True
+t02859	chr8	ptg000011l:1201554-1201920	1		True
+t02860	chr8	ptg000046l:872003-872371	1		True
+t02861	chr8	ptg000046l:1233574-1233901	1		True
+t02862	chr8	ptg000011l:946186-946575	1		True
+t02863	chr8	ptg000011l:1186931-1187298	1		True
+t02864	chr8	ptg000011l:526887-527255	1		True
+t02865	chr8	ptg000129l:283517-283861	1		True
+t02866	chr8	ptg000011l:1055099-1055469	1		True
+t02867	chr8	ptg000136l:799908-800278	1		True
+t02868	chr8	ptg000011l:501166-501516	1		True
+t02869	chr8	ptg000011l:1329599-1329968	1		True
+t02870	chr8	ptg000046l:1337168-1337535	1		True
+t02871	chr8	ptg000011l:902337-902698	1		True
+t02872	chr8	ptg000129l:63549-63906	1		True
+t02873	chr8	ptg000130l:148236-148568	2		True
+t02874	chr8	ptg000136l:478109-478480	1		True
+t02875	chr8	ptg000129l:632540-632856	1		True
+t02876	chr8	ptg000046l:899344-899675	1		True
+t02877	chr8	ptg000136l:537061-537458	1		True
+t02878	chr8	ptg000011l:1294763-1295093	1		True
+t02879	chr8	ptg000130l:266495-266825	1		True
+t02880	chr8	ptg000130l:552702-553068	1		True
+t02881	chr8	ptg000011l:1261779-1262125	1		True
+t02882	chr8	ptg000011l:528733-529109	2		True
+t02883	chr8	ptg000011l:1970554-1970933	1		True
+t02884	chr8	ptg000046l:766394-766717	1		True
+t02885	chr8	ptg000011l:1905619-1905987	1		True
+t02886	chr8	ptg000046l:1404763-1405110	1		True
+t02887	chr8	ptg000046l:321202-321569	1		True
+t02888	chr8	ptg000011l:1722220-1722587	1		True
+t02889	chr8	ptg000046l:1362538-1362882	1		True
+t02890	chr8	ptg000130l:583807-584202	1		True
+t02891	chr8	ptg000011l:949094-949401	1		True
+t02892	chr8	ptg000011l:644741-645064	1		True
+t02893	chr8	ptg000129l:585848-586224	1		True
+t02894	chr8	ptg000136l:585753-586125	1		True
+t02895	chr8	ptg000011l:798387-798750	1		True
+t02896	chr8	ptg000046l:69079-69445	1		True
+t02897	chr8	ptg000011l:1308506-1308815	1		True
+t02898	chr8	ptg000011l:1156733-1157102	1		True
+t02899	chr8	ptg000046l:1300268-1300598	1		True
+t02900	chr8	ptg000136l:1080474-1080842	1		True
+t02901	chr8	ptg000011l:1987865-1988244	1		True
+t02902	chr8	ptg000129l:76362-76710	1		True
+t02903	chr8	ptg000011l:2045373-2045811	1		True
+t02904	chr8	ptg000136l:11470-11838	1		True
+t02905	chr8	ptg000011l:306117-306550	1		True
+t02906	chr8	ptg000011l:11587-11929	1		True
+t02907	chr8	ptg000129l:430676-431045	1		True
+t02908	chr8	ptg000046l:362177-362543	1		True
+t02909	chr8	ptg000136l:116235-116611	3		True
+t02910	chr8	ptg000129l:170800-171136	1		True
+t02911	chr8	ptg000011l:851009-851408	1		True
+t02912	chr8	ptg000130l:354456-354832	1		True
+t02913	chr8	ptg000130l:573709-574097	1		True
+t02914	chr8	ptg000011l:1556399-1556769	1		True
+t02915	chr8	ptg000046l:1730832-1731186	1		True
+t02916	chr8	ptg000129l:330752-331093	1		True
+t02917	chr8	ptg000046l:1590026-1590396	1		True
+t02918	chr8	ptg000011l:237278-237617	1		True
+t02919	chr8	ptg000011l:264485-264853	1		True
+t02920	chr8	ptg000046l:1499478-1499848	1		True
+t02921	chr8	ptg000011l:1157472-1157841	1		True
+t02922	chr8	ptg000136l:468051-468444	1		True
+t02923	chr8	ptg000046l:123280-123658	1		True
+t02924	chr8	ptg000136l:86566-86897	1		True
+t02925	chr8	ptg000130l:233191-233558	1		True
+t02926	chr8	ptg000011l:1024863-1025199	1		True
+t02927	chr8	ptg000136l:1084425-1084799	1		True
+t02928	chr8	ptg000011l:1565389-1565742	1		True
+t02929	chr8	ptg000011l:1489691-1490058	1		True
+t02930	chr8	ptg000011l:1966013-1966391	1		True
+t02931	chr8	ptg000130l:153466-153802	1		True
+t02932	chr8	ptg000011l:1723696-1724066	1		True
+t02933	chr8	ptg000046l:1459064-1459387	1		True
+t02934	chr8	ptg000046l:203704-204050	1		True
+t02935	chr8	ptg000011l:1676377-1676757	1		True
+t02936	chr8	ptg000046l:386769-387113	1		True
+t02937	chr8	ptg000011l:1000185-1000561	2		True
+t02938	chr8	ptg000011l:346074-346442	1		True
+t02939	chr8	ptg000011l:201323-201689	3		True
+t02940	chr8	ptg000136l:627560-627931	1		True
+t02941	chr8	ptg000011l:505320-505687	2		True
+t02942	chr8	ptg000046l:419783-420150	1		True
+t02943	chr8	ptg000011l:1983991-1984316	1		True
+t02944	chr8	ptg000136l:390048-390415	2		True
+t02945	chr8	ptg000136l:255814-256210	1		True
+t02946	chr8	ptg000130l:318328-318694	1		True
+t02947	chr8	ptg000011l:1296465-1296892	1		True
+t02948	chr8	ptg000011l:169462-169829	1		True
+t02949	chr8	ptg000129l:307858-308242	1		True
+t02950	chr8	ptg000136l:185555-185922	1		True
+t02951	chr8	ptg000130l:22122-22498	1		True
+t02952	chr8	ptg000046l:1183247-1183623	1		True
+t02953	chr8	ptg000136l:1076016-1076390	1		True
+t02954	chr8	ptg000136l:225934-226304	1		True
+t02955	chr8	ptg000046l:1163526-1163860	1		True
+t02956	chr8	ptg000130l:301111-301479	1		True
+t02957	chr8	ptg000046l:1196745-1197120	1		True
+t02958	chr8	ptg000046l:41695-42061	1		True
+t02959	chr8	ptg000011l:1456429-1456798	1		True
+t02960	chr8	ptg000046l:1423173-1423524	1		True
+t02961	chr8	ptg000011l:1543357-1543775	1		True
+t02962	chr8	ptg000129l:330073-330383	1		True
+t02963	chr8	ptg000046l:1473565-1473941	1		True
+t02964	chr8	ptg000011l:1053615-1053982	1		True
+t02965	chr8	ptg000046l:251421-251789	1		True
+t02966	chr8	ptg000046l:1281536-1281867	1		True
+t02967	chr8	ptg000011l:449572-449942	1		True
+t02968	chr8	ptg000011l:1511410-1511757	1		True
+t02969	chr8	ptg000136l:927913-928278	1		True
+t02970	chr8	ptg000011l:2046181-2046481	1		True
+t02971	chr8	ptg000129l:244348-244728	1		True
+t02972	chr8	ptg000046l:538256-538588	1		True
+t02973	chr8	ptg000130l:477938-478313	1		True
+t02974	chr8	ptg000011l:1773173-1773498	1		True
+t02975	chr8	ptg000046l:1339090-1339456	1		True
+t02976	chr8	ptg000011l:1298662-1299021	1		True
+t02977	chr8	ptg000046l:65000-65369	1		True
+t02978	chr8	ptg000046l:293095-293465	1		True
+t02979	chr8	ptg000046l:183405-183772	1		True
+t02980	chr8	ptg000011l:318764-319129	1		True
+t02981	chr8	ptg000136l:742606-743006	1		True
+t02982	chr8	ptg000129l:588455-588831	1		True
+t02983	chr8	ptg000046l:224193-224562	1		True
+t02984	chr8	ptg000130l:484642-485004	1		True
+t02985	chr8	ptg000136l:812989-813357	1		True
+t02986	chr8	ptg000011l:1731862-1732229	1		True
+t02987	chr8	ptg000136l:862389-862768	1		True
+t02988	chr8	ptg000046l:97683-98076	1		True
+t02989	chr8	ptg000046l:790716-791084	1		True
+t02990	chr8	ptg000136l:652865-653241	1		True
+t02991	chr8	ptg000011l:978080-978420	1		True
+t02992	chr8	ptg000046l:556087-556430	1		True
+t02993	chr8	ptg000046l:184838-185162	1		True
+t02994	chr8	ptg000046l:883585-883954	1		True
+t02995	chr8	ptg000130l:42092-42452	1		True
+t02996	chr8	ptg000011l:587036-587402	1		True
+t02997	chr8	ptg000130l:610539-610906	1		True
+t02998	chr8	ptg000136l:484724-485100	1		True
+t02999	chr8	ptg000130l:587642-588035	1		True
+t03000	chr8	ptg000046l:1012326-1012694	1		True
+t03001	chr8	ptg000011l:612461-612837	3		True
+t03002	chr8	ptg000136l:859416-859785	1		True
+t03003	chr8	ptg000011l:2150201-2150546	1		True
+t03004	chr8	ptg000136l:145744-146117	1		True
+t03005	chr8	ptg000136l:198011-198358	1		True
+t03006	chr8	ptg000046l:890995-891363	1		True
+t03007	chr9	ptg000077l:3059394-3059715	1		True
+t03008	chr9	ptg000077l:4254469-4254845	1		True
+t03009	chr9	ptg000077l:2948843-2949210	1		True
+t03010	chr9	ptg000077l:2188347-2188715	1		True
+t03011	chr9	ptg000003l:106809-107175	3		True
+t03012	chr9	ptg000077l:3845939-3846305	1		True
+t03013	chr9	ptg000077l:771407-771834	1		True
+t03014	chr9	ptg000003l:504930-505299	1		True
+t03015	chr9	ptg000077l:967468-967844	2		True
+t03016	chr9	ptg000003l:60086-60462	4		True
+t03017	chr9	ptg000077l:3929917-3930287	1		True
+t03018	chr9	ptg000077l:2894165-2894541	1		True
+t03019	chr9	ptg000003l:13880-14250	1		True
+t03020	chr9	ptg000372l:38087-38454	1		True
+t03021	chr9	ptg000077l:1648659-1649026	1		True
+t03022	chr9	ptg000077l:2614855-2615220	1		True
+t03023	chr9	ptg000077l:4351472-4351837	1		True
+t03024	chr9	ptg000003l:797133-797501	1		True
+t03025	chr9	ptg000077l:1367994-1368370	2		True
+t03026	chr9	ptg000077l:669306-669681	1		True
+t03027	chr9	ptg000077l:1814665-1815035	1		True
+t03028	chr9	ptg000077l:1291833-1292209	1		True
+t03029	chr9	ptg000077l:2593890-2594266	1		True
+t03030	chr9	ptg000077l:1409512-1409880	1		True
+t03031	chr9	ptg000077l:1088437-1088804	1		True
+t03032	chr9	ptg000077l:4207544-4207914	1		True
+t03033	chr9	ptg000077l:3156353-3156748	1		True
+t03034	chr9	ptg000077l:1219319-1219685	1		True
+t03035	chr9	ptg000077l:767758-768126	1		True
+t03036	chr9	ptg000077l:1077610-1077977	1		True
+t03037	chr9	ptg000242l:5825-6192	1		True
+t03038	chr9	ptg000077l:2076317-2076691	1		True
+t03039	chr9	ptg000077l:3633592-3633962	1		True
+t03040	chr9	ptg000077l:1357526-1357966	1		True
+t03041	chr9	ptg000003l:425431-425805	1		True
+t03042	chr9	ptg000003l:777855-778223	1		True
+t03043	chr9	ptg000077l:4070874-4071250	1		True
+t03044	chr9	ptg000003l:178646-179012	1		True
+t03045	chr9	ptg000077l:4205702-4206066	1		True
+t03046	chr9	ptg000077l:1411724-1412085	1		True
+t03047	chr9	ptg000003l:260670-261036	4		True
+t03048	chr9	ptg000077l:2203179-2203546	1		True
+t03049	chr9	ptg000077l:509186-509543	1		True
+t03050	chr9	ptg000077l:996149-996516	1		True
+t03051	chr9	ptg000077l:1666393-1666759	1		True
+t03052	chr9	ptg000077l:3412347-3412714	2		True
+t03053	chr9	ptg000003l:991570-991944	1		True
+t03054	chr9	ptg000077l:796433-796780	1		True
+t03055	chr9	ptg000077l:2164447-2164817	1		True
+t03056	chr9	ptg000077l:4274412-4274775	1		True
+t03057	chr9	ptg000077l:1796685-1797055	1		True
+t03058	chr9	ptg000372l:66438-66769	1		True
+t03059	chr9	ptg000077l:1136014-1136404	1		True
+t03060	chr9	ptg000077l:2743159-2743529	1		True
+t03061	chr9	ptg000003l:48120-48488	1		True
+t03062	chr9	ptg000003l:445105-445480	1		True
+t03063	chr9	ptg000077l:2062582-2062967	1		True
+t03064	chr9	ptg000003l:384801-385167	1		True
+t03065	chr9	ptg000077l:4260990-4261359	1		True
+t03066	chr9	ptg000077l:616416-616786	1		True
+t03067	chr9	ptg000077l:4154452-4154828	2		True
+t03068	chr9	ptg000003l:789157-789526	1		True
+t03069	chr9	ptg000077l:1679540-1679910	1		True
+t03070	chr9	ptg000003l:224950-225390	1		True
+t03071	chr9	ptg000077l:2719438-2719792	1		True
+t03072	chr9	ptg000003l:517505-517876	1		True
+t03073	chr9	ptg000077l:2665748-2666116	1		True
+t03074	chr9	ptg000077l:2635049-2635416	1		True
+t03075	chr9	ptg000077l:3497890-3498256	1		True
+t03076	chr9	ptg000003l:940562-940929	1		True
+t03077	chr9	ptg000077l:1555829-1556204	1		True
+t03078	chr9	ptg000003l:993789-994156	1		True
+t03079	chr9	ptg000077l:1695551-1695921	1		True
+t03080	chr9	ptg000003l:976600-976972	1		True
+t03081	chr9	ptg000003l:757217-757585	1		True
+t03082	chr9	ptg000003l:87004-87330	1		True
+t03083	chr9	ptg000077l:670390-670721	1		True
+t03084	chr9	ptg000077l:4329666-4330033	1		True
+t03085	chr9	ptg000077l:1670292-1670662	1		True
+t03086	chr9	ptg000077l:4207177-4207543	1		True
+t03087	chr9	ptg000077l:2949588-2949964	1		True
+t03088	chr9	ptg000077l:2438777-2439141	1		True
+t03089	chr9	ptg000077l:3832255-3832673	1		True
+t03090	chr9	ptg000003l:611731-612071	1		True
+t03091	chr9	ptg000077l:713712-714082	1		True
+t03092	chr9	ptg000077l:2691236-2691605	1		True
+t03093	chr9	ptg000003l:590306-590682	1		True
+t03094	chr9	ptg000077l:2423112-2423454	2		True
+t03095	chr9	ptg000077l:4003245-4003615	1		True
+t03096	chr9	ptg000077l:3199342-3199710	2		True
+t03097	chr9	ptg000077l:936677-937053	1		True
+t03098	chr9	ptg000077l:1694397-1694773	1		True
+t03099	chr9	ptg000077l:1449610-1449980	1		True
+t03100	chr9	ptg000077l:452913-453299	1		True
+t03101	chr9	ptg000077l:1066296-1066672	1		True
+t03102	chr9	ptg000077l:3542330-3542697	1		True
+t03103	chr9	ptg000077l:439470-439839	1		True
+t03104	chr9	ptg000003l:446957-447334	1		True
+t03105	chr9	ptg000003l:635422-635792	1		True
+t03106	chr9	ptg000077l:3473686-3474053	1		True
+t03107	chr9	ptg000077l:741061-741437	1		True
+t03108	chr9	ptg000077l:4225479-4225803	1		True
+t03109	chr9	ptg000077l:2106728-2107096	1		True
+t03110	chr9	ptg000003l:288035-288410	1		True
+t03111	chr9	ptg000077l:536817-537162	1		True
+t03112	chr9	ptg000077l:3031237-3031613	1		True
+t03113	chr9	ptg000003l:532862-533238	1		True
+t03114	chr9	ptg000003l:631240-631616	2		True
+t03115	chr9	ptg000077l:975261-975629	1		True
+t03116	chr9	ptg000077l:3405284-3405654	6		True
+t03117	chr9	ptg000077l:3329103-3329471	1		True
+t03118	chr9	ptg000077l:1077978-1078354	1		True
+t03119	chr9	ptg000077l:3925469-3925836	1		True
+t03120	chr9	ptg000077l:3753008-3753378	1		True
+t03121	chr9	ptg000077l:2380435-2380805	1		True
+t03122	chr9	ptg000077l:504019-504389	1		True
+t03123	chr9	ptg000077l:2145929-2146299	11		True
+t03124	chr9	ptg000077l:656952-657328	1		True
+t03125	chr9	ptg000077l:1616147-1616517	1		True
+t03126	chr9	ptg000077l:1926511-1926887	2		True
+t03127	chr9	ptg000077l:4351100-4351471	1		True
+t03128	chr9	ptg000077l:2846694-2847043	1		True
+t03129	chr9	ptg000077l:993049-993494	1		True
+t03130	chr9	ptg000003l:594021-594388	1		True
+t03131	chr9	ptg000077l:4125280-4125648	1		True
+t03132	chr9	ptg000077l:3276387-3276756	1		True
+t03133	chr9	ptg000077l:3013996-3014367	2		True
+t03134	chr9	ptg000077l:2047607-2047983	3		True
+t03135	chr9	ptg000003l:826215-826556	1		True
+t03136	chr9	ptg000372l:34665-35035	1		True
+t03137	chr9	ptg000077l:965236-965603	1		True
+t03138	chr9	ptg000077l:3097089-3097459	1		True
+t03139	chr9	ptg000003l:31406-31782	1		True
+t03140	chr9	ptg000077l:2747289-2747644	1		True
+t03141	chr9	ptg000077l:3895466-3895842	1		True
+t03142	chr9	ptg000077l:4225102-4225478	1		True
+t03143	chr9	ptg000003l:741186-741548	1		True
+t03144	chr9	ptg000077l:1430241-1430603	2		True
+t03145	chr9	ptg000077l:2850389-2850760	1		True
+t03146	chr9	ptg000077l:473028-473398	1		True
+t03147	chr9	ptg000077l:1015040-1015407	1		True
+t03148	chr9	ptg000242l:60330-60687	1		True
+t03149	chr9	ptg000077l:2910775-2911122	1		True
+t03150	chr9	ptg000077l:3403232-3403599	1		True
+t03151	chr9	ptg000077l:4362919-4363285	1		True
+t03152	chr9	ptg000077l:4339344-4339720	1		True
+t03153	chr9	ptg000003l:556287-556655	1		True
+t03154	chr9	ptg000077l:2423455-2423784	1		True
+t03155	chr9	ptg000077l:379726-380071	1		True
+t03156	chr9	ptg000077l:1383947-1384314	1		True
+t03157	chr9	ptg000077l:2161489-2161856	1		True
+t03158	chr9	ptg000077l:2337680-2338047	2		True
+t03159	chr9	ptg000077l:1604826-1605244	1		True
+t03160	chr9	ptg000003l:754401-754764	1		True
+t03161	chr9	ptg000077l:1467027-1467396	1		True
+t03162	chr9	ptg000077l:2942279-2942687	1		True
+t03163	chr9	ptg000077l:3731423-3731803	1		True
+t03164	chr9	ptg000077l:604049-604371	1		True
+t03165	chr9	ptg000077l:3667047-3667415	1		True
+t03166	chr9	ptg000077l:3694627-3695002	1		True
+t03167	chr9	ptg000077l:1827575-1827880	1		True
+t03168	chr9	ptg000077l:879582-879912	1		True
+t03169	chr9	ptg000003l:461934-462300	2		True
+t03170	chr9	ptg000077l:1512100-1512508	1		True
+t03171	chr9	ptg000003l:619634-620030	1		True
+t03172	chr9	ptg000077l:4274038-4274411	1		True
+t03173	chr9	ptg000077l:628379-628746	1		True
+t03174	chr9	ptg000003l:904651-905020	1		True
+t03175	chr9	ptg000077l:1137846-1138213	1		True
+t03176	chr9	ptg000003l:35113-35489	1		True
+t03177	chr9	ptg000077l:3517280-3517656	1		True
+t03178	chr9	ptg000077l:3824904-3825280	2		True
+t03179	chr9	ptg000077l:1981605-1982023	1		True
+t03180	chr9	ptg000077l:3232530-3232892	1		True
+t03181	chr9	ptg000077l:4061170-4061545	1		True
+t03182	chr9	ptg000077l:2991191-2991561	1		True
+t03183	chr9	ptg000077l:1787173-1787549	2		True
+t03184	chr9	ptg000003l:399774-400144	1		True
+t03185	chr9	ptg000077l:1704465-1704835	1		True
+t03186	chr9	ptg000077l:3983757-3984126	1		True
+t03187	chr9	ptg000242l:82331-82701	1		True
+t03188	chr9	ptg000077l:3597305-3597683	1		True
+t03189	chr9	ptg000242l:48561-48929	2		True
+t03190	chr9	ptg000077l:4047686-4048040	1		True
+t03191	chr9	ptg000077l:2165554-2165924	1		True
+t03192	chr9	ptg000003l:381821-382191	1		True
+t03193	chr9	ptg000003l:494823-495201	1		True
+t03194	chr9	ptg000077l:3895843-3896214	1		True
+t03195	chr9	ptg000077l:2481250-2481617	1		True
+t03196	chr9	ptg000077l:1402150-1402569	1		True
+t03197	chr9	ptg000077l:2589823-2590190	1		True
+t03198	chr9	ptg000003l:706790-707160	1		True
+t03199	chr9	ptg000003l:600618-600985	1		True
+t03200	chr9	ptg000077l:1274458-1274825	1		True
+t03201	chr9	ptg000077l:2016169-2016577	1		True
+t03202	chr9	ptg000077l:2101169-2101545	1		True
+t03203	chr9	ptg000077l:2383188-2383558	1		True
+t03204	chr9	ptg000077l:4326020-4326386	1		True
+t03205	chr9	ptg000077l:2462695-2463065	2		True
+t03206	chr9	ptg000077l:4106047-4106413	1		True
+t03207	chr9	ptg000077l:2852257-2852633	2		True
+t03208	chr9	ptg000077l:1534889-1535287	1		True
+t03209	chr9	ptg000003l:47752-48119	1		True
+t03210	chr9	ptg000077l:439840-440162	1		True
+t03211	chr9	ptg000077l:2284827-2285190	1		True
+t03212	chr9	ptg000077l:1892281-1892652	1		True
+t03213	chr9	ptg000077l:1251339-1251715	1		True
+t03214	chr9	ptg000077l:2946201-2946520	1		True
+t03215	chr9	ptg000077l:944179-944548	1		True
+t03216	chr9	ptg000077l:1730898-1731265	1		True
+t03217	chr9	ptg000077l:1585061-1585427	1		True
+t03218	chr9	ptg000077l:2689381-2689750	1		True
+t03219	chr9	ptg000077l:2947724-2948094	1		True
+t03220	chr9	ptg000003l:11699559-11699960	1		True
+t03221	chr9	ptg000077l:3965146-3965517	1		True
+t03222	chr9	ptg000003l:931241-931603	1		True
+t03223	chr9	ptg000077l:351933-352293	1		True
+t03224	chr9	ptg000003l:614449-614827	1		True
+t03225	chr9	ptg000077l:3465858-3466226	1		True
+t03226	chr9	ptg000003l:152172-152540	1		True
+t03227	chr9	ptg000077l:2163709-2164076	2		True
+t03228	chr9	ptg000077l:2655090-2655456	1		True
+t03229	chr9	ptg000077l:1998285-1998653	1		True
+t03230	chr9	ptg000003l:406048-406415	1		True
+t03231	chr9	ptg000077l:3692768-3693147	1		True
+t03232	chr9	ptg000077l:3847422-3847798	1		True
+t03233	chr9	ptg000077l:1241645-1242015	1		True
+t03234	chr9	ptg000077l:1534144-1534520	1		True
+t03235	chr9	ptg000077l:3519144-3519510	1		True
+t03236	chr9	ptg000003l:663416-663763	1		True
+t03237	chr9	ptg000003l:676639-676988	1		True
+t03238	chr9	ptg000003l:516382-516766	1		True
+t03239	chr9	ptg000003l:88796-89122	2		True
+t03240	chr9	ptg000077l:534325-534633	1		True
+t03241	chr9	ptg000077l:3251241-3251617	2		True
+t03242	chr9	ptg000077l:1081696-1082063	1		True
+t03243	chr9	ptg000077l:703963-704331	1		True
+t03244	chr9	ptg000077l:4155200-4155567	1		True
+t03245	chr9	ptg000077l:1479065-1479433	1		True
+t03246	chr9	ptg000077l:4305581-4305957	1		True
+t03247	chr9	ptg000077l:2735175-2735545	1		True
+t03248	chr9	ptg000077l:3053921-3054299	3		True
+t03249	chr9	ptg000003l:45149-45525	1		True
+t03250	chr9	ptg000077l:2353041-2353403	1		True
+t03251	chr9	ptg000077l:2097578-2097954	1		True
+t03252	chr9	ptg000238l:1940-2307	1		True
+t03253	chr9	ptg000077l:3172092-3172460	1		True
+t03254	chr9	ptg000077l:873278-873603	1		True
+t03255	chr9	ptg000077l:4115900-4116306	1		True
+t03256	chr9	ptg000077l:401433-401809	1		True
+t03257	chr9	ptg000077l:3110138-3110508	1		True
+t03258	chr9	ptg000003l:255854-256224	1		True
+t03259	chr9	ptg000077l:1774467-1774843	1		True
+t03260	chr9	ptg000003l:838034-838400	1		True
+t03261	chr9	ptg000077l:1592569-1592938	1		True
+t03262	chr9	ptg000077l:1947263-1947588	1		True
+t03263	chr9	ptg000077l:1587939-1588297	1		True
+t03264	chr9	ptg000372l:18332-18700	1		True
+t03265	chr9	ptg000077l:2732581-2732959	1		True
+t03266	chr9	ptg000077l:2350456-2350832	1		True
+t03267	chr9	ptg000077l:3876267-3876636	1		True
+t03268	chr9	ptg000077l:1012812-1013180	1		True
+t03269	chr9	ptg000077l:4194615-4194983	1		True
+t03270	chr9	ptg000003l:848444-848811	1		True
+t03271	chr9	ptg000003l:792488-792854	2		True
+t03272	chr9	ptg000077l:2581293-2581662	1		True
+t03273	chr9	ptg000077l:3431178-3431545	1		True
+t03274	chr9	ptg000077l:2817955-2818322	2		True
+t03275	chr9	ptg000077l:2077440-2077807	1		True
+t03276	chr9	ptg000077l:926750-927117	1		True
+t03277	chr9	ptg000003l:945702-946067	1		True
+t03278	chr9	ptg000003l:847418-847779	1		True
+t03279	chr9	ptg000077l:1300001-1300358	1		True
+t03280	chr9	ptg000077l:2669050-2669440	1		True
+t03281	chr9	ptg000003l:964994-965342	1		True
+t03282	chr9	ptg000077l:2327653-2328029	1		True
+t03283	chr9	ptg000077l:4107155-4107513	1		True
+t03284	chr9	ptg000077l:1286640-1286960	1		True
+t03285	chr9	ptg000077l:1457155-1457559	1		True
+t03286	chr9	ptg000242l:75662-76032	2		True
+t03287	chr9	ptg000372l:27243-27610	1		True
+t03288	chr9	ptg000077l:3997686-3998053	1		True
+t03289	chr9	ptg000077l:3135993-3136363	1		True
+t03290	chr9	ptg000077l:4086194-4086541	1		True
+t03291	chr9	ptg000077l:4271461-4271880	1		True
+t03292	chr9	ptg000077l:709728-710098	6		True
+t03293	chr9	ptg000077l:2801501-2801868	1		True
+t03294	chr9	ptg000077l:589637-590013	1		True
+t03295	chr9	ptg000077l:3044637-3045006	1		True
+t03296	chr9	ptg000003l:983015-983346	1		True
+t03297	chr9	ptg000077l:2284459-2284826	1		True
+t03298	chr9	ptg000003l:91820-92162	1		True
+t03299	chr9	ptg000003l:131745-132115	1		True
+t03300	chr9	ptg000077l:2173599-2174016	1		True
+t03301	chr9	ptg000003l:890306-890675	1		True
+t03302	chr9	ptg000077l:3017393-3017764	1		True
+t03303	chr9	ptg000077l:2814598-2814968	2		True
+t03304	chr9	ptg000077l:1079093-1079469	1		True
+t03305	chr9	ptg000077l:1164668-1165038	1		True
+t03306	chr9	ptg000003l:120542-120925	1		True
+t03307	chrX	ptg000010l:1366454-1366821	1		True
+t03308	chrX	ptg000010l:1752468-1752803	3		True
+t03309	chrX	ptg000010l:424263-424651	1		True
+t03310	chrX	ptg000010l:1846230-1846606	1		True
+t03311	chrX	ptg000010l:1902469-1902836	1		True
+t03312	chrX	ptg000010l:2132585-2132962	1		True
+t03313	chrX	ptg000010l:466275-466651	1		True
+t03314	chrX	ptg000010l:910236-910589	1		True
+t03315	chrX	ptg000010l:1497799-1498176	1		True
+t03316	chrX	ptg000010l:1796192-1796538	1		True
+t03317	chrX	ptg000010l:638196-638572	1		True
+t03318	chrX	ptg000138l:232544-232913	1		True
+t03319	chrX	ptg000010l:1926223-1926598	1		True
+t03320	chrX	ptg000232l:180323-180693	2		True
+t03321	chrX	ptg000227l:41374-41740	1		True
+t03322	chrX	ptg000232l:176610-176986	7		True
+t03323	chrX	ptg000138l:391287-391657	1		True
+t03324	chrX	ptg000010l:913934-914318	1		True
+t03325	chrX	ptg000138l:176837-177168	1		True
+t03326	chrX	ptg000010l:1016476-1016844	1		True
+t03327	chrX	ptg000228l:112355-112703	1		True
+t03328	chrX	ptg000010l:235826-236193	1		True
+t03329	chrX	ptg000010l:1236396-1236759	1		True
+t03330	chrX	ptg000010l:104609-104985	1		True
+t03331	chrX	ptg000226l:122871-123247	1		True
+t03332	chrX	ptg000010l:540378-540748	1		True
+t03333	chrX	ptg000226l:187410-187778	2		True
+t03334	chrX	ptg000010l:151146-151515	1		True
+t03335	chrX	ptg000010l:1582284-1582654	1		True
+t03336	chrX	ptg000010l:1753198-1753535	1		True
+t03337	chrX	ptg000010l:392031-392406	1		True
+t03338	chrX	ptg000138l:27187-27517	1		True
+t03339	chrX	ptg000228l:32612-32979	1		True
+t03340	chrX	ptg000010l:2213466-2213836	4		True
+t03341	chrX	ptg000010l:249338-249708	1		True
+t03342	chrX	ptg000010l:439981-440348	1		True
+t03343	chrX	ptg000010l:1033072-1033441	1		True
+t03344	chrX	ptg000010l:2457536-2457929	1		True
+t03345	chrX	ptg000010l:1460685-1461008	1		True
+t03346	chrX	ptg000010l:2069309-2069685	1		True
+t03347	chrX	ptg000010l:1986422-1986791	1		True
+t03348	chrX	ptg000010l:1803818-1804142	1		True
+t03349	chrX	ptg000010l:1541912-1542282	1		True
+t03350	chrX	ptg000010l:649345-649717	1		True
+t03351	chrX	ptg000010l:2444711-2445079	1		True
+t03352	chrX	ptg000010l:2009726-2010096	1		True
+t03353	chrX	ptg000010l:343277-343653	2		True
+t03354	chrX	ptg000226l:238922-239297	1		True
+t03355	chrX	ptg000228l:27782-28149	2		True
+t03356	chrX	ptg000010l:1889060-1889430	2		True
+t03357	chrX	ptg000010l:1193223-1193590	1		True
+t03358	chrX	ptg000138l:183602-183948	1		True
+t03359	chrX	ptg000010l:1383068-1383438	1		True
+t03360	chrX	ptg000010l:135029-135396	1		True
+t03361	chrX	ptg000010l:876615-876991	1		True
+t03362	chrX	ptg000226l:147128-147504	1		True
+t03363	chrX	ptg000138l:414184-414554	1		True
+t03364	chrX	ptg000010l:748800-749173	1		True
+t03365	chrX	ptg000010l:2003424-2003794	2		True
+t03366	chrX	ptg000138l:249214-249562	1		True
+t03367	chrX	ptg000228l:55331-55702	1		True
+t03368	chrX	ptg000010l:2493324-2493671	1		True
+t03369	chrX	ptg000010l:354927-355266	2		True
+t03370	chrX	ptg000010l:1513764-1514139	1		True
+t03371	chrX	ptg000138l:77886-78250	2		True
+t03372	chrX	ptg000010l:51417-51784	2		True
+t03373	chrX	ptg000010l:590973-591343	2		True
+t03374	chrX	ptg000010l:1833166-1833554	1		True
+t03375	chrX	ptg000010l:2289212-2289583	1		True
+t03376	chrX	ptg000138l:137114-137488	1		True
+t03377	chrX	ptg000010l:628669-629015	1		True
+t03378	chrX	ptg000010l:223633-224001	1		True
+t03379	chrX	ptg000010l:2077258-2077626	1		True
+t03380	chrX	ptg000138l:207889-208250	1		True
+t03381	chrX	ptg000226l:12627-12994	1		True
+t03382	chrX	ptg000010l:616939-617308	1		True
+t03383	chrX	ptg000010l:154494-154851	2		True
+t03384	chrX	ptg000232l:54828-55195	1		True
+t03385	chrX	ptg000010l:419945-420268	1		True
+t03386	chrX	ptg000010l:2210534-2210856	1		True
+t03387	chrX	ptg000010l:73395-73771	1		True
+t03388	chrX	ptg000010l:1467335-1467702	1		True
+t03389	chrX	ptg000226l:144113-144483	1		True
+t03390	chrX	ptg000010l:1130684-1131050	1		True
+t03391	chrX	ptg000010l:2420048-2420415	1		True
+t03392	chrX	ptg000010l:910976-911326	1		True
+t03393	chrX	ptg000010l:1567881-1568256	1		True
+t03394	chrX	ptg000226l:130549-130938	1		True
+t03395	chrX	ptg000010l:110187-110557	1		True
+t03396	chrX	ptg000228l:111298-111618	1		True
+t03397	chrX	ptg000226l:151291-151658	1		True
+t03398	chrX	ptg000010l:1342791-1343156	1		True
+t03399	chrX	ptg000010l:2396154-2396524	1		True
+t03400	chrX	ptg000010l:608733-609104	1		True
+t03401	chrX	ptg000010l:36182-36558	1		True
+t03402	chrX	ptg000010l:533299-533666	8		True
+t03403	chrX	ptg000138l:21718-22087	1		True
+t03404	chrX	ptg000226l:165875-166243	1		True
+t03405	chrX	ptg000138l:269473-269840	1		True
+t03406	chrX	ptg000010l:1365338-1365714	1		True
+t03407	chrX	ptg000010l:1439948-1440296	1		True
+t03408	chrX	ptg000010l:2269762-2270098	1		True
+t03409	chrX	ptg000226l:169592-169960	1		True
+t03410	chrX	ptg000010l:2470133-2470481	1		True
+t03411	chrX	ptg000010l:1465104-1465480	1		True
+t03412	chrX	ptg000010l:1956508-1956894	1		True
+t03413	chrX	ptg000010l:375230-375597	1		True
+t03414	chrX	ptg000010l:175199-175567	1		True
+t03415	chrX	ptg000010l:780812-781179	1		True
+t03416	chrX	ptg000010l:964306-964682	1		True
+t03417	chrX	ptg000226l:126247-126552	1		True
+t03418	chrX	ptg000010l:1861030-1861400	1		True
+t03419	chrX	ptg000010l:2111940-2112276	1		True
+t03420	chrX	ptg000010l:1257047-1257417	1		True
+t03421	chrX	ptg000232l:119188-119558	1		True
+t03422	chrX	ptg000138l:429424-429794	1		True
+t03423	chrX	ptg000226l:135630-136022	1		True
+t03424	chrX	ptg000010l:2093049-2093381	1		True
+t03425	chrX	ptg000010l:1517842-1518208	2		True
+t03426	chrX	ptg000010l:2463129-2463469	1		True
+t03427	chrX	ptg000010l:1303147-1303514	1		True
+t03428	chrX	ptg000232l:49626-49992	1		True
+t03429	chrX	ptg000232l:86906-87275	1		True
+t03430	chrX	ptg000138l:397610-397977	1		True
+t03431	chrX	ptg000010l:192994-193361	1		True
+t03432	chrX	ptg000010l:2102383-2102733	1		True
+t03433	chrX	ptg000010l:764606-764975	1		True
+t03434	chrX	ptg000138l:78251-78624	1		True
+t03435	chrX	ptg000010l:194848-195215	3		True
+t03436	chrX	ptg000232l:11306-11674	1		True
+t03437	chrX	ptg000232l:43327-43696	1		True
+t03438	chrX	ptg000010l:1222777-1223131	1		True
+t03439	chrX	ptg000010l:1942406-1942771	1		True
+t03440	chrX	ptg000228l:90312-90683	1		True
+t03441	chrX	ptg000138l:327818-328170	1		True
+t03442	chrX	ptg000010l:1153065-1153436	1		True
+t03443	chrX	ptg000226l:90006-90372	3		True
+t03444	chrX	ptg000226l:27315-27680	1		True
+t03445	chrX	ptg000010l:1978798-1979157	1		True
+t03446	chrX	ptg000138l:160164-160552	2		True
+t03447	chrX	ptg000010l:2214573-2214943	1		True
+t03448	chrX	ptg000138l:336767-337136	1		True
+t03449	chrX	ptg000138l:127283-127659	1		True
+t03450	chrX	ptg000010l:2211225-2211595	1		True
+t03451	chrX	ptg000010l:616571-616938	1		True
+t03452	chrX	ptg000228l:89229-89573	1		True
+t03453	chrX	ptg000138l:416775-417151	1		True
+t03454	chrX	ptg000010l:990325-990701	1		True
+t03455	chrX	ptg000010l:758639-759008	2		True
+t03456	chrX	ptg000010l:2177989-2178365	1		True
+t03457	chrX	ptg000138l:97393-97769	1		True
+t03458	chrX	ptg000010l:1839237-1839607	1		True
+t03459	chrX	ptg000010l:907618-908003	1		True
+t03460	chrX	ptg000010l:2033753-2034122	1		True
+t03461	chrX	ptg000010l:154852-155222	1		True
+t03462	chrX	ptg000138l:445112-445472	1		True
+t03463	chrX	ptg000010l:1909884-1910260	1		True
+t03464	chrX	ptg000232l:182181-182547	1		True
+t03465	chrX	ptg000010l:797526-797902	2		True
+t03466	chrX	ptg000010l:1666463-1666870	1		True
+t03467	chrX	ptg000010l:1227577-1227947	1		True
+t03468	chrX	ptg000227l:3301-3621	1		True
+t03469	chrX	ptg000010l:587664-588040	1		True
+t03470	chrX	ptg000010l:1925092-1925468	1		True
+t03471	chrX	ptg000010l:2215321-2215691	1		True
+t03472	chrX	ptg000010l:1578571-1578938	1		True
+t03473	chrX	ptg000138l:336374-336766	1		True
+t03474	chrX	ptg000010l:1328752-1329116	1		True
+t03475	chrX	ptg000010l:1728148-1728524	1		True
+t03476	chrX	ptg000138l:272031-272398	1		True
+t03477	chrX	ptg000138l:277565-277940	1		True
+t03478	chrX	ptg000227l:38831-39198	2		True
+t03479	chrX	ptg000010l:669540-669913	1		True
+t03480	chrX	ptg000010l:2001575-2001939	2		True
+t03481	chrX	ptg000010l:693678-694054	1		True
+t03482	chrX	ptg000010l:1572699-1573068	1		True
+t03483	chrX	ptg000010l:1223516-1223892	1		True
+t03484	chrX	ptg000010l:2477441-2477801	1		True
+t03485	chrX	ptg000232l:147087-147457	1		True
+t03486	chrX	ptg000232l:100532-100899	1		True
+t03487	chrX	ptg000010l:2419294-2419670	1		True
+t03488	chrX	ptg000010l:538524-538893	1		True
+t03489	chrX	ptg000010l:127582-127951	1		True
+t03490	chrX	ptg000010l:514832-515198	1		True
+t03491	chrX	ptg000010l:1394617-1394984	1		True
+t03492	chrX	ptg000010l:526610-526986	1		True
+t03493	chrX	ptg000010l:680364-680732	1		True
+t03494	chrX	ptg000226l:184809-185179	5		True
+t03495	chrX	ptg000226l:32497-32866	1		True
+t03496	chrX	ptg000010l:1218337-1218703	1		True
+t03497	chrX	ptg000010l:1937834-1938206	2		True
+t03498	chrX	ptg000010l:881125-881471	1		True
+t03499	chrX	ptg000227l:42427-42818	1		True
+t03500	chrX	ptg000010l:1928442-1928811	1		True
+t03501	chrX	ptg000138l:180245-180621	1		True
+t03502	chrX	ptg000138l:17615-17985	1		True
+t03503	chrX	ptg000010l:1607491-1607859	1		True
+t03504	chrX	ptg000232l:63951-64269	1		True
+t03505	chrX	ptg000138l:48354-48724	1		True
+t03506	chrX	ptg000010l:1816037-1816430	1		True
+t03507	chrX	ptg000010l:1434224-1434545	1		True
+t03508	chrX	ptg000010l:922492-922842	1		True
+t03509	chrX	ptg000010l:1316968-1317359	1		True
+t03510	chrX	ptg000010l:574068-574444	1		True
+t03511	chrX	ptg000010l:1793743-1794062	1		True
+t03512	chrX	ptg000228l:115656-116003	1		True
+t03513	chrX	ptg000138l:432783-433150	1		True
+t03514	chrX	ptg000010l:4197-4564	1		True
+t03515	chrX	ptg000010l:1434546-1434894	1		True
+t03516	chrX	ptg000010l:2167250-2167620	1		True
+t03517	chrX	ptg000228l:66550-66920	1		True
+t03518	chrX	ptg000010l:2152343-2152710	1		True
+t03519	chrX	ptg000010l:1369423-1369789	3		True
+t03520	chrX	ptg000226l:128407-128742	1		True
+t03521	chrX	ptg000010l:1237873-1238249	1		True
+t03522	chrX	ptg000138l:118065-118391	1		True
+t03523	chrX	ptg000138l:417152-417519	1		True
+t03524	chrX	ptg000232l:35956-36323	1		True
+t03525	chrX	ptg000226l:84818-85185	1		True
+t03526	chrX	ptg000010l:798280-798647	1		True
+t03527	chrX	ptg000010l:2000831-2001207	2		True
+t03528	chrX	ptg000010l:592087-592463	1		True
+t03529	chrX	ptg000010l:486643-487012	2		True
+t03530	chrX	ptg000138l:335982-336373	1		True
+t03531	chrX	ptg000138l:110622-110989	1		True
+t03532	chrX	ptg000010l:1690546-1690913	1		True
+t03533	chrX	ptg000226l:62971-63339	1		True
+t03534	chrX	ptg000010l:1834675-1835024	1		True
+t03535	chrX	ptg000138l:400580-400956	1		True
+t03536	chrX	ptg000138l:418268-418634	1		True
+t03537	chrX	ptg000010l:252215-252590	2		True
+t03538	chrX	ptg000232l:52594-52963	2		True
+t03539	chrX	ptg000010l:751477-751848	1		True
+t03540	chrX	ptg000138l:463521-463907	1		True
+t03541	chrX	ptg000138l:188244-188627	1		True
+t03542	chrX	ptg000010l:1419171-1419542	2		True
+t03543	chrX	ptg000226l:36608-36975	1		True
+t03544	chrX	ptg000228l:43806-44176	1		True
+t03545	chrX	ptg000010l:1580063-1580430	1		True
+t03546	chrX	ptg000010l:70050-70420	1		True
+t03547	chrX	ptg000010l:126847-127214	1		True
+t03548	chrX	ptg000010l:641914-642281	1		True
+t03549	chrX	ptg000010l:289497-289863	1		True
+t03550	chrX	ptg000138l:261299-261666	2		True
+t03551	chrX	ptg000010l:2424142-2424509	1		True
+t03552	chrX	ptg000226l:127668-128016	1		True
+t03553	chrX	ptg000138l:26511-26855	1		True
+t03554	chrX	ptg000010l:1678687-1679057	1		True
+t03555	chrX	ptg000010l:1132621-1132989	1		True
+t03556	chrX	ptg000010l:949452-949827	1		True
+t03557	chrX	ptg000010l:220179-220555	1		True
+t03558	chrX	ptg000010l:2158641-2159017	1		True
+t03559	chrX	ptg000010l:1138559-1138917	1		True
+t03560	chrX	ptg000138l:260549-260921	1		True
+t03561	chrX	ptg000010l:46987-47357	2		True
+t03562	chrX	ptg000010l:1324029-1324396	1		True
+t03563	chrX	ptg000010l:803873-804243	1		True
+t03564	chrX	ptg000010l:239064-239431	1		True
+t03565	chrX	ptg000010l:489975-490343	1		True
+t03566	chrX	ptg000010l:2187822-2188233	1		True
+t03567	chrX	ptg000010l:1040055-1040424	1		True
+t03568	chrX	ptg000010l:2287677-2288036	1		True
+t03569	chrX	ptg000010l:1483354-1483720	1		True
+t03570	chrX	ptg000010l:1429183-1429521	1		True
+t03571	chrX	ptg000010l:937350-937717	1		True
+t03572	chrX	ptg000228l:41945-42321	2		True
+t03573	chrX	ptg000226l:84026-84447	1		True
+t03574	chrX	ptg000010l:957985-958360	1		True
+t03575	chrX	ptg000010l:2306069-2306412	1		True
+t03576	chrX	ptg000138l:462467-462800	1		True
+t03577	chrX	ptg000010l:1273674-1274040	1		True
+t03578	chrX	ptg000010l:1537204-1537580	1		True
+t03579	chrX	ptg000138l:419382-419752	1		True
+t03580	chrX	ptg000226l:145241-145611	1		True
+t03581	chrX	ptg000010l:893139-893506	1		True
+t03582	chrX	ptg000010l:2269019-2269367	1		True
+t03583	chrX	ptg000010l:11414-11783	1		True
+t03584	chrX	ptg000010l:645270-645640	1		True
+t03585	chrX	ptg000138l:321784-322144	1		True
+t03586	chrX	ptg000010l:1464356-1464726	1		True
+t03587	chrX	ptg000010l:1575287-1575652	1		True
+t03588	chrX	ptg000010l:216846-217216	1		True
+t03589	chrX	ptg000010l:1204329-1204694	1		True
+t03590	chrX	ptg000232l:104353-104722	2		True
+t03591	chrX	ptg000010l:2213837-2214204	2		True
+t03592	chrX	ptg000232l:53341-53709	1		True
+t03593	chrX	ptg000010l:440349-440719	1		True
+t03594	chrX	ptg000138l:162015-162355	1		True
+t03595	chrX	ptg000010l:875877-876243	1		True
+t03596	chrX	ptg000010l:419567-419944	2		True
+t03597	chrX	ptg000010l:2247455-2247902	1		True
+t03598	chrX	ptg000138l:181011-181358	2		True
+t03599	chrX	ptg000010l:2018851-2019218	1		True
+t03600	chrX	ptg000010l:877874-878207	1		True
+t03601	chrX	ptg000010l:2380939-2381309	1		True
+t03602	chrX	ptg000138l:390919-391286	1		True
+t03603	chrX	ptg000010l:1649218-1649593	1		True
+t03604	chrX	ptg000226l:1078-1437	1		True
+t03605	chrX	ptg000010l:2180219-2180586	1		True
+t03606	chrX	ptg000010l:1090431-1090795	1		True

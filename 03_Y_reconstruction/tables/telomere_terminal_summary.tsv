@@ -1,0 +1,3 @@
+set	seq	seq_len	start1	end1	array_kb	TCAGG	CCTGA	purity	position	orientation_ok	end	links_Ysubgraph	links_full_graph	linked_to	Y_class	Y_placement	placement_qcov
+FC_Y_unitigs	utg006071l	53941	1	7000	7.0	0	1398	0.999	start	True	5p	0	0		high_similarity_stratum	Y_hap2_backbone_hap1:5290782-5344732	1.0
+FC_Y_unitigs	utg008727l	43356	1	10000	10.0	0	1989	0.995	start	True	5p	0	0		high_similarity_stratum	Y_hap2_backbone_hap1:5289581-5329213	0.996

@@ -9,3 +9,6 @@ RNA-seq trimming and alignment, the Y-aligned RNA subset used by EGAPx, EGAPx, c
 | 3 | `03_egapx.sh` | EGAPx v1.0 (NCBI Gnomon; Nextflow 23.10.1, Apptainer). Input YAML (lib/egapx_input.yaml): genome = Y_final_complete.fa, taxid 7070, |
 | 4 | `04_liftoff_cross_arm.sh` | Liftoff v1.6.3: the 79 EGAPx arm protein-coding genes projected onto the complete Y itself (opposite-arm copies); -polish adds valid_ORF. |
 | 5 | `05_gff_to_one_arm_Y.ipynb` | Final gene GFF lifted to the one-arm (collapsed) Y |
+
+## Outputs (executed notebooks)
+Notebooks were executed with their outputs embedded (open them on GitHub to see printed summaries and figures inline): [`05_gff_to_one_arm_Y.ipynb`](05_gff_to_one_arm_Y.ipynb).

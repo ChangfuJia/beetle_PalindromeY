@@ -1,0 +1,142 @@
+orient	bp1_folded	bp2_folded	posA	posB	n_reads	n_pools	pools	mapq_min_max	zone1	zone2	span_kb	shared_unitig_junction	category
+inverted	396870	903663	4393768	396870	26	1	GA	1	high	high	507		SA-only
+same-strand	363082	807472	4502226	363082	16	1	GA	1	high	high	444		SA-only
+same-strand	202624	1308124	4000480	5105166	12	1	GA	1	high	low	1106		SA-only
+inverted	2935579	3580789	3580789	2935579	9	1	GA	60	middle	middle	645		SA-only
+inverted	363082	807473	807473	363082	8	1	GA	1	high	high	444		SA-only
+same-strand	391565	903663	4928489	4393768	8	1	GA	1	high	high	512		SA-only
+inverted	445871	695511	695511	445871	4	1	GA	0	high	high	250		SA-only
+inverted	2998822	3154777	3154777	2998822	4	1	GA	60	middle	middle	156		SA-only
+same-strand	807472	903663	4502226	4393768	4	1	GA	1	high	high	96		SA-only
+same-strand	807472	2456907	4502226	2456907	4	1	GA	1	high	middle	1649		SA-only
+same-strand	1771144	1980410	1980410	1771144	4	1	GA	60	middle	middle	209		SA-only
+same-strand	1980410	2469143	1980410	2469143	4	1	GA	60	middle	middle	489		SA-only
+inverted	204797	1308117	204797	4000487	3	1	GA	0	high	low	1103		SA-only
+inverted	2148050	3007806	3007806	2148050	3	1	GA	60	middle	middle	860		SA-only
+inverted	2536290	3514232	2536290	3514232	3	1	GA	60	middle	middle	978		SA-only
+same-strand	363082	489444	363082	489444	3	1	GA	1	high	high	126		SA-only
+same-strand	1572297	1631940	1631940	3703697	3	1	GA	49	border	border	60		SA-only
+inverted	204796	2717283	5102994	2717283	2	1	GA	0	high	middle	2512		SA-only
+inverted	760422	931602	4376397	4549276	2	1	GA	0	high	high	171		SA-only
+same-strand	456766	695511	456766	695511	2	1	GA	1	high	high	239		SA-only
+same-strand	504743	1656423	504743	1656423	2	1	GA	0	high	middle	1152		SA-only
+same-strand	974520	1296699	4334616	4011887	2	1	GA	1	high	low	322		SA-only
+same-strand	1740871	3387159	3387159	1740871	2	1	GA	60	middle	middle	1646		SA-only
+same-strand	1797930	2153107	1797930	2153107	2	1	GA	60	middle	middle	355		SA-only
+same-strand	1805087	2661324	1805087	2661324	2	1	GA	27	middle	middle	856		SA-only
+same-strand	2187896	3002429	3002429	2187896	2	1	GA	60	middle	middle	815		SA-only
+inverted	123816	1304133	3986776	5183974	1	1	GA	0	high	low	1180		SA-only
+inverted	134171	3312659	3312659	134171	1	1	GA	3	high	middle	3178		SA-only
+inverted	242497	718709	242497	4590989	1	1	GA	0	high	high	476		SA-only
+inverted	250929	1460159	3821877	5056861	1	1	GA	0	high	border	1209		SA-only
+inverted	333806	1185319	333806	4123045	1	1	GA	0	high	low	852		SA-only
+inverted	363083	903661	363083	903661	1	1	GA	1	high	high	541		SA-only
+inverted	375325	497303	375325	4822639	1	1	GA	0	high	high	122		SA-only
+inverted	375325	3415977	375325	3415977	1	1	GA	1	high	middle	3041		SA-only
+inverted	376845	591182	591182	4943214	1	1	GA	0	high	high	214		SA-only
+inverted	396870	2456907	2456907	396870	1	1	GA	1	high	middle	2060		SA-only
+inverted	403271	1742414	1742414	4916783	1	1	GA	0	high	middle	1339		SA-only
+inverted	505235	1558689	505235	1558689	1	1	GA	0	high	border	1053		SA-only
+inverted	807473	903663	807473	4393768	1	1	GA	0	high	high	96		SA-only
+inverted	807477	2469147	807477	2469147	1	1	GA	0	high	middle	1662		SA-only
+inverted	1208134	1706817	1208134	1706817	1	1	GA	6	low	middle	499		SA-only
+inverted	1302443	2730988	4006161	2730988	1	1	GA	0	low	middle	1429		SA-only
+inverted	1435747	3005776	3849085	3005776	1	1	GA	19	border	middle	1570		SA-only
+inverted	1435853	2073855	3848979	2073855	1	1	GA	44	border	middle	638		SA-only
+inverted	1463374	1750504	1750504	3818662	1	1	GA	42	border	middle	287		SA-only
+inverted	1602412	3431039	3431039	1602412	1	1	GA	15	border	middle	1829		SA-only
+inverted	1696989	2976306	2976306	1696989	1	1	GA	1	middle	middle	1279		SA-only
+inverted	1712755	2664351	2664351	1712755	1	1	GA	58	middle	middle	952		SA-only
+inverted	1722146	2756515	2756515	1722146	1	1	GA	60	middle	middle	1034		SA-only
+inverted	1733834	2039335	2039335	1733834	1	1	GA	25	middle	middle	306		SA-only
+inverted	1749982	3373314	3373314	1749982	1	1	GA	8	middle	middle	1623		SA-only
+inverted	1752891	2410610	2410610	1752891	1	1	GA	60	middle	middle	658		SA-only
+inverted	1769431	3525402	1769431	3525402	1	1	GA	60	middle	middle	1756		SA-only
+inverted	1801788	2663611	1801788	2663611	1	1	GA	35	middle	middle	862		SA-only
+inverted	1807755	3550958	1807755	3550958	1	1	GA	37	middle	middle	1743		SA-only
+inverted	1829422	2827404	2827404	1829422	1	1	GA	1	middle	middle	998		SA-only
+inverted	1844015	2659845	1844015	2659845	1	1	GA	60	middle	middle	816		SA-only
+inverted	1923528	2991346	1923528	2991346	1	1	GA	21	middle	middle	1068		SA-only
+inverted	1995446	2763206	1995446	2763206	1	1	GA	52	middle	middle	768		SA-only
+inverted	2010854	3371930	3371930	2010854	1	1	GA	1	middle	middle	1361		SA-only
+inverted	2088591	3577580	2088591	3577580	1	1	GA	21	middle	middle	1489		SA-only
+inverted	2114757	2922190	2114757	2922190	1	1	GA	0	middle	middle	807		SA-only
+inverted	2152325	3139151	2152325	3139151	1	1	GA	24	middle	middle	987		SA-only
+inverted	2152325	3258162	3258162	2152325	1	1	GA	0	middle	middle	1106		SA-only
+inverted	2212645	2993073	2993073	2212645	1	1	GA	34	middle	middle	780		SA-only
+inverted	2297824	3550958	2297824	3550958	1	1	GA	1	middle	middle	1253		SA-only
+inverted	2317413	2772521	2772521	2317413	1	1	GA	60	middle	middle	455		SA-only
+inverted	2352622	3639428	3639428	2352622	1	1	GA	38	middle	middle	1287		SA-only
+inverted	2504655	3005776	2504655	3005776	1	1	GA	7	middle	middle	501		SA-only
+inverted	2567491	2663607	2567491	2663607	1	1	GA	58	middle	middle	96		SA-only
+inverted	2669219	2916253	2916253	2669219	1	1	GA	15	middle	middle	247		SA-only
+inverted	2765425	3538011	3538011	2765425	1	1	GA	0	middle	middle	773		SA-only
+inverted	2934337	3536670	2934337	3536670	1	1	GA	1	middle	middle	602		SA-only
+inverted	2956849	3052906	2956849	3052906	1	1	GA	60	middle	middle	96		SA-only
+inverted	3002383	3273848	3002383	3273848	1	1	GA	36	middle	middle	271		SA-only
+inverted	3096402	3540488	3540488	3096402	1	1	GA	60	middle	middle	444		SA-only
+same-strand	123810	1360747	123810	1360747	1	1	GA	0	high	low	1237		SA-only
+same-strand	204797	2717283	2717283	204797	1	1	GA	0	high	middle	2512		SA-only
+same-strand	348485	2456911	348485	2456911	1	1	GA	1	high	middle	2108		SA-only
+same-strand	363081	3525044	3525044	363081	1	1	GA	1	high	middle	3162		SA-only
+same-strand	489444	903663	4393768	489444	1	1	GA	0	high	high	414		SA-only
+same-strand	497308	2456906	2456906	497308	1	1	GA	1	high	middle	1960		SA-only
+same-strand	505234	1558689	1558689	4814708	1	1	GA	0	high	border	1053		SA-only
+same-strand	544784	1712231	4775157	1712231	1	1	GA	1	high	middle	1167		SA-only
+same-strand	618564	1304133	4701377	3986776	1	1	GA	0	high	low	686		SA-only
+same-strand	640090	1138713	4170534	4679850	1	1	GA	2	high	high	499		SA-only
+same-strand	645889	1635449	1635449	4674051	1	1	GA	0	high	border	990		SA-only
+same-strand	903658	1296696	4011890	4406012	1	1	GA	4	high	low	393		SA-only
+same-strand	936641	1116437	936641	1116437	1	1	GA	0	high	high	180		SA-only
+same-strand	1117185	1664445	1664445	4192065	1	1	GA	0	high	middle	547		SA-only
+same-strand	1127081	2521015	2521015	1127081	1	1	GA	1	high	middle	1394		SA-only
+same-strand	1142032	2065106	2065106	4167216	1	1	GA	32	low	middle	923		SA-only
+same-strand	1395873	2625799	1395873	2625799	1	1	GA	23	low	middle	1230		SA-only
+same-strand	1479748	2344561	3802449	2344561	1	1	GA	1	border	middle	865		SA-only
+same-strand	1522842	2844506	3754294	2844506	1	1	GA	3	border	middle	1322		SA-only
+same-strand	1582884	3536668	1582884	3536668	1	1	GA	60	border	middle	1954		SA-only
+same-strand	1607065	2387729	1607065	2387729	1	1	GA	0	border	middle	781		SA-only
+same-strand	1635763	3507446	3507446	1635763	1	1	GA	1	border	middle	1872		SA-only
+same-strand	1645793	3412668	3412668	1645793	1	1	GA	2	border	middle	1767		SA-only
+same-strand	1664921	3631997	3631997	1664921	1	1	GA	60	middle	middle	1967		SA-only
+same-strand	1718078	2773825	1718078	2773825	1	1	GA	60	middle	middle	1056		SA-only
+same-strand	1748493	2037051	1748493	2037051	1	1	GA	8	middle	middle	289		SA-only
+same-strand	1767333	2469143	2469143	1767333	1	1	GA	60	middle	middle	702		SA-only
+same-strand	1791014	3550627	3550627	1791014	1	1	GA	1	middle	middle	1760		SA-only
+same-strand	1833026	1918304	1918304	1833026	1	1	GA	22	middle	middle	85		SA-only
+same-strand	1906947	2934181	1906947	2934181	1	1	GA	60	middle	middle	1027		SA-only
+same-strand	1919865	2762869	1919865	2762869	1	1	GA	22	middle	middle	843		SA-only
+same-strand	1934472	2036372	2036372	1934472	1	1	GA	1	middle	middle	102		SA-only
+same-strand	2004816	2395459	2004816	2395459	1	1	GA	0	middle	middle	391		SA-only
+same-strand	2006248	3489837	3489837	2006248	1	1	GA	2	middle	middle	1484		SA-only
+same-strand	2026131	3406758	3406758	2026131	1	1	GA	60	middle	middle	1381		SA-only
+same-strand	2032825	3532023	2032825	3532023	1	1	GA	60	middle	middle	1499		SA-only
+same-strand	2062006	3540495	3540495	2062006	1	1	GA	13	middle	middle	1478		SA-only
+same-strand	2197736	2662153	2662153	2197736	1	1	GA	23	middle	middle	464		SA-only
+same-strand	2356845	3329654	2356845	3329654	1	1	GA	60	middle	middle	973		SA-only
+same-strand	2357076	2983356	2983356	2357076	1	1	GA	60	middle	middle	626		SA-only
+same-strand	2393479	2630296	2630296	2393479	1	1	GA	60	middle	middle	237		SA-only
+same-strand	2396042	3522252	2396042	3522252	1	1	GA	16	middle	middle	1126		SA-only
+same-strand	2567859	3539871	3539871	2567859	1	1	GA	58	middle	middle	972		SA-only
+same-strand	2642521	2773437	2642521	2773437	1	1	GA	60	middle	middle	131		SA-only
+same-strand	2684070	3550958	2684070	3550958	1	1	GA	39	middle	middle	867		SA-only
+same-strand	2684469	3003583	2684469	3003583	1	1	GA	60	middle	middle	319		SA-only
+same-strand	2863624	3532023	2863624	3532023	1	1	GA	60	middle	middle	668		SA-only
+same-strand	2927002	3516509	2927002	3516509	1	1	GA	48	middle	middle	590		SA-only
+same-strand	2937716	2991314	2991314	2937716	1	1	GA	1	middle	middle	54		SA-only
+same-strand	2998819	3147756	2998819	3147756	1	1	GA	18	middle	middle	149		SA-only
+same-strand	3007653	3571527	3571527	3007653	1	1	GA	60	middle	middle	564		SA-only
+same-strand	3169486	3514232	3169486	3514232	1	1	GA	60	middle	middle	345		SA-only
+inverted	1801788	3005778	3005778	1801788	4	1	GA	60	middle	middle	1204	GA:utg033967l	shared (SA + unitig)
+inverted	1555863	1644923	1555863	1644923	2	1	GA	37	border	border	89	GA:utg000696l;GA:utg030789l	shared (SA + unitig)
+inverted	1582884	2773437	2773437	1582884	2	1	GA	60	border	middle	1191	GA:utg035373l	shared (SA + unitig)
+inverted	1894097	3460317	1894097	3460317	2	1	GA	1	middle	middle	1566	GA:utg025604l	shared (SA + unitig)
+inverted	456765	1302443	4863176	4006161	1	1	GA	0	high	low	846	GA:utg030482l;GA:utg045367l	shared (SA + unitig)
+inverted	2755853	2855683	2755853	2855683	1	1	GA	60	middle	middle	100	GA:utg035373l	shared (SA + unitig)
+same-strand	474442	1305117	4003487	474442	1	1	GA	0	high	low	831	GA:utg030482l;GA:utg045367l	shared (SA + unitig)
+same-strand	1296162	1350678	4012423	3939998	1	1	GA	0	low	low	55	GA:utg001975l;GA:utg016574l	shared (SA + unitig)
+same-strand	1724321	2932963	1724321	2932963	1	1	GA	60	middle	middle	1209	GA:utg002977l;GA:utg030389l;GA:utg030786l;GA:utg032193l;GA:utg055374l	shared (SA + unitig)
+same-strand	1797930	2857223	1797930	2857223	1	1	GA	1	middle	middle	1059	GA:utg025593l;GA:utg030786l	shared (SA + unitig)
+same-strand	1804477	3005776	1804477	3005776	1	1	GA	0	middle	middle	1201	GA:utg033967l	shared (SA + unitig)
+same-strand	1857869	3011489	1857869	3011489	1	1	GA	1	middle	middle	1154	GA:utg033967l	shared (SA + unitig)
+same-strand	1875302	3632039	3632039	1875302	1	1	GA	1	middle	middle	1757	GA:utg025604l	shared (SA + unitig)

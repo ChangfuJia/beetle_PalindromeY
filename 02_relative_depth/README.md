@@ -14,3 +14,18 @@ like the female reads (`malesr`); Supplementary Fig. 2 uses the HiFi reads mappe
 | 6 | `06_suppfig2_relative_depth.ipynb` | Supplementary Fig. 2 - relative depth along the one-arm Y |
 
 Helper / original files (`lib/`): `hifi_to_pseudo_pe.py`
+
+## Outputs (executed notebooks)
+Notebooks were executed with their outputs embedded (open them on GitHub to see printed summaries and figures inline): [`05_male_female_relative_depth.ipynb`](05_male_female_relative_depth.ipynb), [`06_suppfig2_relative_depth.ipynb`](06_suppfig2_relative_depth.ipynb).
+
+### Figures
+
+**Y_noleft_relative_depth_FC_kmer**
+
+![Y_noleft_relative_depth_FC_kmer](figures/Y_noleft_relative_depth_FC_kmer.png)
+
+### Tables
+
+- [`Y_male_female_log10ratio_10kb_minibwa_malesr_kmer.norm.tsv`](tables/Y_male_female_log10ratio_10kb_minibwa_malesr_kmer.norm.tsv)
+- [`Y_male_female_log10ratio_10kb_minibwa_malesr_kmer.tsv`](tables/Y_male_female_log10ratio_10kb_minibwa_malesr_kmer.tsv)
+- [`Y_noleft_relative_depth_FC_kmer.tsv`](tables/Y_noleft_relative_depth_FC_kmer.tsv)

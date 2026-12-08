@@ -1,0 +1,9 @@
+size_class	blocks	GA_only_blocks	single_read_segments
+<=1 kb	5	0	16
+1-1.5 kb	13	4	6
+1.5-2 kb	15	5	1
+2-3 kb	26	8	2
+3-5 kb	12	0	1
+5-10 kb	3	0	1
+10-20 kb	0	0	0
+>20 kb	0	0	0

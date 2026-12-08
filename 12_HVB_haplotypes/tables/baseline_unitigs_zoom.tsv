@@ -1,0 +1,5 @@
+pool	unitig	span0	span1	blocks	baseline_kind	baseline_unitigs	unitig_in_walk	aligned_fraction	identity_in_blocks	identity_outside_blocks	baseline_identity_in_blocks	baseline_identity_outside_blocks
+FB	utg009109l	5604	48355	B15_0003	main path (Y walk)	utg005185l	False	0.52	98.27	99.42	100.0	100.0
+GA	utg035793l	2399967	2436607	B15_0024	main path (Y walk)	utg060978l,utg019575l	False	1.0	96.05	99.98	100.0	100.0
+MC	utg022533l	3286254	3340295	B15_0036	main path (Y walk)	utg024263l,utg020021l,utg020717l,utg004391l,utg011286l	False	0.69	91.83	98.8	100.0	100.0
+GA	utg036176l	3390285	3431581	B15_0037	main path (Y walk)	utg035251l,utg049616l,utg029867l,utg034606l,utg031916l	False	1.0	94.71	99.76	100.0	100.0

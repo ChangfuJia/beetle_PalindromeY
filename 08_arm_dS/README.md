@@ -10,3 +10,16 @@ PAL2NAL v14.1 -> codeml (PAML 4.10.7), 1,000 codon-resampling bootstrap replicat
 | 3 | `03_codeml_pair.sh` | One gene pair: MAFFT v7.526 protein alignment -> PAL2NAL v14.1 codon alignment (gapped codons removed) -> codeml (PAML 4.10.7) pairwise ML. |
 | 4 | `04_bootstrap_dS.ipynb` | Bootstrap dS (1,000 codon-resampling replicates per pair; cluster) |
 | 5 | `05_fig2b_dS.ipynb` | Fig. 2b - dS along the left arm with bootstrap CIs |
+
+## Outputs (executed notebooks)
+Notebooks were executed with their outputs embedded (open them on GitHub to see printed summaries and figures inline): [`02_gene_pairs.ipynb`](02_gene_pairs.ipynb), [`04_bootstrap_dS.ipynb`](04_bootstrap_dS.ipynb), [`05_fig2b_dS.ipynb`](05_fig2b_dS.ipynb).
+
+### Figures
+
+**Y_palindrome_dS_leftarm_bootstrap**
+
+![Y_palindrome_dS_leftarm_bootstrap](figures/Y_palindrome_dS_leftarm_bootstrap.png)
+
+### Tables
+
+- [`results_rbh_dS_bootstrap.tsv`](tables/results_rbh_dS_bootstrap.tsv)

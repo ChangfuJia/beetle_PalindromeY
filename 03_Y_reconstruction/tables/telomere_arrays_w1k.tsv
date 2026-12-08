@@ -1,0 +1,12 @@
+set	seq	seq_len	start1	end1	array_kb	TCAGG	CCTGA	purity	position	orientation_ok
+FC_Y_unitigs	utg006071l	53941	1	7000	7.0	0	1398	0.999	start	True
+FC_Y_unitigs	utg008727l	43356	1	10000	10.0	0	1989	0.995	start	True
+Y_final_complete	Y_hap2_backbone_hap1	5344732	5338001	5344732	6.7	1338	0	0.994	end	True
+Y_final_complete	unplaced_utg000043l	21204	19001	21000	2.0	336	0	0.84	end	True
+Y_final_complete	unplaced_utg000073l	44602	1	10000	10.0	0	1988	0.994	start	True
+Y_final_complete	unplaced_utg000115l	22984	1	9000	9.0	0	1750	0.972	start	True
+Y_final_complete	unplaced_utg000115l	22984	14001	15000	1.0	0	173	0.865	internal	
+Y_final_complete	unplaced_utg000146l	23189	8001	9000	1.0	168	0	0.84	internal	
+Y_final_complete	unplaced_utg000146l	23189	15001	23000	8.0	1592	0	0.995	end	True
+Y_final_complete	unplaced_utg000160l	21336	1	7000	7.0	0	1356	0.969	start	True
+Y_final_complete	unplaced_utg000160l	21336	17001	19000	2.0	0	236	0.59	internal	

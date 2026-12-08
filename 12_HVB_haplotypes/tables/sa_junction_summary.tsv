@@ -1,0 +1,3 @@
+set	split_reads	junction_reads_mirror_switch	junction_reads_local	junction_reads_long_range	long_range_clusters	clusters_1_read	clusters_ge2_reads	clusters_ge3_reads	SA_only	SA_only_1_read	SA_only_ge2_reads	shared	shared_1_read	shared_ge2_reads	unitig_junctions	unitig_shared	unitig_only	clusters_inverted	clusters_mapq_ge20
+merged	1039	0	371	720	475	396	79	37	435	368	67	40	28	12	56	43	13	233	152
+GA	420	0	214	223	141	111	30	18	128	102	26	13	9	4	30	17	13	66	60

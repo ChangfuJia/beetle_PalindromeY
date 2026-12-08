@@ -1,0 +1,21 @@
+tract	zone	site	pos_complete	background_arm	converted_toward	from_base	to_base	change	class6	ws	ts_tv	supporting_reads	converted_fraction
+3,717,077	border	SM0086	3717077	2	arm 1	C	A	C>A	G:C>T:A	S>W	transversion	33	0.0633
+3,758,648	border	SM0143	3758648	2	arm 1	T	C	T>C	A:T>G:C	W>S	transition	33	0.0619
+3,871,284	border	SM0408	3871284	1	arm 2	A	T	A>T	A:T>T:A	W>W	transversion	48	0.0706
+3,878,964	low	SM0428	3878964	1	arm 2	A	T	A>T	A:T>T:A	W>W	transversion	44	0.0621
+3,890,510	low	SM0450	3890510	2	arm 1	C	G	C>G	G:C>C:G	S>S	transversion	56	0.0562
+3,902,869	low	SM0475	3902869	2	arm 1	T	A	T>A	A:T>T:A	W>W	transversion	3	0.0039
+3,905,696	low	SM0478	3905696	2	arm 1	T	A	T>A	A:T>T:A	W>W	transversion	52	0.0618
+3,932,837	low	SM0544	3932837	2	arm 1	G	A	G>A	G:C>A:T	S>W	transition	71	0.066
+3,946,203	low	SM0561	3946203	1	arm 2	A	G	A>G	A:T>G:C	W>S	transition	58	0.0595
+3,985,514	low	SM0611	3985514	1	arm 2	A	G	A>G	A:T>G:C	W>S	transition	42	0.063
+4,015,111	low	SM0627	4015111	1	arm 2	A	T	A>T	A:T>T:A	W>W	transversion	70	0.0648
+4,025,143	low	SM0642	4025143	2	arm 1	A	C	A>C	A:T>C:G	W>S	transversion	53	0.0515
+4,033,512	low	SM0655	4033512	2	arm 1	G	T	G>T	G:C>T:A	S>W	transversion	44	0.0432
+4,056,127	low	SM0688	4056127	2	arm 1	G	C	G>C	G:C>C:G	S>S	transversion	70	0.073
+4,091,108	low	SM0735	4091108	1	arm 2	A	G	A>G	A:T>G:C	W>S	transition	57	0.0583
+4,121,036	low	SM0773	4121036	1	arm 2	G	A	G>A	G:C>A:T	S>W	transition	3	0.003
+4,125,177-4,125,284	low	SM0783	4125177	1	arm 2	A	G	A>G	A:T>G:C	W>S	transition	65	0.062
+4,125,177-4,125,284	low	SM0784	4125284	1	arm 2	G	A	G>A	G:C>A:T	S>W	transition	65	0.062
+4,135,874	low	SM0804	4135874	2	arm 1	C	T	C>T	G:C>A:T	S>W	transition	55	0.0633
+4,168,790	low	SM0858	4168790	1	arm 2	G	A	G>A	G:C>A:T	S>W	transition	66	0.0636
