@@ -1,3 +1,0 @@
-zone	detectable_bp	markers	mutations_observed	mutation_density_per_kb	sim_mean_mutations	sim_mean_on_marker	sim_p95_on_marker	sim_mean_pseudo_conversion	sim_max_pseudo_conversion	expected_on_marker	expected_pseudo_conversion	observed_conversion_tracts	empirical_p
-low	199277	451	516	2.5894	516.32	1.162	3	0.3937	5	1.153	0.4	16	9.999000099990002e-05
-border	123865	409	21	0.1695	21.01	0.071	1	0.0273	2	0.069	0.0271	3	9.999000099990002e-05

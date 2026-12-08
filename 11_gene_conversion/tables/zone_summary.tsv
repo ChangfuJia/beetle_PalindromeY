@@ -1,7 +1,0 @@
-set	zone	sites	span_between_sites_bp	detectable80_bp	detectable60_bp	tracts_listed	PASS80_loci	PASS60_loci	density80_per_Mb	switch_junctions_kept	switch_junctions_recurrent
-ALL140	border	410	186866	123340	143239	74	3	3	24.3	0	0
-ALL140	low	454	301492	198548	260761	112	16	17	80.6	2	1
-ALL140	high	59	1108077	4152	14902	3	0	1	0.0	2	1
-GA	border	410	186866	121491	143239	15	4	5	32.9	0	0
-GA	low	454	301492	195719	260761	21	13	13	66.4	2	0
-GA	high	59	1108077	5646	14902	2	0	1	0.0	1	1

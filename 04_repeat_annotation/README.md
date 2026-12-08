@@ -42,25 +42,9 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 
 ![border_mirror_scatter_moddot](figures/border_mirror_scatter_moddot.png)
 
-**cassette_bp_proportion**
-
-![cassette_bp_proportion](figures/cassette_bp_proportion.png)
-
 ### Tables
 
-- [`TE_Y_removed_v2.tsv`](tables/TE_Y_removed_v2.tsv)
 - [`border_mirror_0.10.tsv`](tables/border_mirror_0.10.tsv)
-- [`cassette_bp_by_chrom.tsv`](tables/cassette_bp_by_chrom.tsv)
-- [`cassette_bp_units.tsv`](tables/cassette_bp_units.tsv)
 - [`cassette_class_by_chrom.tsv`](tables/cassette_class_by_chrom.tsv)
 - [`cassette_classes_all.tsv`](tables/cassette_classes_all.tsv)
-- [`satellites_genome_final.family_summary.tsv`](tables/satellites_genome_final.family_summary.tsv)
-- [`satellites_genome_final.trash_class_map.tsv`](tables/satellites_genome_final.trash_class_map.tsv)
-- [`spacer_sat310_cast7_units.tsv`](tables/spacer_sat310_cast7_units.tsv)
-- [`spacer_tcast_arrays.tsv`](tables/spacer_tcast_arrays.tsv)
 - [`tcast_density_island.tsv`](tables/tcast_density_island.tsv)
-- [`tcast_nearest_TE_ranking.tsv`](tables/tcast_nearest_TE_ranking.tsv)
-- [`tcast_nearest_TE_removed.tsv`](tables/tcast_nearest_TE_removed.tsv)
-- [`tcast_nearest_family_ranking_v2.tsv`](tables/tcast_nearest_family_ranking_v2.tsv)
-- [`te_family_flags.tsv`](tables/te_family_flags.tsv)
-- [`y_spacer_occupancy.tsv`](tables/y_spacer_occupancy.tsv)

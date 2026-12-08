@@ -19,6 +19,5 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 
 ### Tables
 
-- [`graphalign_summary.tsv`](tables/graphalign_summary.tsv)
 - [`telomere_arrays_w1k.tsv`](tables/telomere_arrays_w1k.tsv)
 - [`telomere_terminal_summary.tsv`](tables/telomere_terminal_summary.tsv)

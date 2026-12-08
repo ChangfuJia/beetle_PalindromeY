@@ -15,21 +15,9 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 
 ### Figures
 
-**tree_Cast7_balanced_half_circle_v2**
-
-![tree_Cast7_balanced_half_circle_v2](figures/tree_Cast7_balanced_half_circle_v2.png)
-
-**tree_SAT310_balanced_half_circle_v2**
-
-![tree_SAT310_balanced_half_circle_v2](figures/tree_SAT310_balanced_half_circle_v2.png)
-
 **tree_TCAST_Cast7_SAT310_balanced_half_circle_merged_noMiddleRing**
 
 ![tree_TCAST_Cast7_SAT310_balanced_half_circle_merged_noMiddleRing](figures/tree_TCAST_Cast7_SAT310_balanced_half_circle_merged_noMiddleRing.png)
-
-**tree_TCAST_balanced_half_circle_v2**
-
-![tree_TCAST_balanced_half_circle_v2](figures/tree_TCAST_balanced_half_circle_v2.png)
 
 ### Tables
 

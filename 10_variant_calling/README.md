@@ -23,11 +23,3 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 **Y_density_SVlength_combined**
 
 ![Y_density_SVlength_combined](figures/Y_density_SVlength_combined.png)
-
-**Y_merged_pool_density_freebayes**
-
-![Y_merged_pool_density_freebayes](figures/Y_merged_pool_density_freebayes.png)
-
-### Tables
-
-- [`sv_tcast_downloaded.tsv`](tables/sv_tcast_downloaded.tsv)

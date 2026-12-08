@@ -35,31 +35,3 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 **unitig_identity_1kb_zoom_v2**
 
 ![unitig_identity_1kb_zoom_v2](figures/unitig_identity_1kb_zoom_v2.png)
-
-### Tables
-
-- [`baseline_unitigs_zoom_v2.tsv`](tables/baseline_unitigs_zoom_v2.tsv)
-- [`block_size_distribution_saFilt.tsv`](tables/block_size_distribution_saFilt.tsv)
-- [`blocks_T10_saFilt.tsv`](tables/blocks_T10_saFilt.tsv)
-- [`blocks_T15_saFilt.tsv`](tables/blocks_T15_saFilt.tsv)
-- [`linkage_summary_saFilt.tsv`](tables/linkage_summary_saFilt.tsv)
-- [`sa_junction_summary.tsv`](tables/sa_junction_summary.tsv)
-- [`sa_junctions_GA.tsv`](tables/sa_junctions_GA.tsv)
-- [`sa_junctions_merged.tsv`](tables/sa_junctions_merged.tsv)
-- [`sa_reads_classified.tsv`](tables/sa_reads_classified.tsv)
-- [`singleton_segments_T10_saFilt.tsv`](tables/singleton_segments_T10_saFilt.tsv)
-- [`singleton_segments_T15_saFilt.tsv`](tables/singleton_segments_T15_saFilt.tsv)
-- [`singleton_segments_T5_saFilt.tsv`](tables/singleton_segments_T5_saFilt.tsv)
-- [`split_candidate_loci.tsv`](tables/split_candidate_loci.tsv)
-- [`split_candidate_pieces.tsv`](tables/split_candidate_pieces.tsv)
-- [`split_candidate_pieces_flagged.tsv`](tables/split_candidate_pieces_flagged.tsv)
-- [`split_candidate_reads.tsv`](tables/split_candidate_reads.tsv)
-- [`split_candidates.tsv`](tables/split_candidates.tsv)
-- [`split_candidates_filtered.tsv`](tables/split_candidates_filtered.tsv)
-- [`split_utg_TE_clean.tsv`](tables/split_utg_TE_clean.tsv)
-- [`split_utg_annot_summary.tsv`](tables/split_utg_annot_summary.tsv)
-- [`split_utg_breakpoints.tsv`](tables/split_utg_breakpoints.tsv)
-- [`split_utg_junctions.tsv`](tables/split_utg_junctions.tsv)
-- [`split_utg_representatives.tsv`](tables/split_utg_representatives.tsv)
-- [`split_utg_satellite_blocks.tsv`](tables/split_utg_satellite_blocks.tsv)
-- [`split_utg_satellite_unified.tsv`](tables/split_utg_satellite_unified.tsv)

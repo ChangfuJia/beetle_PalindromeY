@@ -1,5 +1,0 @@
-window_kb	windows	kept_bp	kept_percent	chunks	chunk_median_kb	chunk_max_kb	border_kept_percent	low_kept_percent	high_kept_percent	lost_not_collinear_percent	lost_depth_low_percent	lost_depth_high_percent	FC_040_050_snps	FC_040_050_kept	FC_040_050_kept_percent
-1	1670	1451000	86.9	15	67.0	358.0	80.2	94.4	86.1	1.6	6.7	4.9	1188	1028	86.5
-2	835	1448000	86.7	13	78.0	358.0	78.8	94.7	86.0	1.4	6.8	5.0	1188	1029	86.6
-5	334	1440000	86.2	12	95.0	355.0	77.5	95.0	85.5	1.8	6.6	5.4	1188	1018	85.7
-10	167	1480000	88.6	10	95.0	430.0	80.0	96.7	88.0	1.8	5.4	4.2	1188	1061	89.3

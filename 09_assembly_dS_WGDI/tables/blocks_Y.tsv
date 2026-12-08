@@ -1,3 +1,0 @@
-block	score	pvalue	N	chr1	chr2	orient	ks_median_YN00	pvalue_bi	length	ks_median_NG86_bi	ks_average	homo1	n_pairs	kept
-1	159.0	0.2155	5	Y_hap2_backbone_hap1_noLeftIR	NC_087404.1	plus	0.0	0.2155	5	0.0	0.06464	0.2	5	True
-2	409.0	0.2231	10	Y_hap2_backbone_hap1_noLeftIR	NC_087404.1	minus	0.0008	0.2231	10	0.00105	0.0521799999999999	0.8	10	True

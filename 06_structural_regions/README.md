@@ -23,10 +23,6 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 
 ![Y_half_synteny_id90_nopad_merged](figures/Y_half_synteny_id90_nopad_merged.png)
 
-**Y_hap2_backbone_hap1.self_dotplot**
-
-![Y_hap2_backbone_hap1.self_dotplot](figures/Y_hap2_backbone_hap1.self_dotplot.png)
-
 **Y_moddotplot_identity_density_70_100_theme**
 
 ![Y_moddotplot_identity_density_70_100_theme](figures/Y_moddotplot_identity_density_70_100_theme.png)
@@ -43,28 +39,15 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 
 ![border_spacer_compare_bothstrands](figures/border_spacer_compare_bothstrands.png)
 
-**moddot_isolation_profile**
-
-![moddot_isolation_profile](figures/moddot_isolation_profile.png)
-
 **stratum_multiscale_2kb1kb_maf_FC_NCBI_rightref**
 
 ![stratum_multiscale_2kb1kb_maf_FC_NCBI_rightref](figures/stratum_multiscale_2kb1kb_maf_FC_NCBI_rightref.png)
 
-**stratum_multiscale_asm5_drop0_rightref**
-
-![stratum_multiscale_asm5_drop0_rightref](figures/stratum_multiscale_asm5_drop0_rightref.png)
-
 ### Tables
 
 - [`Y_zone_violin_identity_test.tsv`](tables/Y_zone_violin_identity_test.tsv)
-- [`border_spacer_windows.tsv`](tables/border_spacer_windows.tsv)
 - [`border_spacer_windows_bothstrands.tsv`](tables/border_spacer_windows_bothstrands.tsv)
-- [`moddot_isolation_grid.tsv`](tables/moddot_isolation_grid.tsv)
-- [`moddot_isolation_profile.tsv`](tables/moddot_isolation_profile.tsv)
-- [`monomers_by_zone.tsv`](tables/monomers_by_zone.tsv)
 - [`stratum_boundary_rightref_asm5_drop0_rightref.tsv`](tables/stratum_boundary_rightref_asm5_drop0_rightref.tsv)
 - [`windows_id90_nopad_merged.tsv`](tables/windows_id90_nopad_merged.tsv)
 - [`zone_tiles.tsv`](tables/zone_tiles.tsv)
-- [`zone_variants.tsv`](tables/zone_variants.tsv)
 - [`zones.tsv`](tables/zones.tsv)

@@ -21,8 +21,4 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 
 ### Tables
 
-- [`blocks_A.tsv`](tables/blocks_A.tsv)
-- [`blocks_Y.tsv`](tables/blocks_Y.tsv)
-- [`pairs_Y_1to1.tsv`](tables/pairs_Y_1to1.tsv)
 - [`pairs_Y_besthit_1to1.tsv`](tables/pairs_Y_besthit_1to1.tsv)
-- [`pairs_Y_collinear_1to1.tsv`](tables/pairs_Y_collinear_1to1.tsv)

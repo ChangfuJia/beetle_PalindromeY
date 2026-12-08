@@ -26,6 +26,5 @@ Notebooks were executed with their outputs embedded (open them on GitHub to see 
 
 ### Tables
 
-- [`Y_male_female_log10ratio_10kb_minibwa_malesr_kmer.norm.tsv`](tables/Y_male_female_log10ratio_10kb_minibwa_malesr_kmer.norm.tsv)
 - [`Y_male_female_log10ratio_10kb_minibwa_malesr_kmer.tsv`](tables/Y_male_female_log10ratio_10kb_minibwa_malesr_kmer.tsv)
 - [`Y_noleft_relative_depth_FC_kmer.tsv`](tables/Y_noleft_relative_depth_FC_kmer.tsv)
